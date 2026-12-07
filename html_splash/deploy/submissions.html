@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Favicon: the ACF site icon from acf-usa.org. To self-host, save it to deploy/favicon/ and point these at it. -->
+    <link rel="icon" type="image/png" href="https://acf-usa.org/wp-content/uploads/2024/03/logo-acf.png" />
+    <link rel="apple-touch-icon" href="https://acf-usa.org/wp-content/uploads/2024/03/logo-acf.png" />
+
+    <!-- Fonts: swap in the ACF typefaces and update base/_typography.scss -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&display=swap"
+        rel="stylesheet" />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Submissions | My account | ACF</title>
+    <meta name="description" content="" />
+</head>
+
+<body class="member-page" data-page="submissions">
+
+    <header id="site-header">
+    <div id="header-container">
+        <section id="logo">
+            <a href="#home">
+                <!-- Swap for the logo: <img src="img/header/logo.svg" alt="ACF logo"> -->
+                <div class="logo-placeholder">ACF</div>
+            </a>
+        </section>
+
+        <nav id="mainNav">
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+</header>
+
+    <main id="member-area" class="content-padding">
+        <aside id="member-sidebar" aria-label="Member area">
+    <!-- Phones and tablets: bar with the current page and a burger button -->
+    <div class="member-menu-bar">
+        <span class="member-menu-current">My account</span>
+        <button class="member-menu-toggle" type="button" aria-expanded="false" aria-controls="member-menu">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span class="visually-hidden">Open member menu</span>
+        </button>
+    </div>
+
+    <div id="member-menu" class="member-menu">
+    <nav class="member-nav">
+        <ul>
+            <li><a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Dashboard</a></li>
+            <li><a href="orders.html" data-page="orders"><i class="fa-solid fa-box" aria-hidden="true"></i>Orders</a></li>
+            <li><a href="downloads.html" data-page="downloads"><i class="fa-solid fa-download" aria-hidden="true"></i>Downloads</a></li>
+            <li><a href="addresses.html" data-page="addresses"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Addresses</a></li>
+            <li><a href="payment-methods.html" data-page="payment-methods"><i class="fa-regular fa-credit-card" aria-hidden="true"></i>Payment methods</a></li>
+            <li><a href="submissions.html" data-page="submissions"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i>Submissions</a></li>
+            <li><a href="voting.html" data-page="voting"><i class="fa-solid fa-check-to-slot" aria-hidden="true"></i>Voting</a></li>
+            <li><a href="account-details.html" data-page="account-details"><i class="fa-regular fa-user" aria-hidden="true"></i>Account details</a></li>
+        </ul>
+    </nav>
+
+    <div class="member-sidebar-foot">
+        <a class="member-shop-btn" href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a>
+
+        <div class="member-profile">
+            <span class="member-avatar" data-member-avatar aria-hidden="true"><img alt="" hidden /><span>M</span></span>
+            <div class="member-profile-text">
+                <strong>Member Name</strong>
+                <span>member@email.com</span>
+            </div>
+        </div>
+
+        <a class="member-logout" href="logout.html" data-page="logout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</a>
+    </div>
+    </div>
+</aside>
+
+        <section class="member-content" aria-labelledby="member-title">
+            <header class="member-header">
+    <div>
+        <h1 id="member-title">Submissions</h1>
+        <p class="member-sub">Choose the type of submission you'd like to send to the Academy.</p>
+    </div>
+</header>
+
+<!--
+    Submission cards. To add another one, copy a whole <article class="member-card member-submission"> block
+    and change the icon, status, title, text, details and link. The grid makes room on its own.
+    Status options: status-complete (Open), status-processing (Closing soon), status-expired (Closed).
+-->
+<div class="member-submissions">
+    <article class="member-card member-submission">
+        <div class="member-card-head">
+            <span class="member-chip"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
+            <span class="status status-complete"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Open</span>
+        </div>
+        <h2>Submission type one</h2>
+        <p class="member-submission-text">Short description of this submission: what to send and who it's for.</p>
+        <dl class="member-submission-meta">
+            <div><dt>Deadline</dt><dd>To be confirmed</dd></div>
+            <div><dt>Format</dt><dd>Online form</dd></div>
+        </dl>
+        <a class="btn" href="#">Start submission<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
+
+    <article class="member-card member-submission">
+        <div class="member-card-head">
+            <span class="member-chip"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+            <span class="status status-complete"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Open</span>
+        </div>
+        <h2>Submission type two</h2>
+        <p class="member-submission-text">Short description of this submission: what to send and who it's for.</p>
+        <dl class="member-submission-meta">
+            <div><dt>Deadline</dt><dd>To be confirmed</dd></div>
+            <div><dt>Format</dt><dd>Online form</dd></div>
+        </dl>
+        <a class="btn" href="#">Start submission<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
+</div>
+
+        </section>
+    </main>
+
+    <footer id="site-footer">
+    <div id="footer-inner">
+        <div id="footer-contact">
+            <p>&copy; ACF</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/scripts-min.js"></script>
+</body>
+
+</html>

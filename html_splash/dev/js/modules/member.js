@@ -169,3 +169,19 @@ export function initMemberPhoto() {
         });
     });
 }
+
+/* ============================================
+           Voting: echo the chosen nominee
+============================================ */
+export function initVote() {
+    const select = document.querySelector("[data-vote-select]");
+    const choice = document.querySelector("[data-vote-choice]");
+    if (!select || !choice) return;
+
+    const form = select.closest("form");
+    select.addEventListener("change", () => {
+        const option = select.options[select.selectedIndex];
+        choice.textContent = option.text;
+        form.toggleAttribute("data-selected", Boolean(select.value));
+    });
+}

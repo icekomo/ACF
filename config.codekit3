@@ -263,6 +263,38 @@
       "oAP" : "\/html_splash\/deploy\/shop.html",
       "oF" : 2
     },
+    "\/html_splash\/dev\/content\/member\/submissions.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/submissions.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/submissions.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/submissions.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/content\/member\/voting.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/voting.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/voting.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/voting.html",
+      "oF" : 2
+    },
     "\/html_splash\/dev\/index.kit" : {
       "cB" : 0,
       "ft" : 2048,
