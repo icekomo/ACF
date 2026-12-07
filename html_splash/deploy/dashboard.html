@@ -48,58 +48,121 @@
         <aside id="member-sidebar" aria-label="Member area">
     <nav class="member-nav">
         <ul>
-            <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
-            <li><a href="orders.html" data-page="orders">Orders</a></li>
-            <li><a href="downloads.html" data-page="downloads">Downloads</a></li>
-            <li><a href="addresses.html" data-page="addresses">Addresses</a></li>
-            <li><a href="payment-methods.html" data-page="payment-methods">Payment methods</a></li>
-            <li><a href="account-details.html" data-page="account-details">Account details</a></li>
-            <li class="member-nav-shop"><a href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a></li>
-            <li class="member-nav-logout"><a href="logout.html" data-page="logout">Log out</a></li>
+            <li><a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Dashboard</a></li>
+            <li><a href="orders.html" data-page="orders"><i class="fa-solid fa-box" aria-hidden="true"></i>Orders</a></li>
+            <li><a href="downloads.html" data-page="downloads"><i class="fa-solid fa-download" aria-hidden="true"></i>Downloads</a></li>
+            <li><a href="addresses.html" data-page="addresses"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Addresses</a></li>
+            <li><a href="payment-methods.html" data-page="payment-methods"><i class="fa-regular fa-credit-card" aria-hidden="true"></i>Payment methods</a></li>
+            <li><a href="account-details.html" data-page="account-details"><i class="fa-regular fa-user" aria-hidden="true"></i>Account details</a></li>
         </ul>
     </nav>
+
+    <div class="member-sidebar-foot">
+        <a class="member-shop-btn" href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a>
+
+        <div class="member-profile">
+            <span class="member-avatar" aria-hidden="true">M</span>
+            <div class="member-profile-text">
+                <strong>Member Name</strong>
+                <span>member@email.com</span>
+            </div>
+        </div>
+
+        <a class="member-logout" href="logout.html" data-page="logout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</a>
+    </div>
 </aside>
 
         <section class="member-content" aria-labelledby="member-title">
             <header class="member-header">
-    <p class="eyebrow">My account</p>
-    <h1 id="member-title">Welcome back, Member</h1>
-    <p class="member-sub">Check recent orders, grab your downloads and keep your details up to date.</p>
+    <div>
+        <h1 id="member-title">Welcome back, Member</h1>
+        <p class="member-sub">Here's what's happening with your account.</p>
+    </div>
+    <a class="btn" href="shop.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Visit the shop</a>
 </header>
 
-<div class="member-cards">
-    <a class="member-card member-card-link" href="orders.html">
-        <i class="fa-solid fa-box" aria-hidden="true"></i>
-        <h2>Orders</h2>
-        <p>2 orders placed. The latest is on its way.</p>
-        <span class="member-card-more">View orders</span>
+<article class="member-hero">
+    <div class="member-hero-text">
+        <p class="member-label">Your latest order</p>
+        <p class="member-hero-amount">$48.00</p>
+        <p class="member-hero-meta">Order #1042 &middot; 2 items &middot; Placed Dec 2, 2026</p>
+    </div>
+    <div class="member-hero-side">
+        <span class="status status-processing"><i class="fa-solid fa-clock" aria-hidden="true"></i>Processing</span>
+        <a class="btn" href="orders.html">View order</a>
+    </div>
+</article>
+
+<div class="member-stats">
+    <a class="member-card member-stat" href="orders.html">
+        <span class="member-chip"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+        <p class="member-stat-number">2</p>
+        <p class="member-label">Orders placed</p>
     </a>
-    <a class="member-card member-card-link" href="downloads.html">
-        <i class="fa-solid fa-download" aria-hidden="true"></i>
-        <h2>Downloads</h2>
-        <p>1 file ready to download.</p>
-        <span class="member-card-more">Go to downloads</span>
+    <a class="member-card member-stat" href="downloads.html">
+        <span class="member-chip"><i class="fa-solid fa-download" aria-hidden="true"></i></span>
+        <p class="member-stat-number">1</p>
+        <p class="member-label">Files to download</p>
     </a>
-    <a class="member-card member-card-link" href="account-details.html">
-        <i class="fa-solid fa-user" aria-hidden="true"></i>
-        <h2>Account details</h2>
-        <p>Update your name, email and password.</p>
-        <span class="member-card-more">Edit details</span>
+    <a class="member-card member-stat" href="addresses.html">
+        <span class="member-chip"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+        <p class="member-stat-number">1</p>
+        <p class="member-label">Saved address</p>
     </a>
 </div>
 
-<div class="member-panel">
-    <div class="member-panel-head">
-        <h2>Recent order</h2>
+<section class="member-card" aria-labelledby="quick-links">
+    <h2 id="quick-links">Quick links</h2>
+    <ul class="member-quick">
+        <li><a href="shop.html"><span class="member-quick-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>Shop</a></li>
+        <li><a href="orders.html"><span class="member-quick-icon"><i class="fa-solid fa-box" aria-hidden="true"></i></span>Orders</a></li>
+        <li><a href="downloads.html"><span class="member-quick-icon"><i class="fa-solid fa-download" aria-hidden="true"></i></span>Downloads</a></li>
+        <li><a href="payment-methods.html"><span class="member-quick-icon"><i class="fa-regular fa-credit-card" aria-hidden="true"></i></span>Payments</a></li>
+        <li><a href="account-details.html"><span class="member-quick-icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span>Account</a></li>
+    </ul>
+</section>
+
+<section class="member-card member-card-flush" aria-labelledby="recent-orders">
+    <div class="member-card-head">
+        <h2 id="recent-orders">Recent orders</h2>
         <a class="member-text-link" href="orders.html">See all</a>
     </div>
-    <dl class="member-summary">
-        <div><dt>Order</dt><dd>#1042</dd></div>
-        <div><dt>Date</dt><dd>Dec 2, 2026</dd></div>
-        <div><dt>Status</dt><dd><span class="status status-processing">Processing</span></dd></div>
-        <div><dt>Total</dt><dd>$48.00</dd></div>
-    </dl>
-</div>
+    <table class="member-table">
+    <thead>
+        <tr>
+            <th scope="col">Order</th>
+            <th scope="col">Date</th>
+            <th scope="col">Status</th>
+            <th scope="col">Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td data-label="Order">
+                <div class="member-cell">
+                    <span class="member-chip member-chip-small"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+                    <div><strong>#1042</strong><small>2 items</small></div>
+                </div>
+            </td>
+            <td data-label="Date">Dec 2, 2026</td>
+            <td data-label="Status"><span class="status status-processing"><i class="fa-solid fa-clock" aria-hidden="true"></i>Processing</span></td>
+            <td data-label="Total"><strong>$48.00</strong></td>
+        </tr>
+        <tr>
+            <td data-label="Order">
+                <div class="member-cell">
+                    <span class="member-chip member-chip-small"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+                    <div><strong>#1017</strong><small>1 item</small></div>
+                </div>
+            </td>
+            <td data-label="Date">Oct 14, 2026</td>
+            <td data-label="Status"><span class="status status-complete"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Completed</span></td>
+            <td data-label="Total"><strong>$25.00</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+</section>
 
         </section>
     </main>

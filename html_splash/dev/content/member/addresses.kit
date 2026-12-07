@@ -1,13 +1,17 @@
 <header class="member-header">
-    <p class="eyebrow">My account</p>
-    <h1 id="member-title">Addresses</h1>
-    <p class="member-sub">These addresses are used at checkout by default.</p>
+    <div>
+        <h1 id="member-title">Addresses</h1>
+        <p class="member-sub">These addresses are used at checkout by default.</p>
+    </div>
 </header>
 
-<div class="member-cards member-cards-2">
+<div class="member-grid-2">
     <article class="member-card">
-        <div class="member-panel-head">
-            <h2>Billing address</h2>
+        <div class="member-card-head">
+            <div class="member-cell">
+                <span class="member-chip"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></span>
+                <h2>Billing address</h2>
+            </div>
             <a class="member-text-link" href="#">Edit</a>
         </div>
         <address>
@@ -18,10 +22,13 @@
         </address>
     </article>
     <article class="member-card">
-        <div class="member-panel-head">
-            <h2>Shipping address</h2>
-            <a class="member-text-link" href="#">Add</a>
+        <div class="member-card-head">
+            <div class="member-cell">
+                <span class="member-chip"><i class="fa-solid fa-truck" aria-hidden="true"></i></span>
+                <h2>Shipping address</h2>
+            </div>
         </div>
         <p class="member-empty">You haven't set a shipping address yet.</p>
+        <a class="btn btn-outline btn-small" href="#"><i class="fa-solid fa-plus" aria-hidden="true"></i>Add address</a>
     </article>
 </div>

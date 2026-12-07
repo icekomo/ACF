@@ -159,6 +159,14 @@
       "oAP" : "\/html_splash\/dev\/content\/member\/logout.html",
       "oF" : 1
     },
+    "\/html_splash\/dev\/content\/member\/member-orders-table.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/member-orders-table.html",
+      "oF" : 1
+    },
     "\/html_splash\/dev\/content\/member\/orders.kit" : {
       "cB" : 0,
       "ft" : 2048,

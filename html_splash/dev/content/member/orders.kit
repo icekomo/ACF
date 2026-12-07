@@ -1,35 +1,10 @@
 <header class="member-header">
-    <p class="eyebrow">My account</p>
-    <h1 id="member-title">Orders</h1>
-    <p class="member-sub">Everything you have ordered, newest first.</p>
+    <div>
+        <h1 id="member-title">Orders</h1>
+        <p class="member-sub">Everything you've ordered, newest first.</p>
+    </div>
 </header>
 
-<div class="member-panel member-panel-flush">
-    <table class="member-table">
-        <thead>
-            <tr>
-                <th scope="col">Order</th>
-                <th scope="col">Date</th>
-                <th scope="col">Status</th>
-                <th scope="col">Total</th>
-                <th scope="col"><span class="visually-hidden">Actions</span></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td data-label="Order">#1042</td>
-                <td data-label="Date">Dec 2, 2026</td>
-                <td data-label="Status"><span class="status status-processing">Processing</span></td>
-                <td data-label="Total">$48.00 for 2 items</td>
-                <td class="member-table-action"><a class="btn btn-outline btn-small" href="#">View</a></td>
-            </tr>
-            <tr>
-                <td data-label="Order">#1017</td>
-                <td data-label="Date">Oct 14, 2026</td>
-                <td data-label="Status"><span class="status status-complete">Completed</span></td>
-                <td data-label="Total">$25.00 for 1 item</td>
-                <td class="member-table-action"><a class="btn btn-outline btn-small" href="#">View</a></td>
-            </tr>
-        </tbody>
-    </table>
-</div>
+<section class="member-card member-card-flush" aria-label="Order history">
+    <!-- @import "member-orders-table.kit" -->
+</section>

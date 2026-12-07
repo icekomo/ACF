@@ -5,321 +5,536 @@
 
 // The member pages reuse the global tokens with the member palette
 .member-page {
-    --background: var(--cream);
+    --background: var(--surface);
     --text: var(--ink);
     --accent: var(--green);
     --accent-dark: var(--green-dark);
+
+    // Buttons inside the member area: sentence case, softer corners
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        border-radius: 12px;
+        padding: 13px 22px;
+        font-size: helpers.rem-calc(15);
+        letter-spacing: 0;
+        text-transform: none;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+
+    .btn-small {
+        padding: 9px 16px;
+        font-size: helpers.rem-calc(14);
+    }
+
+    .btn-outline {
+        background-color: var(--white);
+        color: var(--ink);
+        box-shadow: inset 0 0 0 1px var(--line);
+
+        &:hover {
+            background-color: var(--surface);
+            color: var(--ink);
+        }
+    }
 }
 
 // Pages in the sidebar, used to mark the current one
 $member-pages: dashboard, orders, downloads, addresses, payment-methods, account-details, shop, logout;
 
+$radius: 20px;
+
 /* ---------------- Layout: 30 / 70 split ---------------- */
 #member-area {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 32px;
+    gap: 24px;
+    padding-top: 8px;
 
     @include helpers.lg {
         grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
-        gap: 0;
+        gap: 32px;
         align-items: start;
     }
 }
 
 /* ---------------- Sidebar ---------------- */
 #member-sidebar {
-    // Small screens: one scrollable row of buttons above the content
-    border-bottom: 2px solid var(--orange);
-    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: $radius;
+    background-color: var(--white);
+    padding: 12px;
+    box-sizing: border-box;
 
     @include helpers.lg {
         position: sticky;
-        top: 32px;
-        border-bottom: none;
-        border-right: 3px solid var(--orange);
-        padding: 0 40px 0 0;
-        min-height: 520px;
+        top: 24px;
+        min-height: min(720px, calc(100vh - 48px));
+        padding: 20px 16px;
     }
 
-    @include helpers.xl {
-        padding-right: 56px;
-    }
-
-    ul {
+    .member-nav ul {
         display: flex;
-        gap: 10px;
+        gap: 4px;
         overflow-x: auto;
         scrollbar-width: none;
-        margin: 0 -16px;
-        padding: 2px 16px;
-
-        @include helpers.md {
-            flex-wrap: wrap;
-            overflow: visible;
-        }
 
         @include helpers.lg {
             flex-direction: column;
-            flex-wrap: nowrap;
-            gap: 16px;
-            margin: 0;
-            padding: 0;
+            overflow: visible;
         }
     }
 
-    li {
+    .member-nav li {
         flex: 0 0 auto;
     }
 
-    a {
+    .member-nav a,
+    .member-logout {
         display: flex;
         align-items: center;
-        gap: 10px;
-        border: 1.5px solid var(--green);
+        gap: 14px;
         border-radius: 12px;
-        padding: 10px 18px;
-        background-color: var(--white);
+        padding: 10px 14px;
         color: var(--ink);
         font-size: helpers.rem-calc(15);
-        font-weight: 600;
+        font-weight: 500;
         text-decoration: none;
         white-space: nowrap;
-        transition: background-color 0.2s, color 0.2s, transform 0.2s;
 
         @include helpers.lg {
-            padding: 18px 28px;
-            font-size: helpers.rem-calc(18);
+            padding: 13px 16px;
+            font-size: helpers.rem-calc(16);
+        }
+
+        i {
+            width: 20px;
+            color: var(--gray);
+            font-size: helpers.rem-calc(16);
+            text-align: center;
         }
 
         &:hover {
-            background-color: var(--green-tint);
-
-            @include helpers.lg {
-                transform: translateX(4px);
-            }
+            background-color: var(--surface);
         }
 
         &:focus-visible {
-            outline: 3px solid var(--orange);
+            outline: 2px solid var(--green);
             outline-offset: 2px;
-        }
-    }
-
-    // Shop stands apart from the account links
-    .member-nav-shop {
-        @include helpers.lg {
-            margin-top: 12px;
-        }
-
-        a {
-            border-color: var(--orange);
-            background-color: var(--orange);
-
-            &:hover {
-                background-color: var(--orange-tint);
-            }
-        }
-    }
-
-    .member-nav-logout a {
-        border-color: var(--card-border);
-        color: var(--gray);
-
-        &:hover {
-            border-color: var(--ink);
-            background-color: transparent;
-            color: var(--ink);
         }
     }
 }
 
+.member-sidebar-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+
+    @include helpers.lg {
+        flex-direction: column;
+        align-items: stretch;
+        flex-wrap: nowrap;
+        gap: 12px;
+        margin-top: auto;
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+    }
+}
+
+.member-shop-btn {
+    display: flex;
+    flex: 1 1 auto;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 14px;
+    padding: 12px 20px;
+    background-color: var(--orange);
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+
+    @include helpers.lg {
+        padding: 15px 20px;
+    }
+
+    &:hover {
+        background-color: var(--orange-dark);
+    }
+}
+
+.member-profile {
+    display: none;
+
+    @include helpers.lg {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border-radius: 14px;
+        padding: 12px;
+        background-color: var(--surface);
+    }
+}
+
+.member-profile-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.35;
+
+    strong {
+        font-size: helpers.rem-calc(15);
+    }
+
+    span {
+        overflow: hidden;
+        color: var(--gray);
+        font-size: helpers.rem-calc(13);
+        text-overflow: ellipsis;
+    }
+}
+
+.member-avatar {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--green);
+    color: var(--white);
+    font-weight: 600;
+}
+
+.member-avatar-large {
+    width: 96px;
+    height: 96px;
+    font-size: helpers.rem-calc(36);
+}
+
 // Current page
 @each $page in $member-pages {
-    [data-page="#{$page}"] #member-sidebar a[data-page="#{$page}"] {
-        border-color: var(--green);
-        background-color: var(--green);
-        color: var(--white);
+    [data-page="#{$page}"] #member-sidebar .member-nav a[data-page="#{$page}"],
+    [data-page="#{$page}"] #member-sidebar .member-logout[data-page="#{$page}"] {
+        background-color: var(--green-tint);
+        color: var(--green-dark);
+        font-weight: 600;
+
+        i {
+            color: var(--green);
+        }
     }
+}
+
+[data-page="shop"] .member-shop-btn {
+    box-shadow: inset 0 0 0 2px var(--ink);
 }
 
 /* ---------------- Content ---------------- */
 .member-content {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 20px;
     min-width: 0;
 
     @include helpers.lg {
-        padding-left: 56px;
-    }
-
-    @include helpers.xl {
-        padding-left: 72px;
+        gap: 24px;
     }
 
     h2 {
-        font-size: helpers.rem-calc(18);
+        font-size: helpers.rem-calc(17);
         font-weight: 600;
     }
 }
 
 .member-header {
     display: flex;
-    flex-direction: column;
-    gap: 12px;
-
-    .eyebrow {
-        color: var(--green);
-    }
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 4px;
 
     h1 {
-        font-size: helpers.rem-calc(36);
+        font-size: helpers.rem-calc(30);
         font-weight: 600;
-        letter-spacing: -0.01em;
+        letter-spacing: -0.02em;
 
         @include helpers.lg {
-            font-size: helpers.rem-calc(44);
+            font-size: helpers.rem-calc(36);
         }
     }
 }
 
 .member-sub {
+    margin-top: 6px;
     color: var(--gray);
-    font-size: helpers.rem-calc(17);
+    font-size: helpers.rem-calc(16);
+}
+
+.member-label {
+    color: var(--gray);
+    font-size: helpers.rem-calc(14);
 }
 
 .member-text-link {
     color: var(--green);
     font-size: helpers.rem-calc(14);
     font-weight: 600;
-    text-underline-offset: 3px;
+    text-decoration: none;
 
     &:hover {
-        color: var(--green-dark);
+        text-decoration: underline;
+        text-underline-offset: 3px;
     }
+}
+
+.member-text-link-muted {
+    color: var(--gray);
 }
 
 .member-empty {
     color: var(--gray);
 }
 
-/* ---------------- Cards and panels ---------------- */
-.member-panel,
+/* ---------------- Cards ---------------- */
 .member-card {
-    border: 1px solid var(--card-border);
-    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-radius: $radius;
     background-color: var(--white);
     padding: 24px;
     box-sizing: border-box;
 
     @include helpers.md {
-        padding: 28px 32px;
-    }
-}
-
-.member-panel-flush {
-    padding: 0;
-
-    @include helpers.md {
-        padding: 0;
-    }
-}
-
-.member-panel-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    margin-bottom: 16px;
-}
-
-.member-cards {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-
-    @include helpers.md {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    &.member-cards-2 {
-        @include helpers.md {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-    }
-}
-
-.member-card {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-
-    > i {
-        color: var(--green);
-        font-size: helpers.rem-calc(22);
-        margin-bottom: 6px;
-    }
-
-    p {
-        color: var(--gray);
+        padding: 28px;
     }
 
     address {
         font-style: normal;
         line-height: 1.7;
     }
-}
 
-.member-card-link {
-    text-decoration: none;
-    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
-
-    &:hover {
-        border-color: var(--green);
-        box-shadow: 0 10px 30px rgba(63, 58, 51, 0.08);
-        transform: translateY(-2px);
-    }
-
-    .member-card-more {
-        margin-top: auto;
-        padding-top: 8px;
-        color: var(--green);
-        font-size: helpers.rem-calc(14);
-        font-weight: 600;
+    .btn {
+        align-self: flex-start;
     }
 }
 
-.member-summary {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-    margin: 0;
+.member-card-flush {
+    gap: 0;
+    padding: 0;
 
     @include helpers.md {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        padding: 0;
     }
 
-    dt {
+    .member-card-head {
+        padding: 24px 24px 8px;
+
+        @include helpers.md {
+            padding: 24px 28px 8px;
+        }
+    }
+}
+
+.member-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+// Icon in a soft tinted square
+.member-chip {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: var(--green-tint);
+    color: var(--green);
+    font-size: helpers.rem-calc(18);
+}
+
+.member-chip-small {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    font-size: helpers.rem-calc(15);
+}
+
+.member-chip-brand {
+    background-color: #eef1fb;
+    color: #1a1f71;
+    font-size: helpers.rem-calc(24);
+}
+
+.member-chip-warn {
+    background-color: var(--orange-tint);
+    color: #9a4d17;
+}
+
+.member-cell {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    > div {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.35;
+    }
+
+    small {
         color: var(--gray);
         font-size: helpers.rem-calc(13);
-        margin-bottom: 4px;
+    }
+}
+
+/* ---------------- Dashboard ---------------- */
+.member-hero {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    overflow: hidden;
+    border-radius: $radius;
+    padding: 28px;
+    background-color: var(--white);
+    background-image:
+        radial-gradient(circle at 100% 0%, var(--green-tint) 0 28%, transparent 28.2%),
+        radial-gradient(circle at 100% 0%, #f5f9f3 0 46%, transparent 46.2%);
+
+    @include helpers.md {
+        padding: 36px;
+    }
+}
+
+.member-hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.member-hero-amount {
+    font-size: helpers.rem-calc(48);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+
+    @include helpers.lg {
+        font-size: helpers.rem-calc(60);
+    }
+}
+
+.member-hero-meta {
+    color: var(--gray);
+}
+
+.member-hero-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    @include helpers.md {
+        align-items: flex-end;
+    }
+}
+
+.member-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+
+    @include helpers.md {
+        gap: 20px;
     }
 
-    dd {
-        margin: 0;
-        font-weight: 600;
+    // Compact tiles on phones
+    .member-stat {
+        padding: 16px;
+
+        @include helpers.md {
+            padding: 28px;
+        }
     }
+}
+
+.member-stat {
+    gap: 4px;
+    color: inherit;
+    text-decoration: none;
+    box-shadow: inset 0 0 0 1px transparent;
+
+    &:hover {
+        box-shadow: inset 0 0 0 1px var(--green);
+    }
+
+    .member-chip {
+        margin-bottom: 12px;
+    }
+}
+
+.member-stat-number {
+    font-size: helpers.rem-calc(32);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.member-quick {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+    gap: 12px;
+
+    a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        color: var(--ink);
+        font-size: helpers.rem-calc(14);
+        text-decoration: none;
+
+        &:hover .member-quick-icon {
+            border-color: var(--green);
+            color: var(--green);
+        }
+    }
+}
+
+.member-quick-icon {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    color: var(--ink);
+    font-size: helpers.rem-calc(20);
 }
 
 /* ---------------- Status pills ---------------- */
 .status {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     border-radius: 999px;
-    padding: 3px 12px;
+    padding: 4px 12px;
     font-size: helpers.rem-calc(13);
     font-weight: 600;
-    vertical-align: middle;
+    white-space: nowrap;
 }
 
 .status-processing {
@@ -338,27 +553,28 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
     border-collapse: collapse;
 
     th {
+        background-color: #fafaf8;
         color: var(--gray);
         font-size: helpers.rem-calc(13);
-        font-weight: 600;
+        font-weight: 500;
         text-align: left;
     }
 
     th,
     td {
-        padding: 18px 24px;
-        border-bottom: 1px solid var(--card-border);
+        padding: 14px 24px;
+        border-bottom: 1px solid var(--line);
+
+        @include helpers.md {
+            padding: 16px 28px;
+        }
     }
 
     tbody tr:last-child td {
         border-bottom: none;
     }
 
-    .member-table-action {
-        text-align: right;
-    }
-
-    // Small screens: each order becomes a stacked card
+    // Small screens: each order becomes a stacked block
     @media (max-width: #{helpers.$screen-md-min - 1}) {
         thead {
             position: absolute;
@@ -371,7 +587,7 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
         tr {
             display: block;
             padding: 12px 0;
-            border-bottom: 1px solid var(--card-border);
+            border-bottom: 1px solid var(--line);
 
             &:last-child {
                 border-bottom: none;
@@ -381,6 +597,7 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
         td {
             display: flex;
             justify-content: space-between;
+            align-items: center;
             gap: 16px;
             padding: 8px 20px;
             border: none;
@@ -391,58 +608,85 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
                 font-size: helpers.rem-calc(13);
             }
         }
-
-        .member-table-action {
-            justify-content: flex-start;
-        }
     }
 }
 
-/* ---------------- Lists (downloads, payment methods) ---------------- */
-.member-list {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+/* ---------------- Rows (downloads, payment methods) ---------------- */
+.member-rows {
+    margin: 0;
 }
 
-.member-list-item {
+.member-row {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 20px;
-}
+    gap: 16px;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--line);
 
-.member-list-icon {
-    display: grid;
-    place-items: center;
-    width: 52px;
-    height: 52px;
-    border-radius: 12px;
-    background-color: var(--green-tint);
-    color: var(--green);
-    font-size: helpers.rem-calc(22);
-}
-
-.member-list-text {
-    flex: 1 1 200px;
-
-    h2 {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: 10px;
+    @include helpers.md {
+        padding: 20px 28px;
     }
 
-    p {
-        color: var(--gray);
-        font-size: helpers.rem-calc(14);
+    &:last-child {
+        border-bottom: none;
     }
 }
 
-/* ---------------- Account form ---------------- */
-.member-form {
+.member-row-text {
     display: flex;
+    flex: 1 1 180px;
     flex-direction: column;
+    line-height: 1.4;
+
+    small {
+        color: var(--gray);
+        font-size: helpers.rem-calc(13);
+    }
+}
+
+.member-grid-2 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+
+    @include helpers.md {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ---------------- Account details ---------------- */
+.member-account {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+
+    @include helpers.xl {
+        grid-template-columns: minmax(0, 1fr) 260px;
+    }
+}
+
+.member-photo {
+    align-items: center;
+    text-align: center;
+
+    @include helpers.xl {
+        order: 2;
+    }
+
+    small {
+        margin-top: -8px;
+        color: var(--gray);
+    }
+
+    .btn {
+        align-self: center;
+        margin-top: 8px;
+    }
+}
+
+.member-form {
     gap: 20px;
 
     label {
@@ -450,24 +694,23 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
         flex-direction: column;
         gap: 8px;
         font-size: helpers.rem-calc(14);
-        font-weight: 600;
+        font-weight: 500;
     }
 
     input {
-        border: 1.5px solid var(--card-border);
-        border-radius: 10px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
         padding: 12px 14px;
-        background-color: var(--cream);
+        background-color: var(--white);
         font-family: inherit;
         font-size: helpers.rem-calc(16);
         font-weight: 400;
         color: var(--ink);
-        transition: border-color 0.2s, background-color 0.2s;
 
         &:focus {
             outline: none;
             border-color: var(--green);
-            background-color: var(--white);
+            box-shadow: 0 0 0 3px var(--green-tint);
         }
     }
 
@@ -481,23 +724,18 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
         display: flex;
         flex-direction: column;
         gap: 20px;
-        margin: 12px 0 0;
+        margin: 8px 0 0;
         border: none;
-        border-top: 1px solid var(--card-border);
+        border-top: 1px solid var(--line);
         padding: 28px 0 0;
     }
 
     legend {
         float: left;
         width: 100%;
-        margin-bottom: 4px;
         padding: 0;
-        font-size: helpers.rem-calc(18);
+        font-size: helpers.rem-calc(17);
         font-weight: 600;
-    }
-
-    .btn {
-        align-self: flex-start;
     }
 }
 
@@ -513,6 +751,10 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
 
 /* ---------------- Shop ---------------- */
 .member-products {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+
     @include helpers.md {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -523,26 +765,56 @@ $member-pages: dashboard, orders, downloads, addresses, payment-methods, account
 }
 
 .member-product {
+    gap: 8px;
+
     .image-placeholder {
         min-height: 200px;
-        border-radius: 10px;
+        border-radius: 14px;
         margin-bottom: 8px;
+        background-color: var(--surface);
     }
 
     .member-price {
-        color: var(--ink);
         font-weight: 600;
     }
 
     .btn {
-        align-self: flex-start;
-        margin-top: auto;
+        margin-top: 8px;
     }
 }
 
 /* ---------------- Log out ---------------- */
+.member-logout-card {
+    align-items: center;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 48px 32px;
+    text-align: center;
+
+    @include helpers.lg {
+        margin-top: 48px;
+    }
+
+    .member-chip {
+        width: 56px;
+        height: 56px;
+        font-size: helpers.rem-calc(22);
+    }
+
+    h1 {
+        font-size: helpers.rem-calc(28);
+        font-weight: 600;
+    }
+
+    .member-sub {
+        margin-top: -4px;
+    }
+}
+
 .member-actions {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
+    margin-top: 12px;
 }

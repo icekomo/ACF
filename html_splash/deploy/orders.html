@@ -48,54 +48,75 @@
         <aside id="member-sidebar" aria-label="Member area">
     <nav class="member-nav">
         <ul>
-            <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
-            <li><a href="orders.html" data-page="orders">Orders</a></li>
-            <li><a href="downloads.html" data-page="downloads">Downloads</a></li>
-            <li><a href="addresses.html" data-page="addresses">Addresses</a></li>
-            <li><a href="payment-methods.html" data-page="payment-methods">Payment methods</a></li>
-            <li><a href="account-details.html" data-page="account-details">Account details</a></li>
-            <li class="member-nav-shop"><a href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a></li>
-            <li class="member-nav-logout"><a href="logout.html" data-page="logout">Log out</a></li>
+            <li><a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Dashboard</a></li>
+            <li><a href="orders.html" data-page="orders"><i class="fa-solid fa-box" aria-hidden="true"></i>Orders</a></li>
+            <li><a href="downloads.html" data-page="downloads"><i class="fa-solid fa-download" aria-hidden="true"></i>Downloads</a></li>
+            <li><a href="addresses.html" data-page="addresses"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Addresses</a></li>
+            <li><a href="payment-methods.html" data-page="payment-methods"><i class="fa-regular fa-credit-card" aria-hidden="true"></i>Payment methods</a></li>
+            <li><a href="account-details.html" data-page="account-details"><i class="fa-regular fa-user" aria-hidden="true"></i>Account details</a></li>
         </ul>
     </nav>
+
+    <div class="member-sidebar-foot">
+        <a class="member-shop-btn" href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a>
+
+        <div class="member-profile">
+            <span class="member-avatar" aria-hidden="true">M</span>
+            <div class="member-profile-text">
+                <strong>Member Name</strong>
+                <span>member@email.com</span>
+            </div>
+        </div>
+
+        <a class="member-logout" href="logout.html" data-page="logout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</a>
+    </div>
 </aside>
 
         <section class="member-content" aria-labelledby="member-title">
             <header class="member-header">
-    <p class="eyebrow">My account</p>
-    <h1 id="member-title">Orders</h1>
-    <p class="member-sub">Everything you have ordered, newest first.</p>
+    <div>
+        <h1 id="member-title">Orders</h1>
+        <p class="member-sub">Everything you've ordered, newest first.</p>
+    </div>
 </header>
 
-<div class="member-panel member-panel-flush">
+<section class="member-card member-card-flush" aria-label="Order history">
     <table class="member-table">
-        <thead>
-            <tr>
-                <th scope="col">Order</th>
-                <th scope="col">Date</th>
-                <th scope="col">Status</th>
-                <th scope="col">Total</th>
-                <th scope="col"><span class="visually-hidden">Actions</span></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td data-label="Order">#1042</td>
-                <td data-label="Date">Dec 2, 2026</td>
-                <td data-label="Status"><span class="status status-processing">Processing</span></td>
-                <td data-label="Total">$48.00 for 2 items</td>
-                <td class="member-table-action"><a class="btn btn-outline btn-small" href="#">View</a></td>
-            </tr>
-            <tr>
-                <td data-label="Order">#1017</td>
-                <td data-label="Date">Oct 14, 2026</td>
-                <td data-label="Status"><span class="status status-complete">Completed</span></td>
-                <td data-label="Total">$25.00 for 1 item</td>
-                <td class="member-table-action"><a class="btn btn-outline btn-small" href="#">View</a></td>
-            </tr>
-        </tbody>
-    </table>
-</div>
+    <thead>
+        <tr>
+            <th scope="col">Order</th>
+            <th scope="col">Date</th>
+            <th scope="col">Status</th>
+            <th scope="col">Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td data-label="Order">
+                <div class="member-cell">
+                    <span class="member-chip member-chip-small"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+                    <div><strong>#1042</strong><small>2 items</small></div>
+                </div>
+            </td>
+            <td data-label="Date">Dec 2, 2026</td>
+            <td data-label="Status"><span class="status status-processing"><i class="fa-solid fa-clock" aria-hidden="true"></i>Processing</span></td>
+            <td data-label="Total"><strong>$48.00</strong></td>
+        </tr>
+        <tr>
+            <td data-label="Order">
+                <div class="member-cell">
+                    <span class="member-chip member-chip-small"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+                    <div><strong>#1017</strong><small>1 item</small></div>
+                </div>
+            </td>
+            <td data-label="Date">Oct 14, 2026</td>
+            <td data-label="Status"><span class="status status-complete"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Completed</span></td>
+            <td data-label="Total"><strong>$25.00</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+</section>
 
         </section>
     </main>

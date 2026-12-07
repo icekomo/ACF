@@ -3,10 +3,6 @@
 ============= */
 @use "../helpers";
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     margin: 0;
     background-color: var(--background);

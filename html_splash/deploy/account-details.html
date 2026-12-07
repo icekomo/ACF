@@ -48,60 +48,83 @@
         <aside id="member-sidebar" aria-label="Member area">
     <nav class="member-nav">
         <ul>
-            <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
-            <li><a href="orders.html" data-page="orders">Orders</a></li>
-            <li><a href="downloads.html" data-page="downloads">Downloads</a></li>
-            <li><a href="addresses.html" data-page="addresses">Addresses</a></li>
-            <li><a href="payment-methods.html" data-page="payment-methods">Payment methods</a></li>
-            <li><a href="account-details.html" data-page="account-details">Account details</a></li>
-            <li class="member-nav-shop"><a href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a></li>
-            <li class="member-nav-logout"><a href="logout.html" data-page="logout">Log out</a></li>
+            <li><a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Dashboard</a></li>
+            <li><a href="orders.html" data-page="orders"><i class="fa-solid fa-box" aria-hidden="true"></i>Orders</a></li>
+            <li><a href="downloads.html" data-page="downloads"><i class="fa-solid fa-download" aria-hidden="true"></i>Downloads</a></li>
+            <li><a href="addresses.html" data-page="addresses"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Addresses</a></li>
+            <li><a href="payment-methods.html" data-page="payment-methods"><i class="fa-regular fa-credit-card" aria-hidden="true"></i>Payment methods</a></li>
+            <li><a href="account-details.html" data-page="account-details"><i class="fa-regular fa-user" aria-hidden="true"></i>Account details</a></li>
         </ul>
     </nav>
+
+    <div class="member-sidebar-foot">
+        <a class="member-shop-btn" href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a>
+
+        <div class="member-profile">
+            <span class="member-avatar" aria-hidden="true">M</span>
+            <div class="member-profile-text">
+                <strong>Member Name</strong>
+                <span>member@email.com</span>
+            </div>
+        </div>
+
+        <a class="member-logout" href="logout.html" data-page="logout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</a>
+    </div>
 </aside>
 
         <section class="member-content" aria-labelledby="member-title">
             <header class="member-header">
-    <p class="eyebrow">My account</p>
-    <h1 id="member-title">Account details</h1>
-    <p class="member-sub">Keep your name, email and password up to date.</p>
+    <div>
+        <h1 id="member-title">Account details</h1>
+        <p class="member-sub">Keep your name, email and password up to date.</p>
+    </div>
 </header>
 
-<form class="member-panel member-form" action="#" method="post">
-    <div class="member-form-row">
-        <label>First name
-            <input type="text" name="first_name" autocomplete="given-name" required />
-        </label>
-        <label>Last name
-            <input type="text" name="last_name" autocomplete="family-name" required />
-        </label>
-    </div>
-    <label>Display name
-        <input type="text" name="display_name" autocomplete="nickname" required />
-        <small>This is how your name appears in your account and in reviews.</small>
-    </label>
-    <label>Email address
-        <input type="email" name="email" autocomplete="email" required />
-    </label>
-
-    <fieldset>
-        <legend>Change password</legend>
-        <label>Current password
-            <input type="password" name="password_current" autocomplete="current-password" />
-        </label>
+<div class="member-account">
+    <form class="member-card member-form" action="#" method="post">
+        <h2>Profile</h2>
         <div class="member-form-row">
-            <label>New password
-                <input type="password" name="password_new" autocomplete="new-password" />
+            <label>First name
+                <input type="text" name="first_name" autocomplete="given-name" required />
             </label>
-            <label>Confirm new password
-                <input type="password" name="password_confirm" autocomplete="new-password" />
+            <label>Last name
+                <input type="text" name="last_name" autocomplete="family-name" required />
             </label>
         </div>
-        <small>Leave these blank to keep your current password.</small>
-    </fieldset>
+        <label>Display name
+            <input type="text" name="display_name" autocomplete="nickname" required />
+            <small>This is how your name appears in your account and in reviews.</small>
+        </label>
+        <label>Email address
+            <input type="email" name="email" autocomplete="email" required />
+        </label>
 
-    <button class="btn" type="submit">Save changes</button>
-</form>
+        <fieldset>
+            <legend>Change password</legend>
+            <label>Current password
+                <input type="password" name="password_current" autocomplete="current-password" />
+            </label>
+            <div class="member-form-row">
+                <label>New password
+                    <input type="password" name="password_new" autocomplete="new-password" />
+                </label>
+                <label>Confirm new password
+                    <input type="password" name="password_confirm" autocomplete="new-password" />
+                </label>
+            </div>
+            <small>Leave these blank to keep your current password.</small>
+        </fieldset>
+
+        <button class="btn" type="submit">Save changes</button>
+    </form>
+
+    <aside class="member-card member-photo">
+        <span class="member-avatar member-avatar-large" aria-hidden="true">M</span>
+        <strong>Member Name</strong>
+        <small>Member since 2026</small>
+        <a class="btn btn-outline btn-small" href="#"><i class="fa-solid fa-camera" aria-hidden="true"></i>Change photo</a>
+    </aside>
+</div>
 
         </section>
     </main>

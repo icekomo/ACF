@@ -48,33 +48,46 @@
         <aside id="member-sidebar" aria-label="Member area">
     <nav class="member-nav">
         <ul>
-            <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
-            <li><a href="orders.html" data-page="orders">Orders</a></li>
-            <li><a href="downloads.html" data-page="downloads">Downloads</a></li>
-            <li><a href="addresses.html" data-page="addresses">Addresses</a></li>
-            <li><a href="payment-methods.html" data-page="payment-methods">Payment methods</a></li>
-            <li><a href="account-details.html" data-page="account-details">Account details</a></li>
-            <li class="member-nav-shop"><a href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a></li>
-            <li class="member-nav-logout"><a href="logout.html" data-page="logout">Log out</a></li>
+            <li><a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Dashboard</a></li>
+            <li><a href="orders.html" data-page="orders"><i class="fa-solid fa-box" aria-hidden="true"></i>Orders</a></li>
+            <li><a href="downloads.html" data-page="downloads"><i class="fa-solid fa-download" aria-hidden="true"></i>Downloads</a></li>
+            <li><a href="addresses.html" data-page="addresses"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Addresses</a></li>
+            <li><a href="payment-methods.html" data-page="payment-methods"><i class="fa-regular fa-credit-card" aria-hidden="true"></i>Payment methods</a></li>
+            <li><a href="account-details.html" data-page="account-details"><i class="fa-regular fa-user" aria-hidden="true"></i>Account details</a></li>
         </ul>
     </nav>
+
+    <div class="member-sidebar-foot">
+        <a class="member-shop-btn" href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a>
+
+        <div class="member-profile">
+            <span class="member-avatar" aria-hidden="true">M</span>
+            <div class="member-profile-text">
+                <strong>Member Name</strong>
+                <span>member@email.com</span>
+            </div>
+        </div>
+
+        <a class="member-logout" href="logout.html" data-page="logout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</a>
+    </div>
 </aside>
 
         <section class="member-content" aria-labelledby="member-title">
             <header class="member-header">
-    <p class="eyebrow">My account</p>
-    <h1 id="member-title">Downloads</h1>
-    <p class="member-sub">Files from your orders, ready whenever you need them.</p>
+    <div>
+        <h1 id="member-title">Downloads</h1>
+        <p class="member-sub">Files from your orders, ready whenever you need them.</p>
+    </div>
 </header>
 
-<ul class="member-list">
-    <li class="member-panel member-list-item">
-        <div class="member-list-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></div>
-        <div class="member-list-text">
-            <h2>Member guide</h2>
-            <p>From order #1017 &middot; Never expires</p>
+<ul class="member-card member-card-flush member-rows">
+    <li class="member-row">
+        <span class="member-chip"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i></span>
+        <div class="member-row-text">
+            <strong>Member guide</strong>
+            <small>From order #1017 &middot; Never expires</small>
         </div>
-        <a class="btn btn-small" href="#" download>Download</a>
+        <a class="btn btn-outline btn-small" href="#" download><i class="fa-solid fa-download" aria-hidden="true"></i>Download</a>
     </li>
 </ul>
 
