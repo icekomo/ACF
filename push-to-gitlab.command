@@ -19,8 +19,9 @@ esac
 
 # First run: get a local copy of the GitLab repo next to this project
 if [ ! -d "$GITLAB/.git" ]; then
-    echo "No GitLab copy yet. Cloning $REPO_URL ..."
-    git clone -q "$REPO_URL" "$GITLAB" || { echo "Clone failed. Check your GitLab login."; exit 1; }
+    echo "No GitLab copy yet. Downloading $REPO_URL ..."
+    echo "(First time only. A big site can take several minutes.)"
+    git clone --progress "$REPO_URL" "$GITLAB" || { echo "Clone failed. Check your GitLab login."; exit 1; }
 fi
 
 cd "$GITLAB" || exit 1
