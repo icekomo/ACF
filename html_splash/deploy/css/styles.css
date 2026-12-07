@@ -819,16 +819,85 @@ input[type=email]::placeholder {
   place-items: center;
   width: 40px;
   height: 40px;
+  overflow: hidden;
   border-radius: 50%;
   background-color: var(--green);
   color: var(--white);
   font-weight: 600;
+}
+.member-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.member-avatar img:not([hidden]) + span {
+  display: none;
 }
 
 .member-avatar-large {
   width: 96px;
   height: 96px;
   font-size: 2.25rem;
+}
+
+.member-avatar-welcome {
+  width: 64px;
+  height: 64px;
+  font-size: 1.5rem;
+}
+@media (min-width: 992px) {
+  .member-avatar-welcome {
+    width: 80px;
+    height: 80px;
+    font-size: 1.875rem;
+  }
+}
+
+/* ---------------- Member photo upload ---------------- */
+.member-welcome {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.member-photo-upload {
+  position: relative;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.member-photo-upload .member-avatar {
+  box-shadow: 0 0 0 4px var(--white);
+}
+.member-photo-upload:hover .member-photo-edit {
+  background-color: var(--green-dark);
+}
+.member-photo-upload:focus-within {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+}
+
+.member-photo-edit {
+  position: absolute;
+  right: -2px;
+  bottom: -2px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--white);
+  border-radius: 50%;
+  background-color: var(--green);
+  color: var(--white);
+  font-size: 0.75rem;
+}
+
+.member-photo-btn {
+  cursor: pointer;
+}
+.member-photo-btn:focus-within {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
 }
 
 [data-page=dashboard] #member-sidebar .member-nav a[data-page=dashboard],
@@ -944,7 +1013,7 @@ input[type=email]::placeholder {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: center;
   gap: 16px;
   margin-bottom: 4px;
 }

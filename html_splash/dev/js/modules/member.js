@@ -106,3 +106,66 @@ export function initMembership() {
 
     renew.hidden = state === "active";
 }
+
+/* ============================================
+           Member photo
+   Front end only for now: the photo is resized and kept in
+   localStorage so it shows on every member page. Swap the
+   save step for an upload to the server when there is one.
+============================================ */
+const PHOTO_KEY = "acf-member-photo";
+
+function showPhoto(src) {
+    document.querySelectorAll("[data-member-avatar] img").forEach((img) => {
+        img.src = src;
+        img.hidden = !src;
+    });
+}
+
+function resizePhoto(file, size = 256) {
+    return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = reject;
+        reader.onload = () => {
+            const img = new Image();
+            img.onerror = reject;
+            img.onload = () => {
+                // Square crop from the centre
+                const side = Math.min(img.width, img.height);
+                const canvas = document.createElement("canvas");
+                canvas.width = canvas.height = size;
+                canvas
+                    .getContext("2d")
+                    .drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, size, size);
+                resolve(canvas.toDataURL("image/jpeg", 0.85));
+            };
+            img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+    });
+}
+
+export function initMemberPhoto() {
+    let saved = null;
+    try {
+        saved = localStorage.getItem(PHOTO_KEY);
+    } catch (e) {
+        // Storage blocked: photos just won't persist
+    }
+    if (saved) showPhoto(saved);
+
+    document.querySelectorAll("[data-member-photo-input]").forEach((input) => {
+        input.addEventListener("change", async () => {
+            const file = input.files && input.files[0];
+            if (!file || !file.type.startsWith("image/")) return;
+            const src = await resizePhoto(file);
+            showPhoto(src);
+            try {
+                localStorage.setItem(PHOTO_KEY, src);
+            } catch (e) {
+                // Storage full or blocked: keep the photo for this page only
+            }
+            input.value = "";
+        });
+    });
+}

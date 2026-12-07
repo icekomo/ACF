@@ -44,9 +44,12 @@
     </form>
 
     <aside class="member-card member-photo">
-        <span class="member-avatar member-avatar-large" aria-hidden="true">M</span>
+        <span class="member-avatar member-avatar-large" data-member-avatar aria-hidden="true"><img alt="" hidden /><span>M</span></span>
         <strong>Member Name</strong>
         <small>Member since 2026</small>
-        <a class="btn btn-outline btn-small" href="#"><i class="fa-solid fa-camera" aria-hidden="true"></i>Change photo</a>
+        <label class="btn btn-outline btn-small member-photo-btn">
+            <i class="fa-solid fa-camera" aria-hidden="true"></i>Change photo
+            <input class="visually-hidden" type="file" accept="image/*" data-member-photo-input />
+        </label>
     </aside>
 </div>

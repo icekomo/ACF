@@ -1,7 +1,16 @@
 <header class="member-header">
-    <div>
-        <h1 id="member-title">Welcome back, Member</h1>
-        <p class="member-sub">Here's what's happening with your account.</p>
+    <div class="member-welcome">
+        <!-- Member photo: click to upload. The same photo shows in the sidebar and on Account details. -->
+        <label class="member-photo-upload">
+            <span class="member-avatar member-avatar-welcome" data-member-avatar><img alt="" hidden /><span>M</span></span>
+            <span class="member-photo-edit" aria-hidden="true"><i class="fa-solid fa-camera"></i></span>
+            <input class="visually-hidden" type="file" accept="image/*" data-member-photo-input />
+            <span class="visually-hidden">Upload a photo of yourself</span>
+        </label>
+        <div>
+            <h1 id="member-title">Welcome back, Member</h1>
+            <p class="member-sub">Here's what's happening with your account.</p>
+        </div>
     </div>
     <a class="btn" href="shop.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Visit the shop</a>
 </header>
