@@ -995,43 +995,57 @@ $radius: 20px;
 }
 
 .member-submission {
-    gap: 14px;
+    gap: 0;
+    overflow: hidden;
+    padding: 0;
 
-    .member-card-head {
-        align-items: flex-start;
-        margin-bottom: 4px;
-    }
-
-    h2 {
-        font-size: helpers.rem-calc(20);
+    @include helpers.md {
+        padding: 0;
     }
 
     .btn {
+        align-self: flex-start;
         margin-top: auto;
     }
 }
 
-.member-submission-text {
-    color: var(--gray);
+.member-submission-image {
+    flex: 0 0 auto;
+    margin: 0;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    background-color: var(--surface);
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
 }
 
-.member-submission-meta {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    margin: 0 0 8px;
-    border-top: 1px solid var(--line);
-    padding-top: 16px;
+.member-submission-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 10px;
+    padding: 24px;
 
-    dt {
-        color: var(--gray);
-        font-size: helpers.rem-calc(13);
+    @include helpers.md {
+        padding: 28px;
     }
 
-    dd {
-        margin: 0;
-        font-weight: 600;
+    h2 {
+        margin-bottom: 16px;
+        font-size: helpers.rem-calc(22);
     }
+}
+
+.member-submission-label {
+    color: var(--green);
+    font-size: helpers.rem-calc(12);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
 }
 
 /* ---------------- Voting ---------------- */

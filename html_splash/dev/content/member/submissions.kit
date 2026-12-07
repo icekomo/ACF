@@ -6,36 +6,30 @@
 </header>
 
 <!--
-    Submission cards. To add another one, copy a whole <article class="member-card member-submission"> block
-    and change the icon, status, title, text, details and link. The grid makes room on its own.
-    Status options: status-complete (Open), status-processing (Closing soon), status-expired (Closed).
+    Submission cards. To add another one, copy a whole <article class="member-card member-submission"> block,
+    put its photo in deploy/img/submissions/, and change the image, label, title and link.
+    The grid makes room on its own.
 -->
 <div class="member-submissions">
     <article class="member-card member-submission">
-        <div class="member-card-head">
-            <span class="member-chip"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
-            <span class="status status-complete"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Open</span>
+        <figure class="member-submission-image">
+            <img src="img/submissions/cookbook-recipes.jpg" alt="Plated dish in a ceramic bowl" />
+        </figure>
+        <div class="member-submission-body">
+            <p class="member-submission-label">Submit your recipes to our website &amp; books</p>
+            <h2>Cookbook &amp; Website Recipes</h2>
+            <a class="btn btn-outline" href="#">Read more<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
-        <h2>Submission type one</h2>
-        <p class="member-submission-text">Short description of this submission: what to send and who it's for.</p>
-        <dl class="member-submission-meta">
-            <div><dt>Deadline</dt><dd>To be confirmed</dd></div>
-            <div><dt>Format</dt><dd>Online form</dd></div>
-        </dl>
-        <a class="btn" href="#">Start submission<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </article>
 
     <article class="member-card member-submission">
-        <div class="member-card-head">
-            <span class="member-chip"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
-            <span class="status status-complete"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Open</span>
+        <figure class="member-submission-image">
+            <img src="img/submissions/new-academician.jpg" alt="Académie Culinaire de France diploma" />
+        </figure>
+        <div class="member-submission-body">
+            <p class="member-submission-label">Submit new academician</p>
+            <h2>Submit New Academician</h2>
+            <a class="btn btn-outline" href="#">Read more<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
-        <h2>Submission type two</h2>
-        <p class="member-submission-text">Short description of this submission: what to send and who it's for.</p>
-        <dl class="member-submission-meta">
-            <div><dt>Deadline</dt><dd>To be confirmed</dd></div>
-            <div><dt>Format</dt><dd>Online form</dd></div>
-        </dl>
-        <a class="btn" href="#">Start submission<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </article>
 </div>
