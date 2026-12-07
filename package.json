@@ -1,0 +1,12 @@
+{
+  "name": "acf",
+  "version": "1.0.0",
+  "description": "ACF web experience (CodeKit project).",
+  "scripts": {},
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "gsap": "^3.15.0"
+  }
+}

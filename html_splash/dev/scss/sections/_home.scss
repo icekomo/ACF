@@ -1,0 +1,39 @@
+/* =============
+    Home
+============= */
+@use "../helpers";
+
+#home {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+
+    @include helpers.lg {
+        grid-template-columns: 1fr 1fr;
+        gap: 64px;
+    }
+
+    #home-text {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    h1 {
+        font-size: helpers.rem-calc(40);
+
+        @include helpers.lg {
+            font-size: helpers.rem-calc(56);
+        }
+    }
+
+    .home-sub {
+        color: var(--gray);
+        font-size: helpers.rem-calc(18);
+    }
+
+    #home-image {
+        margin: 0;
+    }
+}

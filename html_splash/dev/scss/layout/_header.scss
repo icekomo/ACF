@@ -1,0 +1,33 @@
+/* =============
+    Header
+============= */
+@use "../helpers";
+
+#site-header {
+    #header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: helpers.$content-max;
+        margin: 0 auto;
+        padding: 24px 16px;
+        box-sizing: border-box;
+
+        @include helpers.md {
+            padding: 32px;
+        }
+
+        @include helpers.xl {
+            padding: 32px 0;
+        }
+    }
+
+    #logo a {
+        text-decoration: none;
+    }
+
+    #mainNav a {
+        text-decoration: none;
+        font-size: helpers.rem-calc(14);
+    }
+}

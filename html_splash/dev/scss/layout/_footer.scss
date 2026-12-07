@@ -1,0 +1,35 @@
+/* =============
+    Footer
+============= */
+@use "../helpers";
+
+#site-footer {
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+
+    #footer-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        max-width: helpers.$content-max;
+        margin: 0 auto;
+        padding: 32px 16px;
+        box-sizing: border-box;
+
+        @include helpers.md {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 32px;
+        }
+
+        @include helpers.xl {
+            padding: 32px 0;
+        }
+    }
+
+    #footer-contact {
+        color: var(--gray);
+        font-size: helpers.rem-calc(14);
+    }
+}

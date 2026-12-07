@@ -1,0 +1,15 @@
+/* =============
+    Forms
+============= */
+@use "../helpers";
+
+input[type="text"],
+input[type="email"] {
+    font-family: inherit;
+    font-size: helpers.rem-calc(16);
+    color: var(--text);
+
+    &::placeholder {
+        color: var(--gray-light);
+    }
+}
