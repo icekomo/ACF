@@ -4,12 +4,9 @@
     <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Favicons: drop the files into deploy/favicon/ and uncomment -->
-    <!-- <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" /> -->
-    <!-- <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" /> -->
-    <!-- <link rel="shortcut icon" href="favicon/favicon.ico" /> -->
-    <!-- <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" /> -->
-    <!-- <link rel="manifest" href="favicon/site.webmanifest" /> -->
+    <!-- Favicon: the ACF site icon from acf-usa.org. To self-host, save it to deploy/favicon/ and point these at it. -->
+    <link rel="icon" type="image/png" href="https://acf-usa.org/wp-content/uploads/2024/03/logo-acf.png" />
+    <link rel="apple-touch-icon" href="https://acf-usa.org/wp-content/uploads/2024/03/logo-acf.png" />
 
     <!-- Fonts: swap in the ACF typefaces and update base/_typography.scss -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,6 +43,16 @@
 
     <main id="member-area" class="content-padding">
         <aside id="member-sidebar" aria-label="Member area">
+    <!-- Phones and tablets: bar with the current page and a burger button -->
+    <div class="member-menu-bar">
+        <span class="member-menu-current">My account</span>
+        <button class="member-menu-toggle" type="button" aria-expanded="false" aria-controls="member-menu">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span class="visually-hidden">Open member menu</span>
+        </button>
+    </div>
+
+    <div id="member-menu" class="member-menu">
     <nav class="member-nav">
         <ul>
             <li><a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Dashboard</a></li>
@@ -70,6 +77,7 @@
 
         <a class="member-logout" href="logout.html" data-page="logout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</a>
     </div>
+    </div>
 </aside>
 
         <section class="member-content" aria-labelledby="member-title">
@@ -80,6 +88,30 @@
     </div>
     <a class="btn" href="shop.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Visit the shop</a>
 </header>
+
+<!-- Membership: set data-start / data-end (YYYY-MM-DD). JS works out days left and shows Renew within 30 days or once expired. -->
+<article class="member-card member-membership" data-start="2026-01-01" data-end="2026-12-31" data-renew-window="30" aria-labelledby="membership-title">
+    <div class="member-card-head">
+        <div class="member-cell">
+            <span class="member-chip"><i class="fa-solid fa-id-card" aria-hidden="true"></i></span>
+            <div>
+                <h2 id="membership-title">Annual membership</h2>
+                <small data-membership-dates>Jan 1, 2026 to Dec 31, 2026</small>
+            </div>
+        </div>
+        <span class="status status-complete" data-membership-status><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Active</span>
+    </div>
+
+    <div class="member-membership-body">
+        <div>
+            <p class="member-membership-days"><span data-membership-days>&ndash;</span></p>
+            <p class="member-label" data-membership-note>Your membership is active.</p>
+        </div>
+        <a class="btn member-renew" href="shop.html" data-membership-renew hidden><i class="fa-solid fa-rotate-right" aria-hidden="true"></i>Renew membership</a>
+    </div>
+
+    <div class="member-progress" aria-hidden="true"><span data-membership-bar></span></div>
+</article>
 
 <article class="member-hero">
     <div class="member-hero-text">

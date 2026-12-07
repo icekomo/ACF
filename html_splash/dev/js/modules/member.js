@@ -8,9 +8,101 @@ export function initMember() {
 
     // Mark the current sidebar link for screen readers
     const current = document.querySelector(`#member-sidebar a[data-page="${page}"]`);
-    if (current) {
-        current.setAttribute("aria-current", "page");
-        // On small screens the nav is a scrolling row: bring the current link into view
-        current.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" });
+    if (current) current.setAttribute("aria-current", "page");
+
+    initMemberMenu(current);
+}
+
+/* ============================================
+           Burger menu (below the lg breakpoint)
+============================================ */
+function initMemberMenu(current) {
+    const sidebar = document.querySelector("#member-sidebar");
+    const toggle = sidebar && sidebar.querySelector(".member-menu-toggle");
+    if (!toggle) return;
+
+    // Only collapse the menu once JS is here to open it again
+    sidebar.classList.add("has-menu-js");
+
+    const label = sidebar.querySelector(".member-menu-current");
+    if (current && label) label.textContent = current.textContent.trim();
+
+    const icon = toggle.querySelector("i");
+    const text = toggle.querySelector(".visually-hidden");
+
+    const setOpen = (open) => {
+        sidebar.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+        icon.className = open ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+        text.textContent = open ? "Close member menu" : "Open member menu";
+    };
+
+    toggle.addEventListener("click", () => setOpen(!sidebar.classList.contains("is-open")));
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && sidebar.classList.contains("is-open")) {
+            setOpen(false);
+            toggle.focus();
+        }
+    });
+}
+
+/* ============================================
+           Membership status (dashboard)
+============================================ */
+const DAY = 24 * 60 * 60 * 1000;
+
+function parseDate(value) {
+    const [y, m, d] = value.split("-").map(Number);
+    return new Date(y, m - 1, d);
+}
+
+function formatDate(date) {
+    return date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+}
+
+export function initMembership() {
+    const card = document.querySelector(".member-membership");
+    if (!card || !card.dataset.start || !card.dataset.end) return;
+
+    const start = parseDate(card.dataset.start);
+    const end = parseDate(card.dataset.end);
+    const windowDays = Number(card.dataset.renewWindow || 30);
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    const daysLeft = Math.round((end - today) / DAY);
+    const total = Math.max(1, Math.round((end - start) / DAY));
+    const used = Math.min(100, Math.max(0, ((total - Math.max(daysLeft, 0)) / total) * 100));
+
+    const $ = (name) => card.querySelector(`[data-membership-${name}]`);
+    const status = $("status");
+    const days = $("days");
+    const note = $("note");
+    const renew = $("renew");
+
+    $("dates").textContent = `${formatDate(start)} to ${formatDate(end)}`;
+    $("bar").style.width = `${used}%`;
+
+    let state = "active";
+    if (daysLeft < 0) state = "expired";
+    else if (daysLeft <= windowDays) state = "due";
+    card.dataset.state = state;
+
+    if (state === "expired") {
+        status.className = "status status-expired";
+        status.innerHTML = '<i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>Expired';
+        days.textContent = "Expired";
+        note.textContent = `Your membership ended on ${formatDate(end)}. Renew to keep your member benefits.`;
+    } else if (state === "due") {
+        status.className = "status status-processing";
+        status.innerHTML = '<i class="fa-solid fa-clock" aria-hidden="true"></i>Renew soon';
+        days.textContent = daysLeft === 0 ? "Ends today" : `${daysLeft} ${daysLeft === 1 ? "day" : "days"} left`;
+        note.textContent = `Your membership ends on ${formatDate(end)}. Renew now so it doesn't lapse.`;
+    } else {
+        days.textContent = `${daysLeft} days left`;
+        note.textContent = `Your membership is active until ${formatDate(end)}.`;
     }
+
+    renew.hidden = state === "active";
 }

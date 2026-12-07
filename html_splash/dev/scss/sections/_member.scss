@@ -63,35 +63,21 @@ $radius: 20px;
 
 /* ---------------- Sidebar ---------------- */
 #member-sidebar {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
     border-radius: $radius;
     background-color: var(--white);
-    padding: 12px;
+    padding: 8px;
     box-sizing: border-box;
 
     @include helpers.lg {
         position: sticky;
         top: 24px;
-        min-height: min(720px, calc(100vh - 48px));
         padding: 20px 16px;
     }
 
     .member-nav ul {
         display: flex;
+        flex-direction: column;
         gap: 4px;
-        overflow-x: auto;
-        scrollbar-width: none;
-
-        @include helpers.lg {
-            flex-direction: column;
-            overflow: visible;
-        }
-    }
-
-    .member-nav li {
-        flex: 0 0 auto;
     }
 
     .member-nav a,
@@ -100,17 +86,11 @@ $radius: 20px;
         align-items: center;
         gap: 14px;
         border-radius: 12px;
-        padding: 10px 14px;
+        padding: 13px 16px;
         color: var(--ink);
-        font-size: helpers.rem-calc(15);
+        font-size: helpers.rem-calc(16);
         font-weight: 500;
         text-decoration: none;
-        white-space: nowrap;
-
-        @include helpers.lg {
-            padding: 13px 16px;
-            font-size: helpers.rem-calc(16);
-        }
 
         i {
             width: 20px;
@@ -130,19 +110,74 @@ $radius: 20px;
     }
 }
 
-.member-sidebar-foot {
+// Burger bar: phones and tablets only
+.member-menu-bar {
     display: flex;
-    flex-wrap: wrap;
+    justify-content: space-between;
     align-items: center;
-    gap: 8px;
+    gap: 16px;
+    padding: 4px 4px 4px 12px;
 
     @include helpers.lg {
-        flex-direction: column;
-        align-items: stretch;
-        flex-wrap: nowrap;
-        gap: 12px;
+        display: none;
+    }
+}
+
+.member-menu-current {
+    font-weight: 600;
+}
+
+.member-menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--surface);
+    color: var(--ink);
+    font-size: helpers.rem-calc(18);
+    cursor: pointer;
+
+    &:focus-visible {
+        outline: 2px solid var(--green);
+        outline-offset: 2px;
+    }
+}
+
+.member-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 8px 0 4px;
+
+    @include helpers.lg {
+        min-height: min(680px, calc(100vh - 88px));
+        padding: 0;
+    }
+}
+
+// Collapsed until the burger is pressed (with JS, below lg)
+@media (max-width: #{helpers.$screen-lg-min - 1}) {
+    .has-menu-js:not(.is-open) .member-menu {
+        display: none;
+    }
+
+    .has-menu-js.is-open .member-menu-bar {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 8px;
+    }
+}
+
+.member-sidebar-foot {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+
+    @include helpers.lg {
         margin-top: auto;
-        border-top: 1px solid var(--line);
         padding-top: 20px;
     }
 }
@@ -154,15 +189,11 @@ $radius: 20px;
     align-items: center;
     gap: 10px;
     border-radius: 14px;
-    padding: 12px 20px;
+    padding: 15px 20px;
     background-color: var(--orange);
     color: var(--ink);
     font-weight: 600;
     text-decoration: none;
-
-    @include helpers.lg {
-        padding: 15px 20px;
-    }
 
     &:hover {
         background-color: var(--orange-dark);
@@ -170,16 +201,12 @@ $radius: 20px;
 }
 
 .member-profile {
-    display: none;
-
-    @include helpers.lg {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        border-radius: 14px;
-        padding: 12px;
-        background-color: var(--surface);
-    }
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 14px;
+    padding: 12px;
+    background-color: var(--surface);
 }
 
 .member-profile-text {
@@ -400,6 +427,66 @@ $radius: 20px;
 }
 
 /* ---------------- Dashboard ---------------- */
+.member-membership {
+    gap: 20px;
+
+    &[data-state="due"] {
+        box-shadow: inset 0 0 0 1.5px var(--orange);
+    }
+
+    &[data-state="expired"] {
+        box-shadow: inset 0 0 0 1.5px var(--red);
+    }
+
+    .member-card-head {
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+}
+
+.member-membership-body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+
+    .btn[hidden] {
+        display: none;
+    }
+}
+
+.member-membership-days {
+    font-size: helpers.rem-calc(32);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.member-progress {
+    height: 8px;
+    overflow: hidden;
+    border-radius: 999px;
+    background-color: var(--surface);
+
+    span {
+        display: block;
+        width: 0;
+        height: 100%;
+        border-radius: inherit;
+        background-color: var(--green);
+
+        [data-state="due"] & {
+            background-color: var(--orange);
+        }
+
+        [data-state="expired"] & {
+            background-color: var(--red);
+        }
+    }
+}
+
+
 .member-hero {
     position: relative;
     display: flex;
@@ -540,6 +627,11 @@ $radius: 20px;
 .status-processing {
     background-color: var(--orange-tint);
     color: #9a4d17;
+}
+
+.status-expired {
+    background-color: var(--red-tint);
+    color: var(--red);
 }
 
 .status-complete {

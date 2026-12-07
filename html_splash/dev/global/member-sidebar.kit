@@ -1,4 +1,14 @@
 <aside id="member-sidebar" aria-label="Member area">
+    <!-- Phones and tablets: bar with the current page and a burger button -->
+    <div class="member-menu-bar">
+        <span class="member-menu-current">My account</span>
+        <button class="member-menu-toggle" type="button" aria-expanded="false" aria-controls="member-menu">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span class="visually-hidden">Open member menu</span>
+        </button>
+    </div>
+
+    <div id="member-menu" class="member-menu">
     <nav class="member-nav">
         <ul>
             <li><a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Dashboard</a></li>
@@ -22,5 +32,6 @@
         </div>
 
         <a class="member-logout" href="logout.html" data-page="logout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</a>
+    </div>
     </div>
 </aside>
