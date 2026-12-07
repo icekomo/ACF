@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Favicons: drop the files into deploy/favicon/ and uncomment -->
+    <!-- <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" /> -->
+    <!-- <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" /> -->
+    <!-- <link rel="shortcut icon" href="favicon/favicon.ico" /> -->
+    <!-- <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" /> -->
+    <!-- <link rel="manifest" href="favicon/site.webmanifest" /> -->
+
+    <!-- Fonts: swap in the ACF typefaces and update base/_typography.scss -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&display=swap"
+        rel="stylesheet" />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Addresses | My account | ACF</title>
+    <meta name="description" content="" />
+</head>
+
+<body class="member-page" data-page="addresses">
+
+    <header id="site-header">
+    <div id="header-container">
+        <section id="logo">
+            <a href="#home">
+                <!-- Swap for the logo: <img src="img/header/logo.svg" alt="ACF logo"> -->
+                <div class="logo-placeholder">ACF</div>
+            </a>
+        </section>
+
+        <nav id="mainNav">
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+</header>
+
+    <main id="member-area" class="content-padding">
+        <aside id="member-sidebar" aria-label="Member area">
+    <nav class="member-nav">
+        <ul>
+            <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
+            <li><a href="orders.html" data-page="orders">Orders</a></li>
+            <li><a href="downloads.html" data-page="downloads">Downloads</a></li>
+            <li><a href="addresses.html" data-page="addresses">Addresses</a></li>
+            <li><a href="payment-methods.html" data-page="payment-methods">Payment methods</a></li>
+            <li><a href="account-details.html" data-page="account-details">Account details</a></li>
+            <li class="member-nav-shop"><a href="shop.html" data-page="shop"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Shop</a></li>
+            <li class="member-nav-logout"><a href="logout.html" data-page="logout">Log out</a></li>
+        </ul>
+    </nav>
+</aside>
+
+        <section class="member-content" aria-labelledby="member-title">
+            <header class="member-header">
+    <p class="eyebrow">My account</p>
+    <h1 id="member-title">Addresses</h1>
+    <p class="member-sub">These addresses are used at checkout by default.</p>
+</header>
+
+<div class="member-cards member-cards-2">
+    <article class="member-card">
+        <div class="member-panel-head">
+            <h2>Billing address</h2>
+            <a class="member-text-link" href="#">Edit</a>
+        </div>
+        <address>
+            Member Name<br />
+            123 Main Street<br />
+            Springfield, IL 62701<br />
+            United States
+        </address>
+    </article>
+    <article class="member-card">
+        <div class="member-panel-head">
+            <h2>Shipping address</h2>
+            <a class="member-text-link" href="#">Add</a>
+        </div>
+        <p class="member-empty">You haven't set a shipping address yet.</p>
+    </article>
+</div>
+
+        </section>
+    </main>
+
+    <footer id="site-footer">
+    <div id="footer-inner">
+        <div id="footer-contact">
+            <p>&copy; ACF</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/scripts-min.js"></script>
+</body>
+
+</html>

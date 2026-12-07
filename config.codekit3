@@ -119,6 +119,142 @@
       "oAP" : "\/html_splash\/dev\/global\/header.html",
       "oF" : 1
     },
+    "\/html_splash\/dev\/content\/member\/account-details.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/account-details.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/content\/member\/addresses.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/addresses.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/content\/member\/dashboard.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/dashboard.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/content\/member\/downloads.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/downloads.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/content\/member\/logout.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/logout.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/content\/member\/orders.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/orders.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/content\/member\/payment-methods.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/payment-methods.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/content\/member\/shop.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/content\/member\/shop.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/global\/member-sidebar.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/global\/member-sidebar.html",
+      "oF" : 1
+    },
+    "\/html_splash\/dev\/account-details.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/account-details.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/addresses.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/addresses.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/dashboard.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/dashboard.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/downloads.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/downloads.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/logout.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/logout.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/orders.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/orders.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/payment-methods.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/payment-methods.html",
+      "oF" : 2
+    },
+    "\/html_splash\/dev\/shop.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_splash\/deploy\/shop.html",
+      "oF" : 2
+    },
     "\/html_splash\/dev\/index.kit" : {
       "cB" : 0,
       "ft" : 2048,
@@ -145,6 +281,17 @@
       "mi" : 1,
       "oA" : 1,
       "oAP" : "\/html_splash\/dev\/js\/modules\/home-min.js",
+      "oF" : 1,
+      "sC" : 3,
+      "tS" : 0
+    },
+    "\/html_splash\/dev\/js\/modules\/member.js" : {
+      "bF" : 0,
+      "ft" : 64,
+      "ma" : 0,
+      "mi" : 1,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/js\/modules\/member-min.js",
       "oF" : 1,
       "sC" : 3,
       "tS" : 0
@@ -288,6 +435,18 @@
       "ma" : 0,
       "oA" : 1,
       "oAP" : "\/html_splash\/dev\/scss\/sections\/_home.css",
+      "oF" : 1,
+      "oS" : 0,
+      "pg" : 0
+    },
+    "\/html_splash\/dev\/scss\/sections\/_member.scss" : {
+      "aP" : 0,
+      "co" : 0,
+      "ec" : 1,
+      "ft" : 4,
+      "ma" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_splash\/dev\/scss\/sections\/_member.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0

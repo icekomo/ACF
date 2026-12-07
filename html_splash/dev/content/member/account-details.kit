@@ -1,0 +1,41 @@
+<header class="member-header">
+    <p class="eyebrow">My account</p>
+    <h1 id="member-title">Account details</h1>
+    <p class="member-sub">Keep your name, email and password up to date.</p>
+</header>
+
+<form class="member-panel member-form" action="#" method="post">
+    <div class="member-form-row">
+        <label>First name
+            <input type="text" name="first_name" autocomplete="given-name" required />
+        </label>
+        <label>Last name
+            <input type="text" name="last_name" autocomplete="family-name" required />
+        </label>
+    </div>
+    <label>Display name
+        <input type="text" name="display_name" autocomplete="nickname" required />
+        <small>This is how your name appears in your account and in reviews.</small>
+    </label>
+    <label>Email address
+        <input type="email" name="email" autocomplete="email" required />
+    </label>
+
+    <fieldset>
+        <legend>Change password</legend>
+        <label>Current password
+            <input type="password" name="password_current" autocomplete="current-password" />
+        </label>
+        <div class="member-form-row">
+            <label>New password
+                <input type="password" name="password_new" autocomplete="new-password" />
+            </label>
+            <label>Confirm new password
+                <input type="password" name="password_confirm" autocomplete="new-password" />
+            </label>
+        </div>
+        <small>Leave these blank to keep your current password.</small>
+    </fieldset>
+
+    <button class="btn" type="submit">Save changes</button>
+</form>

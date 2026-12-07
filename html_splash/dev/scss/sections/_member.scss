@@ -1,0 +1,548 @@
+/* =============
+    Member area
+============= */
+@use "../helpers";
+
+// The member pages reuse the global tokens with the member palette
+.member-page {
+    --background: var(--cream);
+    --text: var(--ink);
+    --accent: var(--green);
+    --accent-dark: var(--green-dark);
+}
+
+// Pages in the sidebar, used to mark the current one
+$member-pages: dashboard, orders, downloads, addresses, payment-methods, account-details, shop, logout;
+
+/* ---------------- Layout: 30 / 70 split ---------------- */
+#member-area {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+
+    @include helpers.lg {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+        gap: 0;
+        align-items: start;
+    }
+}
+
+/* ---------------- Sidebar ---------------- */
+#member-sidebar {
+    // Small screens: one scrollable row of buttons above the content
+    border-bottom: 2px solid var(--orange);
+    padding-bottom: 20px;
+
+    @include helpers.lg {
+        position: sticky;
+        top: 32px;
+        border-bottom: none;
+        border-right: 3px solid var(--orange);
+        padding: 0 40px 0 0;
+        min-height: 520px;
+    }
+
+    @include helpers.xl {
+        padding-right: 56px;
+    }
+
+    ul {
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        margin: 0 -16px;
+        padding: 2px 16px;
+
+        @include helpers.md {
+            flex-wrap: wrap;
+            overflow: visible;
+        }
+
+        @include helpers.lg {
+            flex-direction: column;
+            flex-wrap: nowrap;
+            gap: 16px;
+            margin: 0;
+            padding: 0;
+        }
+    }
+
+    li {
+        flex: 0 0 auto;
+    }
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border: 1.5px solid var(--green);
+        border-radius: 12px;
+        padding: 10px 18px;
+        background-color: var(--white);
+        color: var(--ink);
+        font-size: helpers.rem-calc(15);
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: background-color 0.2s, color 0.2s, transform 0.2s;
+
+        @include helpers.lg {
+            padding: 18px 28px;
+            font-size: helpers.rem-calc(18);
+        }
+
+        &:hover {
+            background-color: var(--green-tint);
+
+            @include helpers.lg {
+                transform: translateX(4px);
+            }
+        }
+
+        &:focus-visible {
+            outline: 3px solid var(--orange);
+            outline-offset: 2px;
+        }
+    }
+
+    // Shop stands apart from the account links
+    .member-nav-shop {
+        @include helpers.lg {
+            margin-top: 12px;
+        }
+
+        a {
+            border-color: var(--orange);
+            background-color: var(--orange);
+
+            &:hover {
+                background-color: var(--orange-tint);
+            }
+        }
+    }
+
+    .member-nav-logout a {
+        border-color: var(--card-border);
+        color: var(--gray);
+
+        &:hover {
+            border-color: var(--ink);
+            background-color: transparent;
+            color: var(--ink);
+        }
+    }
+}
+
+// Current page
+@each $page in $member-pages {
+    [data-page="#{$page}"] #member-sidebar a[data-page="#{$page}"] {
+        border-color: var(--green);
+        background-color: var(--green);
+        color: var(--white);
+    }
+}
+
+/* ---------------- Content ---------------- */
+.member-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    min-width: 0;
+
+    @include helpers.lg {
+        padding-left: 56px;
+    }
+
+    @include helpers.xl {
+        padding-left: 72px;
+    }
+
+    h2 {
+        font-size: helpers.rem-calc(18);
+        font-weight: 600;
+    }
+}
+
+.member-header {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .eyebrow {
+        color: var(--green);
+    }
+
+    h1 {
+        font-size: helpers.rem-calc(36);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+
+        @include helpers.lg {
+            font-size: helpers.rem-calc(44);
+        }
+    }
+}
+
+.member-sub {
+    color: var(--gray);
+    font-size: helpers.rem-calc(17);
+}
+
+.member-text-link {
+    color: var(--green);
+    font-size: helpers.rem-calc(14);
+    font-weight: 600;
+    text-underline-offset: 3px;
+
+    &:hover {
+        color: var(--green-dark);
+    }
+}
+
+.member-empty {
+    color: var(--gray);
+}
+
+/* ---------------- Cards and panels ---------------- */
+.member-panel,
+.member-card {
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    background-color: var(--white);
+    padding: 24px;
+    box-sizing: border-box;
+
+    @include helpers.md {
+        padding: 28px 32px;
+    }
+}
+
+.member-panel-flush {
+    padding: 0;
+
+    @include helpers.md {
+        padding: 0;
+    }
+}
+
+.member-panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.member-cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+
+    @include helpers.md {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    &.member-cards-2 {
+        @include helpers.md {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+}
+
+.member-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    > i {
+        color: var(--green);
+        font-size: helpers.rem-calc(22);
+        margin-bottom: 6px;
+    }
+
+    p {
+        color: var(--gray);
+    }
+
+    address {
+        font-style: normal;
+        line-height: 1.7;
+    }
+}
+
+.member-card-link {
+    text-decoration: none;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+
+    &:hover {
+        border-color: var(--green);
+        box-shadow: 0 10px 30px rgba(63, 58, 51, 0.08);
+        transform: translateY(-2px);
+    }
+
+    .member-card-more {
+        margin-top: auto;
+        padding-top: 8px;
+        color: var(--green);
+        font-size: helpers.rem-calc(14);
+        font-weight: 600;
+    }
+}
+
+.member-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 0;
+
+    @include helpers.md {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    dt {
+        color: var(--gray);
+        font-size: helpers.rem-calc(13);
+        margin-bottom: 4px;
+    }
+
+    dd {
+        margin: 0;
+        font-weight: 600;
+    }
+}
+
+/* ---------------- Status pills ---------------- */
+.status {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: helpers.rem-calc(13);
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+.status-processing {
+    background-color: var(--orange-tint);
+    color: #9a4d17;
+}
+
+.status-complete {
+    background-color: var(--green-tint);
+    color: var(--green-dark);
+}
+
+/* ---------------- Orders table ---------------- */
+.member-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th {
+        color: var(--gray);
+        font-size: helpers.rem-calc(13);
+        font-weight: 600;
+        text-align: left;
+    }
+
+    th,
+    td {
+        padding: 18px 24px;
+        border-bottom: 1px solid var(--card-border);
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    .member-table-action {
+        text-align: right;
+    }
+
+    // Small screens: each order becomes a stacked card
+    @media (max-width: #{helpers.$screen-md-min - 1}) {
+        thead {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0 0 0 0);
+        }
+
+        tr {
+            display: block;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--card-border);
+
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+
+        td {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 8px 20px;
+            border: none;
+
+            &[data-label]::before {
+                content: attr(data-label);
+                color: var(--gray);
+                font-size: helpers.rem-calc(13);
+            }
+        }
+
+        .member-table-action {
+            justify-content: flex-start;
+        }
+    }
+}
+
+/* ---------------- Lists (downloads, payment methods) ---------------- */
+.member-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.member-list-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.member-list-icon {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background-color: var(--green-tint);
+    color: var(--green);
+    font-size: helpers.rem-calc(22);
+}
+
+.member-list-text {
+    flex: 1 1 200px;
+
+    h2 {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+    }
+
+    p {
+        color: var(--gray);
+        font-size: helpers.rem-calc(14);
+    }
+}
+
+/* ---------------- Account form ---------------- */
+.member-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    label {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        font-size: helpers.rem-calc(14);
+        font-weight: 600;
+    }
+
+    input {
+        border: 1.5px solid var(--card-border);
+        border-radius: 10px;
+        padding: 12px 14px;
+        background-color: var(--cream);
+        font-family: inherit;
+        font-size: helpers.rem-calc(16);
+        font-weight: 400;
+        color: var(--ink);
+        transition: border-color 0.2s, background-color 0.2s;
+
+        &:focus {
+            outline: none;
+            border-color: var(--green);
+            background-color: var(--white);
+        }
+    }
+
+    small {
+        color: var(--gray);
+        font-size: helpers.rem-calc(13);
+        font-weight: 400;
+    }
+
+    fieldset {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin: 12px 0 0;
+        border: none;
+        border-top: 1px solid var(--card-border);
+        padding: 28px 0 0;
+    }
+
+    legend {
+        float: left;
+        width: 100%;
+        margin-bottom: 4px;
+        padding: 0;
+        font-size: helpers.rem-calc(18);
+        font-weight: 600;
+    }
+
+    .btn {
+        align-self: flex-start;
+    }
+}
+
+.member-form-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+
+    @include helpers.md {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ---------------- Shop ---------------- */
+.member-products {
+    @include helpers.md {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include helpers.xl {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.member-product {
+    .image-placeholder {
+        min-height: 200px;
+        border-radius: 10px;
+        margin-bottom: 8px;
+    }
+
+    .member-price {
+        color: var(--ink);
+        font-weight: 600;
+    }
+
+    .btn {
+        align-self: flex-start;
+        margin-top: auto;
+    }
+}
+
+/* ---------------- Log out ---------------- */
+.member-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
