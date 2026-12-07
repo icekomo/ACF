@@ -1,0 +1,23 @@
+/* =============
+    Buttons
+============= */
+@use "../helpers";
+
+.btn {
+    border: none;
+    border-radius: 999px;
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 14px 28px;
+    font-family: inherit;
+    font-size: helpers.rem-calc(13);
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.25s;
+
+    &:hover {
+        background-color: var(--accent-dark);
+    }
+}
