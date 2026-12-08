@@ -41,6 +41,14 @@
       "oAP" : "\/html_member\/deploy\/addresses.html",
       "oF" : 0
     },
+    "\/html_member\/deploy\/bylaws.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/bylaws.html",
+      "oF" : 0
+    },
     "\/html_member\/deploy\/css\/.gitkeep" : {
       "cB" : 0,
       "ft" : 8192,
@@ -209,6 +217,14 @@
       "oAP" : "\/html_member\/deploy\/addresses.html",
       "oF" : 2
     },
+    "\/html_member\/dev\/bylaws.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/bylaws.html",
+      "oF" : 2
+    },
     "\/html_member\/dev\/content\/home.kit" : {
       "cB" : 0,
       "ft" : 2048,
@@ -231,6 +247,14 @@
       "hM" : 0,
       "oA" : 1,
       "oAP" : "\/html_member\/dev\/content\/member\/addresses.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/content\/member\/bylaws.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/bylaws.html",
       "oF" : 1
     },
     "\/html_member\/dev\/content\/member\/dashboard.kit" : {
@@ -352,22 +376,6 @@
       "oA" : 1,
       "oAP" : "\/html_member\/dev\/global\/member-sidebar.html",
       "oF" : 1
-    },
-    "\/html_member\/dev\/content\/member\/bylaws.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 1,
-      "oAP" : "\/html_member\/dev\/content\/member\/bylaws.html",
-      "oF" : 1
-    },
-    "\/html_member\/dev\/bylaws.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/bylaws.html",
-      "oF" : 2
     },
     "\/html_member\/dev\/index.kit" : {
       "cB" : 0,
@@ -667,6 +675,14 @@
       "pME" : 1,
       "rFN" : 0,
       "uCM" : 0
+    },
+    "\/setup-autosync.command" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/setup-autosync.command",
+      "oF" : 0
     }
   },
   "hooks" : [

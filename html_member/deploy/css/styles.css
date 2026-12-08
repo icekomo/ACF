@@ -2045,6 +2045,13 @@ input[type=email]::placeholder {
   font-size: 0.875rem;
 }
 
+.member-article-title small {
+  display: block;
+  color: var(--green);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
 .member-article-body {
   display: flex;
   flex-direction: column;
@@ -2075,4 +2082,19 @@ input[type=email]::placeholder {
 }
 .member-article-body ul li {
   list-style: disc;
+}
+.member-article-body li > ul,
+.member-article-body li > p {
+  margin-top: 6px;
+}
+.member-article-body .member-clauses {
+  gap: 18px;
+  padding-left: 0;
+}
+.member-article-body .member-clauses > li {
+  list-style: none;
+}
+.member-article-body .member-clause {
+  color: var(--green);
+  font-weight: 600;
 }
