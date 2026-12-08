@@ -154,18 +154,41 @@ export function initMemberPhoto() {
     }
     if (saved) showPhoto(saved);
 
+    const usePhoto = async (file, input) => {
+        if (!file || !file.type.startsWith("image/")) return;
+        const name = input.closest("[data-member-dropzone]")?.querySelector("[data-member-dropzone-name]");
+        if (name) name.textContent = file.name;
+        const src = await resizePhoto(file);
+        showPhoto(src);
+        try {
+            localStorage.setItem(PHOTO_KEY, src);
+        } catch (e) {
+            // Storage full or blocked: keep the photo for this page only
+        }
+    };
+
     document.querySelectorAll("[data-member-photo-input]").forEach((input) => {
-        input.addEventListener("change", async () => {
-            const file = input.files && input.files[0];
-            if (!file || !file.type.startsWith("image/")) return;
-            const src = await resizePhoto(file);
-            showPhoto(src);
-            try {
-                localStorage.setItem(PHOTO_KEY, src);
-            } catch (e) {
-                // Storage full or blocked: keep the photo for this page only
-            }
-            input.value = "";
+        input.addEventListener("change", () => {
+            // The file stays on the input so the form can send it once there is a backend
+            usePhoto(input.files && input.files[0], input);
+        });
+    });
+
+    // Drag and drop onto the Account details upload box
+    document.querySelectorAll("[data-member-dropzone]").forEach((zone) => {
+        const input = zone.querySelector("[data-member-photo-input]");
+        ["dragenter", "dragover"].forEach((type) =>
+            zone.addEventListener(type, (event) => {
+                event.preventDefault();
+                zone.classList.add("is-dragging");
+            })
+        );
+        ["dragleave", "drop"].forEach((type) =>
+            zone.addEventListener(type, () => zone.classList.remove("is-dragging"))
+        );
+        zone.addEventListener("drop", (event) => {
+            event.preventDefault();
+            usePhoto(event.dataTransfer.files[0], input);
         });
     });
 }

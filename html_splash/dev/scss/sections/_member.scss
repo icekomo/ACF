@@ -891,6 +891,7 @@ $radius: 20px;
         display: flex;
         flex-direction: column;
         gap: 20px;
+        min-width: 0;
         margin: 8px 0 0;
         border: none;
         border-top: 1px solid var(--line);
@@ -903,6 +904,92 @@ $radius: 20px;
         padding: 0;
         font-size: helpers.rem-calc(17);
         font-weight: 600;
+    }
+}
+
+.member-form {
+    input::placeholder {
+        color: var(--gray-light);
+    }
+
+    select {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px 10px;
+        background-color: var(--white);
+        font-family: inherit;
+        font-size: helpers.rem-calc(16);
+        color: var(--ink);
+
+        &:focus {
+            outline: none;
+            border-color: var(--green);
+            box-shadow: 0 0 0 3px var(--green-tint);
+        }
+    }
+}
+
+// Country code + number on one line
+.member-phone {
+    display: flex;
+    gap: 8px;
+
+    select {
+        flex: 0 0 auto;
+    }
+
+    input {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+.member-upload-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+}
+
+.member-upload-label {
+    font-size: helpers.rem-calc(14);
+    font-weight: 500;
+}
+
+.member-form .member-dropzone {
+    align-items: center;
+    gap: 6px;
+    border: 1.5px dashed var(--line);
+    border-radius: 14px;
+    padding: 32px 20px;
+    background-color: #fafaf8;
+    color: var(--ink);
+    font-weight: 400;
+    text-align: center;
+    cursor: pointer;
+
+    i {
+        margin-bottom: 4px;
+        color: var(--green);
+        font-size: helpers.rem-calc(26);
+    }
+
+    u {
+        color: var(--green);
+        font-weight: 600;
+        text-underline-offset: 3px;
+    }
+
+    &:hover,
+    &.is-dragging {
+        border-color: var(--green);
+        background-color: var(--green-tint);
+    }
+
+    &:focus-within {
+        outline: 2px solid var(--green);
+        outline-offset: 2px;
     }
 }
 

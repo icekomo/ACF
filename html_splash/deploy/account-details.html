@@ -86,46 +86,60 @@
             <header class="member-header">
     <div>
         <h1 id="member-title">Account details</h1>
-        <p class="member-sub">Keep your name, email and password up to date.</p>
+        <p class="member-sub">Keep your name and work contact information up to date.</p>
     </div>
 </header>
 
 <div class="member-account">
-    <form class="member-card member-form" action="#" method="post">
-        <h2>Profile</h2>
+    <form class="member-card member-form" action="#" method="post" enctype="multipart/form-data">
+        <h2>Your name</h2>
         <div class="member-form-row">
-            <label>First name
-                <input type="text" name="first_name" autocomplete="given-name" required />
+            <label>First Name
+                <input type="text" name="first_name" placeholder="First Name" autocomplete="given-name" required />
             </label>
-            <label>Last name
-                <input type="text" name="last_name" autocomplete="family-name" required />
+            <label>Last Name
+                <input type="text" name="last_name" placeholder="Last Name" autocomplete="family-name" required />
             </label>
         </div>
-        <label>Display name
-            <input type="text" name="display_name" autocomplete="nickname" required />
-            <small>This is how your name appears in your account and in reviews.</small>
-        </label>
-        <label>Email address
-            <input type="email" name="email" autocomplete="email" required />
-        </label>
 
         <fieldset>
-            <legend>Change password</legend>
-            <label>Current password
-                <input type="password" name="password_current" autocomplete="current-password" />
+            <legend>Work contact information</legend>
+            <label>Business Name
+                <input type="text" name="business_name" placeholder="Business Name" autocomplete="organization" />
             </label>
-            <div class="member-form-row">
-                <label>New password
-                    <input type="password" name="password_new" autocomplete="new-password" />
-                </label>
-                <label>Confirm new password
-                    <input type="password" name="password_confirm" autocomplete="new-password" />
-                </label>
-            </div>
-            <small>Leave these blank to keep your current password.</small>
+            <label>Position / Title
+                <input type="text" name="position" placeholder="Position / Title" autocomplete="organization-title" />
+            </label>
+            <label>Work Email
+                <input type="email" name="work_email" placeholder="Work Email" autocomplete="work email" />
+            </label>
+            <label>Work Website / URL
+                <input type="url" name="work_website" placeholder="https://" autocomplete="url" />
+            </label>
+            <label>Work Phone Number
+                <span class="member-phone">
+                    <select name="work_phone_country" aria-label="Country code">
+                        <option value="+1" selected>&#127482;&#127480; +1</option>
+                        <option value="+1">&#127464;&#127462; +1</option>
+                        <option value="+33">&#127467;&#127479; +33</option>
+                        <option value="+44">&#127468;&#127463; +44</option>
+                    </select>
+                    <input type="tel" name="work_phone" placeholder="Work Phone Number" autocomplete="work tel-national" />
+                </span>
+            </label>
         </fieldset>
 
-        <button class="btn" type="submit">Save changes</button>
+        <div class="member-upload-field">
+            <span class="member-upload-label" id="photo-upload-label">Upload Your Updated Photo (If Applicable)</span>
+            <label class="member-dropzone" data-member-dropzone aria-labelledby="photo-upload-label">
+                <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+                <span>Drag &amp; Drop Files, <u>Choose Files to Upload</u></span>
+                <small data-member-dropzone-name>JPG or PNG</small>
+                <input class="visually-hidden" type="file" name="photo" accept="image/*" data-member-photo-input />
+            </label>
+        </div>
+
+        <button class="btn" type="submit">Next<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
     </form>
 
     <aside class="member-card member-photo">
