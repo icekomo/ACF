@@ -214,18 +214,55 @@ export function initVote() {
 ============================================ */
 export function initBylaws() {
     const toggle = document.querySelector("[data-bylaw-toggle]");
-    if (!toggle) return;
+    const filter = document.querySelector("[data-bylaw-filter]");
     const articles = [...document.querySelectorAll(".member-article")];
+    const visible = () => articles.filter((a) => !a.closest(".member-bylaw-part").hidden);
 
     const sync = () => {
-        const allOpen = articles.every((a) => a.open);
-        toggle.textContent = allOpen ? "Collapse all" : "Expand all";
+        if (!toggle) return;
+        const shown = visible();
+        toggle.textContent = shown.length && shown.every((a) => a.open) ? "Collapse all" : "Expand all";
     };
 
-    toggle.addEventListener("click", () => {
-        const open = !articles.every((a) => a.open);
-        articles.forEach((a) => (a.open = open));
+    if (toggle) {
+        toggle.addEventListener("click", () => {
+            const shown = visible();
+            const open = !shown.every((a) => a.open);
+            shown.forEach((a) => (a.open = open));
+            sync();
+        });
+        articles.forEach((a) => a.addEventListener("toggle", sync));
+    }
+
+    if (!filter) return;
+    const boxes = [...filter.querySelectorAll("[data-filter]")];
+    const count = filter.querySelector("[data-bylaw-count]");
+    const reset = filter.querySelector("[data-bylaw-reset]");
+
+    // Message shown when every box is unticked
+    const empty = document.createElement("p");
+    empty.className = "member-bylaw-empty";
+    empty.textContent = "No sections selected. Tick a section above to see its articles.";
+    empty.hidden = true;
+    filter.after(empty);
+
+    const apply = () => {
+        boxes.forEach((box) => {
+            const section = document.getElementById(box.value);
+            if (section) section.hidden = !box.checked;
+        });
+        const n = visible().length;
+        count.textContent = `Showing ${n} ${n === 1 ? "article" : "articles"}`;
+        reset.hidden = boxes.every((box) => box.checked);
+        empty.hidden = n > 0;
         sync();
+    };
+
+    boxes.forEach((box) => box.addEventListener("change", apply));
+    reset.addEventListener("click", () => {
+        boxes.forEach((box) => (box.checked = true));
+        apply();
     });
-    articles.forEach((a) => a.addEventListener("toggle", sync));
+    filter.addEventListener("submit", (event) => event.preventDefault());
+    apply();
 }

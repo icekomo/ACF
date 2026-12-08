@@ -19,11 +19,32 @@
     </a>
 </div>
 
-<nav class="member-jump" aria-label="By-law sections">
-    <a href="#bylaw">By-law</a>
-    <a href="#internal-rules">Internal Rules</a>
-    <a href="#delegations">General Regulations</a>
-</nav>
+<!-- Filter: one checkbox per section. data-filter must match the section's id. -->
+<form class="member-filter" aria-labelledby="bylaw-filter-title" data-bylaw-filter>
+    <div class="member-filter-head">
+        <span class="member-chip member-chip-small"><i class="fa-solid fa-filter" aria-hidden="true"></i></span>
+        <span id="bylaw-filter-title" class="member-filter-title">Filter sections</span>
+        <span class="member-filter-count" aria-live="polite" data-bylaw-count>Showing 21 articles</span>
+        <button class="member-text-link member-filter-reset" type="button" data-bylaw-reset hidden>Show all</button>
+    </div>
+    <div class="member-filter-options">
+        <label class="member-filter-option">
+            <input type="checkbox" value="bylaw" checked data-filter />
+            <span class="member-filter-box" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+            By-law <span class="member-filter-num">13</span>
+        </label>
+        <label class="member-filter-option">
+            <input type="checkbox" value="internal-rules" checked data-filter />
+            <span class="member-filter-box" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+            Internal Rules <span class="member-filter-num">3</span>
+        </label>
+        <label class="member-filter-option">
+            <input type="checkbox" value="delegations" checked data-filter />
+            <span class="member-filter-box" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+            General Regulations <span class="member-filter-num">5</span>
+        </label>
+    </div>
+</form>
 
 <section class="member-bylaw-part" id="bylaw" aria-labelledby="bylaw-title">
     <h2 id="bylaw-title">By-law</h2>
