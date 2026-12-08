@@ -1,0 +1,279 @@
+export function initMember() {
+/* ============================================
+           Member area
+============================================ */
+
+    const page = document.body.dataset.page;
+    if (!page) return;
+
+    // Mark the current sidebar link for screen readers
+    const current = document.querySelector(`#member-sidebar a[data-page="${page}"]`);
+    if (current) current.setAttribute("aria-current", "page");
+
+    initMemberMenu(current);
+}
+
+/* ============================================
+           Burger menu (below the lg breakpoint)
+============================================ */
+function initMemberMenu(current) {
+    const sidebar = document.querySelector("#member-sidebar");
+    const toggle = sidebar && sidebar.querySelector(".member-menu-toggle");
+    if (!toggle) return;
+
+    // Only collapse the menu once JS is here to open it again
+    sidebar.classList.add("has-menu-js");
+
+    const label = sidebar.querySelector(".member-menu-current");
+    if (current && label) label.textContent = current.textContent.trim();
+
+    const icon = toggle.querySelector("i");
+    const text = toggle.querySelector(".visually-hidden");
+
+    const setOpen = (open) => {
+        sidebar.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+        icon.className = open ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+        text.textContent = open ? "Close member menu" : "Open member menu";
+    };
+
+    toggle.addEventListener("click", () => setOpen(!sidebar.classList.contains("is-open")));
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && sidebar.classList.contains("is-open")) {
+            setOpen(false);
+            toggle.focus();
+        }
+    });
+}
+
+/* ============================================
+           Membership status (dashboard)
+============================================ */
+const DAY = 24 * 60 * 60 * 1000;
+
+function parseDate(value) {
+    const [y, m, d] = value.split("-").map(Number);
+    return new Date(y, m - 1, d);
+}
+
+function formatDate(date) {
+    return date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+}
+
+export function initMembership() {
+    const card = document.querySelector(".member-membership");
+    if (!card || !card.dataset.start || !card.dataset.end) return;
+
+    const start = parseDate(card.dataset.start);
+    const end = parseDate(card.dataset.end);
+    const windowDays = Number(card.dataset.renewWindow || 30);
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    const daysLeft = Math.round((end - today) / DAY);
+    const total = Math.max(1, Math.round((end - start) / DAY));
+    const used = Math.min(100, Math.max(0, ((total - Math.max(daysLeft, 0)) / total) * 100));
+
+    const $ = (name) => card.querySelector(`[data-membership-${name}]`);
+    const status = $("status");
+    const days = $("days");
+    const note = $("note");
+    const renew = $("renew");
+
+    $("dates").textContent = `${formatDate(start)} to ${formatDate(end)}`;
+    $("bar").style.width = `${used}%`;
+
+    let state = "active";
+    if (daysLeft < 0) state = "expired";
+    else if (daysLeft <= windowDays) state = "due";
+    card.dataset.state = state;
+
+    if (state === "expired") {
+        status.className = "status status-expired";
+        status.innerHTML = '<i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>Expired';
+        days.textContent = "Expired";
+        note.textContent = `Your membership ended on ${formatDate(end)}. Renew to keep your member benefits.`;
+    } else if (state === "due") {
+        status.className = "status status-processing";
+        status.innerHTML = '<i class="fa-solid fa-clock" aria-hidden="true"></i>Renew soon';
+        days.textContent = daysLeft === 0 ? "Ends today" : `${daysLeft} ${daysLeft === 1 ? "day" : "days"} left`;
+        note.textContent = `Your membership ends on ${formatDate(end)}. Renew now so it doesn't lapse.`;
+    } else {
+        days.textContent = `${daysLeft} days left`;
+        note.textContent = `Your membership is active until ${formatDate(end)}.`;
+    }
+
+    renew.hidden = state === "active";
+}
+
+/* ============================================
+           Member photo
+   Front end only for now: the photo is resized and kept in
+   localStorage so it shows on every member page. Swap the
+   save step for an upload to the server when there is one.
+============================================ */
+const PHOTO_KEY = "acf-member-photo";
+
+function showPhoto(src) {
+    document.querySelectorAll("[data-member-avatar] img").forEach((img) => {
+        img.src = src;
+        img.hidden = !src;
+    });
+}
+
+function resizePhoto(file, size = 256) {
+    return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = reject;
+        reader.onload = () => {
+            const img = new Image();
+            img.onerror = reject;
+            img.onload = () => {
+                // Square crop from the centre
+                const side = Math.min(img.width, img.height);
+                const canvas = document.createElement("canvas");
+                canvas.width = canvas.height = size;
+                canvas
+                    .getContext("2d")
+                    .drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, size, size);
+                resolve(canvas.toDataURL("image/jpeg", 0.85));
+            };
+            img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+    });
+}
+
+export function initMemberPhoto() {
+    let saved = null;
+    try {
+        saved = localStorage.getItem(PHOTO_KEY);
+    } catch (e) {
+        // Storage blocked: photos just won't persist
+    }
+    if (saved) showPhoto(saved);
+
+    const usePhoto = (file, input) => {
+        if (!file || !file.type.startsWith("image/")) return;
+        const zone = input.closest("[data-member-dropzone]");
+        const name = zone && zone.querySelector("[data-member-dropzone-name]");
+        if (name) name.textContent = file.name;
+        resizePhoto(file).then((src) => {
+            showPhoto(src);
+            try {
+                localStorage.setItem(PHOTO_KEY, src);
+            } catch (e) {
+                // Storage full or blocked: keep the photo for this page only
+            }
+        });
+    };
+
+    document.querySelectorAll("[data-member-photo-input]").forEach((input) => {
+        input.addEventListener("change", () => {
+            // The file stays on the input so the form can send it once there is a backend
+            usePhoto(input.files && input.files[0], input);
+        });
+    });
+
+    // Drag and drop onto the Account details upload box
+    document.querySelectorAll("[data-member-dropzone]").forEach((zone) => {
+        const input = zone.querySelector("[data-member-photo-input]");
+        ["dragenter", "dragover"].forEach((type) =>
+            zone.addEventListener(type, (event) => {
+                event.preventDefault();
+                zone.classList.add("is-dragging");
+            })
+        );
+        ["dragleave", "drop"].forEach((type) =>
+            zone.addEventListener(type, () => zone.classList.remove("is-dragging"))
+        );
+        zone.addEventListener("drop", (event) => {
+            event.preventDefault();
+            usePhoto(event.dataTransfer.files[0], input);
+        });
+    });
+}
+
+/* ============================================
+           Voting: echo the chosen nominee
+============================================ */
+export function initVote() {
+    const select = document.querySelector("[data-vote-select]");
+    const choice = document.querySelector("[data-vote-choice]");
+    if (!select || !choice) return;
+
+    const form = select.closest("form");
+    select.addEventListener("change", () => {
+        const option = select.options[select.selectedIndex];
+        choice.textContent = option.text;
+        form.toggleAttribute("data-selected", Boolean(select.value));
+    });
+}
+
+/* ============================================
+           By-laws: expand / collapse all
+============================================ */
+export function initBylaws() {
+    const toggle = document.querySelector("[data-bylaw-toggle]");
+    const filter = document.querySelector("[data-bylaw-filter]");
+    const articles = [...document.querySelectorAll(".member-article")];
+    const visible = () => articles.filter((a) => !a.closest(".member-bylaw-part").hidden);
+
+    const sync = () => {
+        if (!toggle) return;
+        const shown = visible();
+        toggle.textContent = shown.length && shown.every((a) => a.open) ? "Collapse all" : "Expand all";
+    };
+
+    if (toggle) {
+        toggle.addEventListener("click", () => {
+            const shown = visible();
+            const open = !shown.every((a) => a.open);
+            shown.forEach((a) => (a.open = open));
+            sync();
+        });
+        articles.forEach((a) => a.addEventListener("toggle", sync));
+    }
+
+    if (!filter) return;
+    const boxes = [...filter.querySelectorAll("[data-filter]")];
+    const count = filter.querySelector("[data-bylaw-count]");
+    const reset = filter.querySelector("[data-bylaw-reset]");
+
+    // Message shown when every box is unticked
+    const empty = document.createElement("p");
+    empty.className = "member-bylaw-empty";
+    empty.textContent = "No sections selected. Tick a section above to see its articles.";
+    empty.hidden = true;
+    filter.after(empty);
+
+    const apply = () => {
+        boxes.forEach((box) => {
+            const section = document.getElementById(box.value);
+            if (section) section.hidden = !box.checked;
+        });
+        const n = visible().length;
+        count.textContent = `Showing ${n} ${n === 1 ? "article" : "articles"}`;
+        reset.hidden = boxes.every((box) => box.checked);
+        empty.hidden = n > 0;
+        sync();
+    };
+
+    boxes.forEach((box) => box.addEventListener("change", apply));
+    reset.addEventListener("click", () => {
+        boxes.forEach((box) => (box.checked = true));
+        apply();
+    });
+    filter.addEventListener("submit", (event) => event.preventDefault());
+    apply();
+}
+
+/* ============================================
+           Footer: keep the copyright year current
+============================================ */
+export function initFooter() {
+    document.querySelectorAll("[data-year]").forEach((el) => {
+        el.textContent = String(new Date().getFullYear());
+    });
+}

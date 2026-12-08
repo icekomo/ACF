@@ -1,0 +1,69 @@
+<header class="member-header">
+    <div>
+        <h1 id="member-title">Account details</h1>
+        <p class="member-sub">Keep your name and work contact information up to date.</p>
+    </div>
+</header>
+
+<div class="member-account">
+    <form class="member-card member-form" action="#" method="post" enctype="multipart/form-data">
+        <h2>Your name</h2>
+        <div class="member-form-row">
+            <label>First Name
+                <input type="text" name="first_name" placeholder="First Name" autocomplete="given-name" required />
+            </label>
+            <label>Last Name
+                <input type="text" name="last_name" placeholder="Last Name" autocomplete="family-name" required />
+            </label>
+        </div>
+
+        <fieldset>
+            <legend>Work contact information</legend>
+            <label>Business Name
+                <input type="text" name="business_name" placeholder="Business Name" autocomplete="organization" />
+            </label>
+            <label>Position / Title
+                <input type="text" name="position" placeholder="Position / Title" autocomplete="organization-title" />
+            </label>
+            <label>Work Email
+                <input type="email" name="work_email" placeholder="Work Email" autocomplete="work email" />
+            </label>
+            <label>Work Website / URL
+                <input type="url" name="work_website" placeholder="https://" autocomplete="url" />
+            </label>
+            <label>Work Phone Number
+                <span class="member-phone">
+                    <select name="work_phone_country" aria-label="Country code">
+                        <option value="+1" selected>&#127482;&#127480; +1</option>
+                        <option value="+1">&#127464;&#127462; +1</option>
+                        <option value="+33">&#127467;&#127479; +33</option>
+                        <option value="+44">&#127468;&#127463; +44</option>
+                    </select>
+                    <input type="tel" name="work_phone" placeholder="Work Phone Number" autocomplete="work tel-national" />
+                </span>
+            </label>
+        </fieldset>
+
+        <div class="member-upload-field">
+            <span class="member-upload-label" id="photo-upload-label">Upload Your Updated Photo (If Applicable)</span>
+            <label class="member-dropzone" data-member-dropzone aria-labelledby="photo-upload-label">
+                <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+                <span>Drag &amp; Drop Files, <u>Choose Files to Upload</u></span>
+                <small data-member-dropzone-name>JPG or PNG</small>
+                <input class="visually-hidden" type="file" name="photo" accept="image/*" data-member-photo-input />
+            </label>
+        </div>
+
+        <button class="btn" type="submit">Next<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+    </form>
+
+    <aside class="member-card member-photo">
+        <span class="member-avatar member-avatar-large" data-member-avatar aria-hidden="true"><img alt="" hidden /><span>M</span></span>
+        <strong>Member Name</strong>
+        <small>Member since 2026</small>
+        <label class="btn btn-outline btn-small member-photo-btn">
+            <i class="fa-solid fa-camera" aria-hidden="true"></i>Change photo
+            <input class="visually-hidden" type="file" accept="image/*" data-member-photo-input />
+        </label>
+    </aside>
+</div>
