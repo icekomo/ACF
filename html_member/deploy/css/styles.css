@@ -541,6 +541,7 @@ input[type=email]::placeholder {
   --footer-text: #d9d6d0;
   --footer-muted: #9c978f;
   --footer-line: rgba(255, 255, 255, 0.1);
+  --footer-logo-filter: brightness(0) invert(1);
   margin-top: 64px;
   background-color: var(--footer-bg);
   color: var(--footer-text);
@@ -675,10 +676,15 @@ input[type=email]::placeholder {
 }
 
 #site-footer .footer-logo {
+  display: inline-block;
   color: var(--white);
   font-size: 1.75rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+}
+#site-footer .footer-logo img {
+  width: auto;
+  height: 56px;
+  filter: var(--footer-logo-filter);
 }
 
 .footer-email {

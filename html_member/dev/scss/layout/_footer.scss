@@ -8,6 +8,8 @@
     --footer-text: #d9d6d0;
     --footer-muted: #9c978f;
     --footer-line: rgba(255, 255, 255, 0.1);
+    // Logo is recolored to white for the dark background. Set to "none" for the original colors.
+    --footer-logo-filter: brightness(0) invert(1);
 
     margin-top: 64px;
     background-color: var(--footer-bg);
@@ -144,10 +146,16 @@
 }
 
 #site-footer .footer-logo {
+    display: inline-block;
     color: var(--white);
     font-size: helpers.rem-calc(28);
     font-weight: 700;
-    letter-spacing: 0.04em;
+
+    img {
+        width: auto;
+        height: 56px;
+        filter: var(--footer-logo-filter);
+    }
 }
 
 .footer-email {
