@@ -25,6 +25,22 @@
       "oAP" : "\/build\/assets\/.gitkeep",
       "oF" : 0
     },
+    "\/html_member\/deploy\/account-details.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/account-details.html",
+      "oF" : 0
+    },
+    "\/html_member\/deploy\/addresses.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/addresses.html",
+      "oF" : 0
+    },
     "\/html_member\/deploy\/css\/.gitkeep" : {
       "cB" : 0,
       "ft" : 8192,
@@ -44,6 +60,22 @@
       "oF" : 0,
       "pg" : 0
     },
+    "\/html_member\/deploy\/dashboard.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/dashboard.html",
+      "oF" : 0
+    },
+    "\/html_member\/deploy\/downloads.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/downloads.html",
+      "oF" : 0
+    },
     "\/html_member\/deploy\/favicon\/.gitkeep" : {
       "cB" : 0,
       "ft" : 8192,
@@ -59,6 +91,32 @@
       "oA" : 0,
       "oAP" : "\/html_member\/deploy\/img\/.gitkeep",
       "oF" : 0
+    },
+    "\/html_member\/deploy\/img\/submissions\/cookbook-recipes.jpg" : {
+      "ft" : 16384,
+      "iS" : 0,
+      "jF" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/img\/submissions\/cookbook-recipes.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/html_member\/deploy\/img\/submissions\/new-academician.jpg" : {
+      "ft" : 16384,
+      "iS" : 0,
+      "jF" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/img\/submissions\/new-academician.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
     },
     "\/html_member\/deploy\/index.html" : {
       "cB" : 0,
@@ -87,36 +145,76 @@
       "sC" : 3,
       "tS" : 0
     },
+    "\/html_member\/deploy\/logout.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/logout.html",
+      "oF" : 0
+    },
+    "\/html_member\/deploy\/orders.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/orders.html",
+      "oF" : 0
+    },
+    "\/html_member\/deploy\/payment-methods.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/payment-methods.html",
+      "oF" : 0
+    },
+    "\/html_member\/deploy\/shop.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop.html",
+      "oF" : 0
+    },
+    "\/html_member\/deploy\/submissions.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/submissions.html",
+      "oF" : 0
+    },
+    "\/html_member\/deploy\/voting.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/voting.html",
+      "oF" : 0
+    },
+    "\/html_member\/dev\/account-details.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/account-details.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/addresses.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/addresses.html",
+      "oF" : 2
+    },
     "\/html_member\/dev\/content\/home.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
       "oAP" : "\/html_member\/dev\/content\/home.html",
-      "oF" : 1
-    },
-    "\/html_member\/dev\/global\/footer.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 1,
-      "oAP" : "\/html_member\/dev\/global\/footer.html",
-      "oF" : 1
-    },
-    "\/html_member\/dev\/global\/head.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 1,
-      "oAP" : "\/html_member\/dev\/global\/head.html",
-      "oF" : 1
-    },
-    "\/html_member\/dev\/global\/header.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 1,
-      "oAP" : "\/html_member\/dev\/global\/header.html",
       "oF" : 1
     },
     "\/html_member\/dev\/content\/member\/account-details.kit" : {
@@ -191,29 +289,21 @@
       "oAP" : "\/html_member\/dev\/content\/member\/shop.html",
       "oF" : 1
     },
-    "\/html_member\/dev\/global\/member-sidebar.kit" : {
+    "\/html_member\/dev\/content\/member\/submissions.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_member\/dev\/global\/member-sidebar.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/submissions.html",
       "oF" : 1
     },
-    "\/html_member\/dev\/account-details.kit" : {
+    "\/html_member\/dev\/content\/member\/voting.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/account-details.html",
-      "oF" : 2
-    },
-    "\/html_member\/dev\/addresses.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/addresses.html",
-      "oF" : 2
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/voting.html",
+      "oF" : 1
     },
     "\/html_member\/dev\/dashboard.kit" : {
       "cB" : 0,
@@ -231,69 +321,37 @@
       "oAP" : "\/html_member\/deploy\/downloads.html",
       "oF" : 2
     },
-    "\/html_member\/dev\/logout.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/logout.html",
-      "oF" : 2
-    },
-    "\/html_member\/dev\/orders.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/orders.html",
-      "oF" : 2
-    },
-    "\/html_member\/dev\/payment-methods.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/payment-methods.html",
-      "oF" : 2
-    },
-    "\/html_member\/dev\/shop.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/shop.html",
-      "oF" : 2
-    },
-    "\/html_member\/dev\/content\/member\/submissions.kit" : {
+    "\/html_member\/dev\/global\/footer.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_member\/dev\/content\/member\/submissions.html",
+      "oAP" : "\/html_member\/dev\/global\/footer.html",
       "oF" : 1
     },
-    "\/html_member\/dev\/submissions.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/submissions.html",
-      "oF" : 2
-    },
-    "\/html_member\/dev\/content\/member\/voting.kit" : {
+    "\/html_member\/dev\/global\/head.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_member\/dev\/content\/member\/voting.html",
+      "oAP" : "\/html_member\/dev\/global\/head.html",
       "oF" : 1
     },
-    "\/html_member\/dev\/voting.kit" : {
+    "\/html_member\/dev\/global\/header.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/html_member\/deploy\/voting.html",
-      "oF" : 2
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/global\/header.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/global\/member-sidebar.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/global\/member-sidebar.html",
+      "oF" : 1
     },
     "\/html_member\/dev\/content\/member\/bylaws.kit" : {
       "cB" : 0,
@@ -362,6 +420,30 @@
       "oF" : 2,
       "sC" : 3,
       "tS" : 0
+    },
+    "\/html_member\/dev\/logout.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/logout.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/orders.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/orders.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/payment-methods.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/payment-methods.html",
+      "oF" : 2
     },
     "\/html_member\/dev\/scss\/base\/_base.scss" : {
       "aP" : 0,
@@ -519,11 +601,29 @@
       "oS" : 0,
       "pg" : 0
     },
-    "\/node_modules" : {
-      "ft" : 65536,
-      "oA" : 2,
-      "oAP" : "\/node_modules",
-      "oF" : 0
+    "\/html_member\/dev\/shop.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/submissions.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/submissions.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/voting.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/voting.html",
+      "oF" : 2
     },
     "\/package-lock.json" : {
       "ft" : 524288,
@@ -540,6 +640,33 @@
       "oF" : 0,
       "oO" : 1,
       "oS" : 1
+    },
+    "\/push-to-gitlab.command" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/push-to-gitlab.command",
+      "oF" : 0
+    },
+    "\/README.md" : {
+      "cB" : 0,
+      "cS" : 0,
+      "eF" : 1,
+      "eL" : 1,
+      "ema" : 1,
+      "eSQ" : 1,
+      "ft" : 4096,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/README.html",
+      "oF" : 0,
+      "oFM" : 0,
+      "oS" : 0,
+      "pHT" : 0,
+      "pME" : 1,
+      "rFN" : 0,
+      "uCM" : 0
     }
   },
   "hooks" : [
