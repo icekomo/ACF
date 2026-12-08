@@ -16,6 +16,7 @@ DIR="$HOME/Library/Application Support/acf-autosync"
 SCRIPT="$DIR/sync.sh"
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 LOG="$HOME/Library/Logs/acf-autosync.log"
+STAMP="$DIR/last-ok"
 
 mkdir -p "$DIR" "$HOME/Library/LaunchAgents" "$HOME/Library/Logs"
 
@@ -23,11 +24,13 @@ cat > "$SCRIPT" <<EOF
 #!/bin/bash
 REPO="$REPO"
 LOG="$LOG"
+STAMP="$STAMP"
 GIT=/usr/bin/git
 log() { echo "\$(date '+%Y-%m-%d %H:%M:%S') \$1" >> "\$LOG"; tail -n 1000 "\$LOG" > "\$LOG.tmp" && mv "\$LOG.tmp" "\$LOG"; }
 
 cd "\$REPO" || { log "repo folder missing"; exit 0; }
-GITDIR="\$(\$GIT rev-parse --git-dir)" || exit 0
+GITDIR="\$(\$GIT rev-parse --git-dir 2>>"\$LOG")" || { log "skipped: git could not open the folder (macOS may be blocking it; see the setup notes)"; exit 0; }
+date '+%s' > "\$STAMP"
 if [ -e "\$GITDIR/MERGE_HEAD" ] || [ -d "\$GITDIR/rebase-merge" ] || [ -d "\$GITDIR/rebase-apply" ] || [ -e "\$GITDIR/index.lock" ]; then
     log "skipped: git is busy"; exit 0
 fi
@@ -65,6 +68,7 @@ cat > "$PLIST" <<EOF
     <key>ProgramArguments</key><array><string>/bin/bash</string><string>$SCRIPT</string></array>
     <key>StartInterval</key><integer>60</integer>
     <key>RunAtLoad</key><true/>
+    <key>StandardErrorPath</key><string>$LOG</string>
 </dict>
 </plist>
 EOF
@@ -72,7 +76,21 @@ EOF
 launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null
 launchctl bootstrap "gui/$(id -u)" "$PLIST" 2>/dev/null || launchctl load "$PLIST"
 
-/bin/bash "$SCRIPT"
+# Check a real background run, not a run from Terminal: macOS gives background jobs
+# fewer permissions (for example, no access to Documents, Desktop or Downloads).
+rm -f "$STAMP"
+launchctl kickstart -k "gui/$(id -u)/$LABEL" 2>/dev/null
+for i in 1 2 3 4 5 6 7 8 9 10; do [ -e "$STAMP" ] && break; sleep 1; done
 echo ""
-echo "ACF auto-sync is on. It checks GitHub every 60 seconds."
+if [ -e "$STAMP" ]; then
+    echo "ACF auto-sync is on. It checks GitHub every 60 seconds."
+else
+    echo "Auto-sync is installed, but the background job could not open this folder:"
+    echo "  $REPO"
+    case "$REPO" in
+        "$HOME/Documents"*|"$HOME/Desktop"*|"$HOME/Downloads"*)
+            echo "macOS blocks background jobs from Documents, Desktop and Downloads."
+            echo "Move the project somewhere like ~/Sites/ACF and run this file again from there." ;;
+    esac
+fi
 echo "Log: $LOG"
