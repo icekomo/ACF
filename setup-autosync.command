@@ -36,10 +36,20 @@ if [ "\$LOCAL" = "\$REMOTE" ]; then exit 0; fi
 if [ "\$(\$GIT merge-base HEAD @{u})" != "\$LOCAL" ]; then
     log "skipped: you have local commits not on GitHub yet"; exit 0
 fi
+# CodeKit rewrites its config and the compiled deploy files on its own. If those are the
+# only local changes, set them aside in a stash (nothing is deleted) so the update can land.
+CHANGED="\$(\$GIT status --porcelain | cut -c4-)"
+if [ -n "\$CHANGED" ]; then
+    OTHER="\$(echo "\$CHANGED" | grep -v -E '^(config\.codekit3|html_member/deploy/)' )"
+    if [ -n "\$OTHER" ]; then
+        log "skipped: you have unsaved edits in source files"; exit 0
+    fi
+    \$GIT stash push -q -u -m "autosync: CodeKit output \$(date '+%Y-%m-%d %H:%M')" -- config.codekit3 html_member/deploy && log "set aside CodeKit output in a stash"
+fi
 if \$GIT merge --ff-only -q @{u} 2>>"\$LOG"; then
     log "updated to \$(\$GIT log --oneline -1)"
 else
-    log "skipped: uncommitted changes would be overwritten"
+    log "skipped: update could not be applied"
 fi
 EOF
 chmod +x "$SCRIPT"
