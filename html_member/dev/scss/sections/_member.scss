@@ -70,7 +70,7 @@ $radius: 20px;
 
     @include helpers.lg {
         position: sticky;
-        top: 24px;
+        top: 136px; // clears the sticky site header
         padding: 20px 16px;
     }
 

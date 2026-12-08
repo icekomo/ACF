@@ -407,6 +407,17 @@
       "sC" : 3,
       "tS" : 0
     },
+    "\/html_member\/dev\/js\/modules\/header.js" : {
+      "bF" : 0,
+      "ft" : 64,
+      "ma" : 0,
+      "mi" : 1,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/js\/modules\/header-min.js",
+      "oF" : 1,
+      "sC" : 3,
+      "tS" : 0
+    },
     "\/html_member\/dev\/js\/modules\/member.js" : {
       "bF" : 0,
       "ft" : 64,
