@@ -1,7 +1,9 @@
 #!/bin/zsh
 # Turns on ACF auto-sync: every 60 seconds your Mac checks GitHub and brings in
-# new commits on your current branch, but only when it can fast-forward
-# (it never resets, stashes or overwrites your uncommitted work).
+# new commits on your current branch, but only when it can fast-forward.
+# It never resets or overwrites edits to source files (it skips the update instead).
+# If the only local changes are CodeKit's own output (config.codekit3, html_member/deploy/),
+# it sets them aside in a Git stash first so the update can land.
 # Double-click this file in Finder once. Run it again any time to reinstall.
 #
 # To turn auto-sync off, run in Terminal:
