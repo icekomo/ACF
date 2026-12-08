@@ -25,480 +25,480 @@
       "oAP" : "\/build\/assets\/.gitkeep",
       "oF" : 0
     },
-    "\/html_splash\/deploy\/css\/.gitkeep" : {
+    "\/html_member\/deploy\/css\/.gitkeep" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/css\/.gitkeep",
+      "oAP" : "\/html_member\/deploy\/css\/.gitkeep",
       "oF" : 0
     },
-    "\/html_splash\/deploy\/css\/styles.css" : {
+    "\/html_member\/deploy\/css\/styles.css" : {
       "aP" : 1,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
       "ma" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/css\/styles-min.css",
+      "oAP" : "\/html_member\/deploy\/css\/styles-min.css",
       "oF" : 0,
       "pg" : 0
     },
-    "\/html_splash\/deploy\/favicon\/.gitkeep" : {
+    "\/html_member\/deploy\/favicon\/.gitkeep" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/favicon\/.gitkeep",
+      "oAP" : "\/html_member\/deploy\/favicon\/.gitkeep",
       "oF" : 0
     },
-    "\/html_splash\/deploy\/img\/.gitkeep" : {
+    "\/html_member\/deploy\/img\/.gitkeep" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/img\/.gitkeep",
+      "oAP" : "\/html_member\/deploy\/img\/.gitkeep",
       "oF" : 0
     },
-    "\/html_splash\/deploy\/index.html" : {
+    "\/html_member\/deploy\/index.html" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/index.html",
+      "oAP" : "\/html_member\/deploy\/index.html",
       "oF" : 0
     },
-    "\/html_splash\/deploy\/js\/.gitkeep" : {
+    "\/html_member\/deploy\/js\/.gitkeep" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/js\/.gitkeep",
+      "oAP" : "\/html_member\/deploy\/js\/.gitkeep",
       "oF" : 0
     },
-    "\/html_splash\/deploy\/js\/scripts-min.js" : {
+    "\/html_member\/deploy\/js\/scripts-min.js" : {
       "bF" : 0,
       "ft" : 64,
       "ma" : 0,
       "mi" : 1,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/js\/scripts-min-min.js",
+      "oAP" : "\/html_member\/deploy\/js\/scripts-min-min.js",
       "oF" : 0,
       "sC" : 3,
       "tS" : 0
     },
-    "\/html_splash\/dev\/content\/home.kit" : {
+    "\/html_member\/dev\/content\/home.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/home.html",
+      "oAP" : "\/html_member\/dev\/content\/home.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/global\/footer.kit" : {
+    "\/html_member\/dev\/global\/footer.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/global\/footer.html",
+      "oAP" : "\/html_member\/dev\/global\/footer.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/global\/head.kit" : {
+    "\/html_member\/dev\/global\/head.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/global\/head.html",
+      "oAP" : "\/html_member\/dev\/global\/head.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/global\/header.kit" : {
+    "\/html_member\/dev\/global\/header.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/global\/header.html",
+      "oAP" : "\/html_member\/dev\/global\/header.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/account-details.kit" : {
+    "\/html_member\/dev\/content\/member\/account-details.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/account-details.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/account-details.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/addresses.kit" : {
+    "\/html_member\/dev\/content\/member\/addresses.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/addresses.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/addresses.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/dashboard.kit" : {
+    "\/html_member\/dev\/content\/member\/dashboard.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/dashboard.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/dashboard.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/downloads.kit" : {
+    "\/html_member\/dev\/content\/member\/downloads.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/downloads.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/downloads.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/logout.kit" : {
+    "\/html_member\/dev\/content\/member\/logout.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/logout.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/logout.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/member-orders-table.kit" : {
+    "\/html_member\/dev\/content\/member\/member-orders-table.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/member-orders-table.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/member-orders-table.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/orders.kit" : {
+    "\/html_member\/dev\/content\/member\/orders.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/orders.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/orders.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/payment-methods.kit" : {
+    "\/html_member\/dev\/content\/member\/payment-methods.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/payment-methods.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/payment-methods.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/content\/member\/shop.kit" : {
+    "\/html_member\/dev\/content\/member\/shop.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/shop.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/shop.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/global\/member-sidebar.kit" : {
+    "\/html_member\/dev\/global\/member-sidebar.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/global\/member-sidebar.html",
+      "oAP" : "\/html_member\/dev\/global\/member-sidebar.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/account-details.kit" : {
+    "\/html_member\/dev\/account-details.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/account-details.html",
+      "oAP" : "\/html_member\/deploy\/account-details.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/addresses.kit" : {
+    "\/html_member\/dev\/addresses.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/addresses.html",
+      "oAP" : "\/html_member\/deploy\/addresses.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/dashboard.kit" : {
+    "\/html_member\/dev\/dashboard.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/dashboard.html",
+      "oAP" : "\/html_member\/deploy\/dashboard.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/downloads.kit" : {
+    "\/html_member\/dev\/downloads.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/downloads.html",
+      "oAP" : "\/html_member\/deploy\/downloads.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/logout.kit" : {
+    "\/html_member\/dev\/logout.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/logout.html",
+      "oAP" : "\/html_member\/deploy\/logout.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/orders.kit" : {
+    "\/html_member\/dev\/orders.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/orders.html",
+      "oAP" : "\/html_member\/deploy\/orders.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/payment-methods.kit" : {
+    "\/html_member\/dev\/payment-methods.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/payment-methods.html",
+      "oAP" : "\/html_member\/deploy\/payment-methods.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/shop.kit" : {
+    "\/html_member\/dev\/shop.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/shop.html",
+      "oAP" : "\/html_member\/deploy\/shop.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/content\/member\/submissions.kit" : {
+    "\/html_member\/dev\/content\/member\/submissions.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/submissions.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/submissions.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/submissions.kit" : {
+    "\/html_member\/dev\/submissions.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/submissions.html",
+      "oAP" : "\/html_member\/deploy\/submissions.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/content\/member\/voting.kit" : {
+    "\/html_member\/dev\/content\/member\/voting.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/content\/member\/voting.html",
+      "oAP" : "\/html_member\/dev\/content\/member\/voting.html",
       "oF" : 1
     },
-    "\/html_splash\/dev\/voting.kit" : {
+    "\/html_member\/dev\/voting.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/voting.html",
+      "oAP" : "\/html_member\/deploy\/voting.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/index.kit" : {
+    "\/html_member\/dev\/index.kit" : {
       "cB" : 0,
       "ft" : 2048,
       "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/index.html",
+      "oAP" : "\/html_member\/deploy\/index.html",
       "oF" : 2
     },
-    "\/html_splash\/dev\/js\/gsap-setup.js" : {
+    "\/html_member\/dev\/js\/gsap-setup.js" : {
       "bF" : 0,
       "ft" : 64,
       "ma" : 0,
       "mi" : 1,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/js\/gsap-setup-min.js",
+      "oAP" : "\/html_member\/dev\/js\/gsap-setup-min.js",
       "oF" : 1,
       "sC" : 3,
       "tS" : 0
     },
-    "\/html_splash\/dev\/js\/modules\/home.js" : {
+    "\/html_member\/dev\/js\/modules\/home.js" : {
       "bF" : 0,
       "ft" : 64,
       "ma" : 0,
       "mi" : 1,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/js\/modules\/home-min.js",
+      "oAP" : "\/html_member\/dev\/js\/modules\/home-min.js",
       "oF" : 1,
       "sC" : 3,
       "tS" : 0
     },
-    "\/html_splash\/dev\/js\/modules\/member.js" : {
+    "\/html_member\/dev\/js\/modules\/member.js" : {
       "bF" : 0,
       "ft" : 64,
       "ma" : 0,
       "mi" : 1,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/js\/modules\/member-min.js",
+      "oAP" : "\/html_member\/dev\/js\/modules\/member-min.js",
       "oF" : 1,
       "sC" : 3,
       "tS" : 0
     },
-    "\/html_splash\/dev\/js\/scripts.js" : {
+    "\/html_member\/dev\/js\/scripts.js" : {
       "bF" : 4,
       "ft" : 64,
       "ma" : 0,
       "mi" : 1,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/js\/scripts-min.js",
+      "oAP" : "\/html_member\/deploy\/js\/scripts-min.js",
       "oF" : 2,
       "sC" : 3,
       "tS" : 0
     },
-    "\/html_splash\/dev\/scss\/base\/_base.scss" : {
+    "\/html_member\/dev\/scss\/base\/_base.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/base\/_base.css",
+      "oAP" : "\/html_member\/dev\/scss\/base\/_base.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/base\/_normalize.scss" : {
+    "\/html_member\/dev\/scss\/base\/_normalize.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/base\/_normalize.css",
+      "oAP" : "\/html_member\/dev\/scss\/base\/_normalize.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/base\/_typography.scss" : {
+    "\/html_member\/dev\/scss\/base\/_typography.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/base\/_typography.css",
+      "oAP" : "\/html_member\/dev\/scss\/base\/_typography.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/components\/_buttons.scss" : {
+    "\/html_member\/dev\/scss\/components\/_buttons.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/components\/_buttons.css",
+      "oAP" : "\/html_member\/dev\/scss\/components\/_buttons.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/components\/_forms.scss" : {
+    "\/html_member\/dev\/scss\/components\/_forms.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/components\/_forms.css",
+      "oAP" : "\/html_member\/dev\/scss\/components\/_forms.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/helpers\/_index.scss" : {
+    "\/html_member\/dev\/scss\/helpers\/_index.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/helpers\/_index.css",
+      "oAP" : "\/html_member\/dev\/scss\/helpers\/_index.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/helpers\/_mixins.scss" : {
+    "\/html_member\/dev\/scss\/helpers\/_mixins.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/helpers\/_mixins.css",
+      "oAP" : "\/html_member\/dev\/scss\/helpers\/_mixins.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/helpers\/_variables.scss" : {
+    "\/html_member\/dev\/scss\/helpers\/_variables.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/helpers\/_variables.css",
+      "oAP" : "\/html_member\/dev\/scss\/helpers\/_variables.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/layout\/_footer.scss" : {
+    "\/html_member\/dev\/scss\/layout\/_footer.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/layout\/_footer.css",
+      "oAP" : "\/html_member\/dev\/scss\/layout\/_footer.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/layout\/_header.scss" : {
+    "\/html_member\/dev\/scss\/layout\/_header.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/layout\/_header.css",
+      "oAP" : "\/html_member\/dev\/scss\/layout\/_header.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/sections\/_home.scss" : {
+    "\/html_member\/dev\/scss\/sections\/_home.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/sections\/_home.css",
+      "oAP" : "\/html_member\/dev\/scss\/sections\/_home.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/sections\/_member.scss" : {
+    "\/html_member\/dev\/scss\/sections\/_member.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 1,
-      "oAP" : "\/html_splash\/dev\/scss\/sections\/_member.css",
+      "oAP" : "\/html_member\/dev\/scss\/sections\/_member.css",
       "oF" : 1,
       "oS" : 0,
       "pg" : 0
     },
-    "\/html_splash\/dev\/scss\/styles.scss" : {
+    "\/html_member\/dev\/scss\/styles.scss" : {
       "aP" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
       "ma" : 0,
       "oA" : 0,
-      "oAP" : "\/html_splash\/deploy\/css\/styles.css",
+      "oAP" : "\/html_member\/deploy\/css\/styles.css",
       "oF" : 2,
       "oS" : 0,
       "pg" : 0
@@ -1798,7 +1798,7 @@
     "npmSaveExactVersion" : 0,
     "npmTargetDependencyListType" : 1,
     "overrideExternalServerCSS" : 0,
-    "previewPathAddition" : "\/html_splash\/deploy\/index.html",
+    "previewPathAddition" : "\/html_member\/deploy\/index.html",
     "purgeCSS" : {
       "blocklistEntries" : [
 

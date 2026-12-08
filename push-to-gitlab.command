@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Push the html_splash folder to the A+L GitLab repo, on a separate testbed branch.
+# Push the html_member folder to the A+L GitLab repo, on a separate testbed branch.
 # Double-click this file in Finder, or run it in Terminal.
 #
 # It only ever touches the testbed branch, so nothing on the live site's branches changes.
@@ -42,10 +42,10 @@ else
     git checkout -q -B "$BRANCH" "origin/${DEFAULT:-main}" || exit 1
 fi
 
-echo "Copying html_splash..."
-rsync -a --delete --exclude ".DS_Store" "$PROJECT/html_splash/" "$GITLAB/html_splash/"
+echo "Copying html_member..."
+rsync -a --delete --exclude ".DS_Store" "$PROJECT/html_member/" "$GITLAB/html_member/"
 
-git add -A html_splash
+git add -A html_member
 if git diff --cached --quiet; then
     echo "Nothing has changed since the last push."
     exit 0
