@@ -351,7 +351,7 @@
       "hM" : 0,
       "oA" : 1,
       "oAP" : "\/html_member\/dev\/global\/footer.html",
-      "oF" : 1
+      "oF" : 0
     },
     "\/html_member\/dev\/global\/head.kit" : {
       "cB" : 0,
@@ -396,17 +396,6 @@
       "sC" : 3,
       "tS" : 0
     },
-    "\/html_member\/dev\/js\/modules\/home.js" : {
-      "bF" : 0,
-      "ft" : 64,
-      "ma" : 0,
-      "mi" : 1,
-      "oA" : 1,
-      "oAP" : "\/html_member\/dev\/js\/modules\/home-min.js",
-      "oF" : 1,
-      "sC" : 3,
-      "tS" : 0
-    },
     "\/html_member\/dev\/js\/modules\/header.js" : {
       "bF" : 0,
       "ft" : 64,
@@ -414,6 +403,17 @@
       "mi" : 1,
       "oA" : 1,
       "oAP" : "\/html_member\/dev\/js\/modules\/header-min.js",
+      "oF" : 0,
+      "sC" : 3,
+      "tS" : 0
+    },
+    "\/html_member\/dev\/js\/modules\/home.js" : {
+      "bF" : 0,
+      "ft" : 64,
+      "ma" : 0,
+      "mi" : 1,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/js\/modules\/home-min.js",
       "oF" : 1,
       "sC" : 3,
       "tS" : 0
@@ -568,7 +568,7 @@
       "ma" : 0,
       "oA" : 1,
       "oAP" : "\/html_member\/dev\/scss\/layout\/_footer.css",
-      "oF" : 1,
+      "oF" : 0,
       "oS" : 0,
       "pg" : 0
     },
