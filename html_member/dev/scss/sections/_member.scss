@@ -104,7 +104,7 @@ $radius: 20px;
         }
 
         &:focus-visible {
-            outline: 2px solid var(--green);
+            outline: 2px solid var(--ink);
             outline-offset: 2px;
         }
     }
@@ -140,7 +140,7 @@ $radius: 20px;
     cursor: pointer;
 
     &:focus-visible {
-        outline: 2px solid var(--green);
+        outline: 2px solid var(--ink);
         outline-offset: 2px;
     }
 }
@@ -235,7 +235,7 @@ $radius: 20px;
     height: 40px;
     overflow: hidden;
     border-radius: 50%;
-    background-color: var(--green);
+    background-color: var(--ink);
     color: var(--white);
     font-weight: 600;
 
@@ -287,11 +287,11 @@ $radius: 20px;
     }
 
     &:hover .member-photo-edit {
-        background-color: var(--green-dark);
+        background-color: var(--ink);
     }
 
     &:focus-within {
-        outline: 2px solid var(--green);
+        outline: 2px solid var(--ink);
         outline-offset: 4px;
     }
 }
@@ -306,7 +306,7 @@ $radius: 20px;
     height: 28px;
     border: 2px solid var(--white);
     border-radius: 50%;
-    background-color: var(--green);
+    background-color: var(--ink);
     color: var(--white);
     font-size: helpers.rem-calc(12);
 }
@@ -315,7 +315,7 @@ $radius: 20px;
     cursor: pointer;
 
     &:focus-within {
-        outline: 2px solid var(--green);
+        outline: 2px solid var(--ink);
         outline-offset: 2px;
     }
 }
@@ -324,12 +324,12 @@ $radius: 20px;
 @each $page in $member-pages {
     [data-page="#{$page}"] #member-sidebar .member-nav a[data-page="#{$page}"],
     [data-page="#{$page}"] #member-sidebar .member-logout[data-page="#{$page}"] {
-        background-color: var(--green-tint);
-        color: var(--green-dark);
+        background-color: var(--tint);
+        color: var(--ink);
         font-weight: 600;
 
         i {
-            color: var(--green);
+            color: var(--ink);
         }
     }
 }
@@ -386,7 +386,7 @@ $radius: 20px;
 }
 
 .member-text-link {
-    color: var(--green);
+    color: var(--ink);
     font-size: helpers.rem-calc(14);
     font-weight: 600;
     text-decoration: none;
@@ -461,8 +461,8 @@ $radius: 20px;
     width: 44px;
     height: 44px;
     border-radius: 12px;
-    background-color: var(--green-tint);
-    color: var(--green);
+    background-color: var(--tint);
+    color: var(--ink);
     font-size: helpers.rem-calc(18);
 }
 
@@ -574,8 +574,8 @@ $radius: 20px;
     padding: 28px;
     background-color: var(--white);
     background-image:
-        radial-gradient(circle at 100% 0%, var(--green-tint) 0 28%, transparent 28.2%),
-        radial-gradient(circle at 100% 0%, #f5f9f3 0 46%, transparent 46.2%);
+        radial-gradient(circle at 100% 0%, var(--tint) 0 28%, transparent 28.2%),
+        radial-gradient(circle at 100% 0%, #f7f7f5 0 46%, transparent 46.2%);
 
     @include helpers.md {
         padding: 36px;
@@ -640,7 +640,7 @@ $radius: 20px;
     box-shadow: inset 0 0 0 1px transparent;
 
     &:hover {
-        box-shadow: inset 0 0 0 1px var(--green);
+        box-shadow: inset 0 0 0 1px var(--ink);
     }
 
     .member-chip {
@@ -670,8 +670,8 @@ $radius: 20px;
         text-decoration: none;
 
         &:hover .member-quick-icon {
-            border-color: var(--green);
-            color: var(--green);
+            border-color: var(--ink);
+            color: var(--ink);
         }
     }
 }
@@ -876,8 +876,8 @@ $radius: 20px;
 
         &:focus {
             outline: none;
-            border-color: var(--green);
-            box-shadow: 0 0 0 3px var(--green-tint);
+            border-color: var(--ink);
+            box-shadow: 0 0 0 3px var(--tint);
         }
     }
 
@@ -923,8 +923,8 @@ $radius: 20px;
 
         &:focus {
             outline: none;
-            border-color: var(--green);
-            box-shadow: 0 0 0 3px var(--green-tint);
+            border-color: var(--ink);
+            box-shadow: 0 0 0 3px var(--tint);
         }
     }
 }
@@ -971,24 +971,24 @@ $radius: 20px;
 
     i {
         margin-bottom: 4px;
-        color: var(--green);
+        color: var(--ink);
         font-size: helpers.rem-calc(26);
     }
 
     u {
-        color: var(--green);
+        color: var(--ink);
         font-weight: 600;
         text-underline-offset: 3px;
     }
 
     &:hover,
     &.is-dragging {
-        border-color: var(--green);
-        background-color: var(--green-tint);
+        border-color: var(--ink);
+        background-color: var(--tint);
     }
 
     &:focus-within {
-        outline: 2px solid var(--green);
+        outline: 2px solid var(--ink);
         outline-offset: 2px;
     }
 }
@@ -1128,7 +1128,7 @@ $radius: 20px;
 }
 
 .member-submission-label {
-    color: var(--green);
+    color: var(--ink);
     font-size: helpers.rem-calc(12);
     font-weight: 600;
     letter-spacing: 0.12em;
@@ -1154,8 +1154,8 @@ $radius: 20px;
 
     .image-placeholder {
         min-height: 0;
-        background-color: var(--green-tint);
-        color: var(--green);
+        background-color: var(--tint);
+        color: var(--ink);
     }
 }
 
@@ -1189,7 +1189,7 @@ $radius: 20px;
         font-size: helpers.rem-calc(14);
 
         i {
-            color: var(--green);
+            color: var(--ink);
         }
     }
 
@@ -1236,8 +1236,8 @@ $radius: 20px;
 
         &:focus {
             outline: none;
-            border-color: var(--green);
-            box-shadow: 0 0 0 3px var(--green-tint);
+            border-color: var(--ink);
+            box-shadow: 0 0 0 3px var(--tint);
         }
 
         &:invalid {
@@ -1249,7 +1249,7 @@ $radius: 20px;
         position: absolute;
         top: 50%;
         right: 18px;
-        color: var(--green);
+        color: var(--ink);
         pointer-events: none;
         translate: 0 -50%;
     }
@@ -1272,7 +1272,7 @@ $radius: 20px;
     }
 
     [data-selected] & {
-        background-color: var(--green-tint);
+        background-color: var(--tint);
     }
 }
 
@@ -1295,7 +1295,7 @@ $radius: 20px;
     font-size: helpers.rem-calc(15);
 
     i {
-        color: var(--green);
+        color: var(--ink);
     }
 }
 
@@ -1333,7 +1333,7 @@ $radius: 20px;
     box-shadow: inset 0 0 0 1px transparent;
 
     &:hover {
-        box-shadow: inset 0 0 0 1px var(--green);
+        box-shadow: inset 0 0 0 1px var(--ink);
     }
 }
 
@@ -1402,7 +1402,7 @@ $radius: 20px;
     cursor: pointer;
 
     &:hover {
-        border-color: var(--green);
+        border-color: var(--ink);
     }
 
     // Real checkbox stays for keyboards and screen readers
@@ -1413,19 +1413,19 @@ $radius: 20px;
     }
 
     &:has(input:checked) {
-        border-color: var(--green);
-        background-color: var(--green-tint);
-        color: var(--green-dark);
+        border-color: var(--ink);
+        background-color: var(--tint);
+        color: var(--ink);
 
         .member-filter-box {
-            border-color: var(--green);
-            background-color: var(--green);
+            border-color: var(--ink);
+            background-color: var(--ink);
             color: var(--white);
         }
     }
 
     &:has(input:focus-visible) {
-        outline: 2px solid var(--green);
+        outline: 2px solid var(--ink);
         outline-offset: 2px;
     }
 }
@@ -1502,7 +1502,7 @@ $radius: 20px;
         }
 
         &:focus-visible {
-            outline: 2px solid var(--green);
+            outline: 2px solid var(--ink);
             outline-offset: -2px;
             border-radius: $radius;
         }
@@ -1520,14 +1520,14 @@ $radius: 20px;
     width: 32px;
     height: 32px;
     border-radius: 10px;
-    background-color: var(--green-tint);
-    color: var(--green);
+    background-color: var(--tint);
+    color: var(--ink);
     font-size: helpers.rem-calc(14);
 }
 
 .member-article-title small {
     display: block;
-    color: var(--green);
+    color: var(--ink);
     font-size: helpers.rem-calc(13);
     font-weight: 500;
 }
@@ -1582,7 +1582,7 @@ $radius: 20px;
     }
 
     .member-clause {
-        color: var(--green);
+        color: var(--ink);
         font-weight: 600;
     }
 }

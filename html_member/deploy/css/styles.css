@@ -326,6 +326,7 @@ template {
   --green: #2e6b30;
   --green-dark: #24542a;
   --green-tint: #eef4ec;
+  --tint: #ededea;
   --orange: #e8955a;
   --orange-dark: #de8247;
   --orange-tint: #fdf1e8;
@@ -697,7 +698,7 @@ input[type=email]::placeholder {
 }
 #member-sidebar .member-nav a:focus-visible,
 #member-sidebar .member-logout:focus-visible {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -731,7 +732,7 @@ input[type=email]::placeholder {
   cursor: pointer;
 }
 .member-menu-toggle:focus-visible {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -821,7 +822,7 @@ input[type=email]::placeholder {
   height: 40px;
   overflow: hidden;
   border-radius: 50%;
-  background-color: var(--green);
+  background-color: var(--ink);
   color: var(--white);
   font-weight: 600;
 }
@@ -870,10 +871,10 @@ input[type=email]::placeholder {
   box-shadow: 0 0 0 4px var(--white);
 }
 .member-photo-upload:hover .member-photo-edit {
-  background-color: var(--green-dark);
+  background-color: var(--ink);
 }
 .member-photo-upload:focus-within {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--ink);
   outline-offset: 4px;
 }
 
@@ -887,7 +888,7 @@ input[type=email]::placeholder {
   height: 28px;
   border: 2px solid var(--white);
   border-radius: 50%;
-  background-color: var(--green);
+  background-color: var(--ink);
   color: var(--white);
   font-size: 0.75rem;
 }
@@ -896,129 +897,129 @@ input[type=email]::placeholder {
   cursor: pointer;
 }
 .member-photo-btn:focus-within {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
 [data-page=dashboard] #member-sidebar .member-nav a[data-page=dashboard],
 [data-page=dashboard] #member-sidebar .member-logout[data-page=dashboard] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=dashboard] #member-sidebar .member-nav a[data-page=dashboard] i,
 [data-page=dashboard] #member-sidebar .member-logout[data-page=dashboard] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=orders] #member-sidebar .member-nav a[data-page=orders],
 [data-page=orders] #member-sidebar .member-logout[data-page=orders] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=orders] #member-sidebar .member-nav a[data-page=orders] i,
 [data-page=orders] #member-sidebar .member-logout[data-page=orders] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=downloads] #member-sidebar .member-nav a[data-page=downloads],
 [data-page=downloads] #member-sidebar .member-logout[data-page=downloads] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=downloads] #member-sidebar .member-nav a[data-page=downloads] i,
 [data-page=downloads] #member-sidebar .member-logout[data-page=downloads] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=submissions] #member-sidebar .member-nav a[data-page=submissions],
 [data-page=submissions] #member-sidebar .member-logout[data-page=submissions] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=submissions] #member-sidebar .member-nav a[data-page=submissions] i,
 [data-page=submissions] #member-sidebar .member-logout[data-page=submissions] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=voting] #member-sidebar .member-nav a[data-page=voting],
 [data-page=voting] #member-sidebar .member-logout[data-page=voting] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=voting] #member-sidebar .member-nav a[data-page=voting] i,
 [data-page=voting] #member-sidebar .member-logout[data-page=voting] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=bylaws] #member-sidebar .member-nav a[data-page=bylaws],
 [data-page=bylaws] #member-sidebar .member-logout[data-page=bylaws] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=bylaws] #member-sidebar .member-nav a[data-page=bylaws] i,
 [data-page=bylaws] #member-sidebar .member-logout[data-page=bylaws] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=addresses] #member-sidebar .member-nav a[data-page=addresses],
 [data-page=addresses] #member-sidebar .member-logout[data-page=addresses] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=addresses] #member-sidebar .member-nav a[data-page=addresses] i,
 [data-page=addresses] #member-sidebar .member-logout[data-page=addresses] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=payment-methods] #member-sidebar .member-nav a[data-page=payment-methods],
 [data-page=payment-methods] #member-sidebar .member-logout[data-page=payment-methods] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=payment-methods] #member-sidebar .member-nav a[data-page=payment-methods] i,
 [data-page=payment-methods] #member-sidebar .member-logout[data-page=payment-methods] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=account-details] #member-sidebar .member-nav a[data-page=account-details],
 [data-page=account-details] #member-sidebar .member-logout[data-page=account-details] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=account-details] #member-sidebar .member-nav a[data-page=account-details] i,
 [data-page=account-details] #member-sidebar .member-logout[data-page=account-details] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=shop] #member-sidebar .member-nav a[data-page=shop],
 [data-page=shop] #member-sidebar .member-logout[data-page=shop] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=shop] #member-sidebar .member-nav a[data-page=shop] i,
 [data-page=shop] #member-sidebar .member-logout[data-page=shop] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=logout] #member-sidebar .member-nav a[data-page=logout],
 [data-page=logout] #member-sidebar .member-logout[data-page=logout] {
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  background-color: var(--tint);
+  color: var(--ink);
   font-weight: 600;
 }
 [data-page=logout] #member-sidebar .member-nav a[data-page=logout] i,
 [data-page=logout] #member-sidebar .member-logout[data-page=logout] i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 [data-page=shop] .member-shop-btn {
@@ -1073,7 +1074,7 @@ input[type=email]::placeholder {
 }
 
 .member-text-link {
-  color: var(--green);
+  color: var(--ink);
   font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
@@ -1146,8 +1147,8 @@ input[type=email]::placeholder {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background-color: var(--green-tint);
-  color: var(--green);
+  background-color: var(--tint);
+  color: var(--ink);
   font-size: 1.125rem;
 }
 
@@ -1248,7 +1249,7 @@ input[type=email]::placeholder {
   border-radius: 20px;
   padding: 28px;
   background-color: var(--white);
-  background-image: radial-gradient(circle at 100% 0%, var(--green-tint) 0 28%, transparent 28.2%), radial-gradient(circle at 100% 0%, #f5f9f3 0 46%, transparent 46.2%);
+  background-image: radial-gradient(circle at 100% 0%, var(--tint) 0 28%, transparent 28.2%), radial-gradient(circle at 100% 0%, #f7f7f5 0 46%, transparent 46.2%);
 }
 @media (min-width: 768px) {
   .member-hero {
@@ -1316,7 +1317,7 @@ input[type=email]::placeholder {
   box-shadow: inset 0 0 0 1px transparent;
 }
 .member-stat:hover {
-  box-shadow: inset 0 0 0 1px var(--green);
+  box-shadow: inset 0 0 0 1px var(--ink);
 }
 .member-stat .member-chip {
   margin-bottom: 12px;
@@ -1344,8 +1345,8 @@ input[type=email]::placeholder {
   text-decoration: none;
 }
 .member-quick a:hover .member-quick-icon {
-  border-color: var(--green);
-  color: var(--green);
+  border-color: var(--ink);
+  color: var(--ink);
 }
 
 .member-quick-icon {
@@ -1540,8 +1541,8 @@ input[type=email]::placeholder {
 }
 .member-form input:focus {
   outline: none;
-  border-color: var(--green);
-  box-shadow: 0 0 0 3px var(--green-tint);
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px var(--tint);
 }
 .member-form small {
   color: var(--gray);
@@ -1580,8 +1581,8 @@ input[type=email]::placeholder {
 }
 .member-form select:focus {
   outline: none;
-  border-color: var(--green);
-  box-shadow: 0 0 0 3px var(--green-tint);
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px var(--tint);
 }
 
 .member-phone {
@@ -1623,20 +1624,20 @@ input[type=email]::placeholder {
 }
 .member-form .member-dropzone i {
   margin-bottom: 4px;
-  color: var(--green);
+  color: var(--ink);
   font-size: 1.625rem;
 }
 .member-form .member-dropzone u {
-  color: var(--green);
+  color: var(--ink);
   font-weight: 600;
   text-underline-offset: 3px;
 }
 .member-form .member-dropzone:hover, .member-form .member-dropzone.is-dragging {
-  border-color: var(--green);
-  background-color: var(--green-tint);
+  border-color: var(--ink);
+  background-color: var(--tint);
 }
 .member-form .member-dropzone:focus-within {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -1771,7 +1772,7 @@ input[type=email]::placeholder {
 }
 
 .member-submission-label {
-  color: var(--green);
+  color: var(--ink);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -1798,8 +1799,8 @@ input[type=email]::placeholder {
 }
 .member-vote-hero .image-placeholder {
   min-height: 0;
-  background-color: var(--green-tint);
-  color: var(--green);
+  background-color: var(--tint);
+  color: var(--ink);
 }
 
 .member-vote-hero + .member-header .status {
@@ -1830,7 +1831,7 @@ input[type=email]::placeholder {
   font-size: 0.875rem;
 }
 .member-vote-facts dt i {
-  color: var(--green);
+  color: var(--ink);
 }
 .member-vote-facts dd {
   margin: 0;
@@ -1872,8 +1873,8 @@ input[type=email]::placeholder {
 }
 .member-select-wrap select:focus {
   outline: none;
-  border-color: var(--green);
-  box-shadow: 0 0 0 3px var(--green-tint);
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px var(--tint);
 }
 .member-select-wrap select:invalid {
   color: var(--gray);
@@ -1882,7 +1883,7 @@ input[type=email]::placeholder {
   position: absolute;
   top: 50%;
   right: 18px;
-  color: var(--green);
+  color: var(--ink);
   pointer-events: none;
   translate: 0 -50%;
 }
@@ -1903,7 +1904,7 @@ input[type=email]::placeholder {
   font-size: 0.875rem;
 }
 [data-selected] .member-vote-summary {
-  background-color: var(--green-tint);
+  background-color: var(--tint);
 }
 
 .member-vote-choice {
@@ -1924,7 +1925,7 @@ input[type=email]::placeholder {
   font-size: 0.9375rem;
 }
 .member-vote-reminder i {
-  color: var(--green);
+  color: var(--ink);
 }
 
 .member-captcha {
@@ -1961,7 +1962,7 @@ input[type=email]::placeholder {
   box-shadow: inset 0 0 0 1px transparent;
 }
 .member-doc:hover {
-  box-shadow: inset 0 0 0 1px var(--green);
+  box-shadow: inset 0 0 0 1px var(--ink);
 }
 
 .member-doc-arrow {
@@ -2029,7 +2030,7 @@ input[type=email]::placeholder {
   cursor: pointer;
 }
 .member-filter-option:hover {
-  border-color: var(--green);
+  border-color: var(--ink);
 }
 .member-filter-option input {
   position: absolute;
@@ -2037,17 +2038,17 @@ input[type=email]::placeholder {
   pointer-events: none;
 }
 .member-filter-option:has(input:checked) {
-  border-color: var(--green);
-  background-color: var(--green-tint);
-  color: var(--green-dark);
+  border-color: var(--ink);
+  background-color: var(--tint);
+  color: var(--ink);
 }
 .member-filter-option:has(input:checked) .member-filter-box {
-  border-color: var(--green);
-  background-color: var(--green);
+  border-color: var(--ink);
+  background-color: var(--ink);
   color: var(--white);
 }
 .member-filter-option:has(input:focus-visible) {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -2121,7 +2122,7 @@ input[type=email]::placeholder {
   font-size: 0.8125rem;
 }
 .member-article summary:focus-visible {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--ink);
   outline-offset: -2px;
   border-radius: 20px;
 }
@@ -2136,14 +2137,14 @@ input[type=email]::placeholder {
   width: 32px;
   height: 32px;
   border-radius: 10px;
-  background-color: var(--green-tint);
-  color: var(--green);
+  background-color: var(--tint);
+  color: var(--ink);
   font-size: 0.875rem;
 }
 
 .member-article-title small {
   display: block;
-  color: var(--green);
+  color: var(--ink);
   font-size: 0.8125rem;
   font-weight: 500;
 }
@@ -2191,6 +2192,6 @@ input[type=email]::placeholder {
   list-style: none;
 }
 .member-article-body .member-clause {
-  color: var(--green);
+  color: var(--ink);
   font-weight: 600;
 }

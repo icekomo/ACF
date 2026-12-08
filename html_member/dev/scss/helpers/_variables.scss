@@ -25,13 +25,14 @@ $content-max: 1200px;
     --accent-dark: #111111;
     --placeholder: #eeeeee;
 
-    // Member area (from the member nav mockup)
+    // Member area. Green is for buttons and key status only; everything else is grayscale.
     --surface: #f4f4f1;
     --line: #ecebe6;
     --ink: #3f3a33;
     --green: #2e6b30;
     --green-dark: #24542a;
     --green-tint: #eef4ec;
+    --tint: #ededea;            // neutral highlight: active nav, icon chips, selected options
     --orange: #e8955a;
     --orange-dark: #de8247;
     --orange-tint: #fdf1e8;
