@@ -208,3 +208,24 @@ export function initVote() {
         form.toggleAttribute("data-selected", Boolean(select.value));
     });
 }
+
+/* ============================================
+           By-laws: expand / collapse all
+============================================ */
+export function initBylaws() {
+    const toggle = document.querySelector("[data-bylaw-toggle]");
+    if (!toggle) return;
+    const articles = [...document.querySelectorAll(".member-article")];
+
+    const sync = () => {
+        const allOpen = articles.every((a) => a.open);
+        toggle.textContent = allOpen ? "Collapse all" : "Expand all";
+    };
+
+    toggle.addEventListener("click", () => {
+        const open = !articles.every((a) => a.open);
+        articles.forEach((a) => (a.open = open));
+        sync();
+    });
+    articles.forEach((a) => a.addEventListener("toggle", sync));
+}

@@ -295,6 +295,22 @@
       "oAP" : "\/html_member\/deploy\/voting.html",
       "oF" : 2
     },
+    "\/html_member\/dev\/content\/member\/bylaws.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/bylaws.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/bylaws.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/bylaws.html",
+      "oF" : 2
+    },
     "\/html_member\/dev\/index.kit" : {
       "cB" : 0,
       "ft" : 2048,
