@@ -154,17 +154,19 @@ export function initMemberPhoto() {
     }
     if (saved) showPhoto(saved);
 
-    const usePhoto = async (file, input) => {
+    const usePhoto = (file, input) => {
         if (!file || !file.type.startsWith("image/")) return;
-        const name = input.closest("[data-member-dropzone]")?.querySelector("[data-member-dropzone-name]");
+        const zone = input.closest("[data-member-dropzone]");
+        const name = zone && zone.querySelector("[data-member-dropzone-name]");
         if (name) name.textContent = file.name;
-        const src = await resizePhoto(file);
-        showPhoto(src);
-        try {
-            localStorage.setItem(PHOTO_KEY, src);
-        } catch (e) {
-            // Storage full or blocked: keep the photo for this page only
-        }
+        resizePhoto(file).then((src) => {
+            showPhoto(src);
+            try {
+                localStorage.setItem(PHOTO_KEY, src);
+            } catch (e) {
+                // Storage full or blocked: keep the photo for this page only
+            }
+        });
     };
 
     document.querySelectorAll("[data-member-photo-input]").forEach((input) => {
