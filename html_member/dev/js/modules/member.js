@@ -270,6 +270,36 @@ export function initBylaws() {
 }
 
 /* ============================================
+           Shop: filter products by category
+============================================ */
+export function initShop() {
+    const tabs = document.querySelector("[data-shop-tabs]");
+    const grid = document.querySelector("[data-shop-grid]");
+    if (!tabs || !grid) return;
+
+    const buttons = Array.from(tabs.querySelectorAll("[data-shop-filter]"));
+    const products = Array.from(grid.querySelectorAll("[data-category]"));
+    const count = tabs.querySelector("[data-shop-count]");
+
+    const show = (category) => {
+        let shown = 0;
+        products.forEach((product) => {
+            const match = category === "all" || product.dataset.category === category;
+            product.hidden = !match;
+            if (match) shown += 1;
+        });
+        buttons.forEach((button) => {
+            button.setAttribute("aria-pressed", String(button.dataset.shopFilter === category));
+        });
+        if (count) count.textContent = `Showing ${shown} ${shown === 1 ? "item" : "items"}`;
+    };
+
+    buttons.forEach((button) => {
+        button.addEventListener("click", () => show(button.dataset.shopFilter));
+    });
+}
+
+/* ============================================
            Footer: keep the copyright year current
 ============================================ */
 export function initFooter() {
