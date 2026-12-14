@@ -1,0 +1,46 @@
+/* =============
+    Buttons
+============= */
+@use "../helpers";
+
+.btn {
+    border: none;
+    border-radius: 999px;
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 14px 28px;
+    font-family: inherit;
+    font-size: helpers.rem-calc(13);
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    &:hover {
+        background-color: var(--accent-dark);
+    }
+}
+
+// Outline and small variants
+.btn-outline {
+    background-color: transparent;
+    color: var(--accent);
+    box-shadow: inset 0 0 0 1.5px currentColor;
+
+    &:hover {
+        background-color: var(--accent);
+        color: var(--white);
+    }
+}
+
+.btn-small {
+    padding: 10px 20px;
+    font-size: helpers.rem-calc(12);
+}
+
+a.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}

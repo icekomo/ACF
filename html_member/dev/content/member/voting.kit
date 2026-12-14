@@ -1,0 +1,66 @@
+<!-- Top image: swap the placeholder for <img src="img/voting/hero.jpg" alt="..."> -->
+<figure class="member-vote-hero">
+    <div class="image-placeholder">Voting image</div>
+</figure>
+
+<header class="member-header">
+    <div>
+        <span class="status status-processing"><i class="fa-solid fa-clock" aria-hidden="true"></i>Vote by December 15th, 2026</span>
+        <h1 id="member-title">2027 Academie Chair Award: Your Final Vote</h1>
+        <p class="member-sub">Cast your vote by December 15th, 2026.</p>
+    </div>
+</header>
+
+<dl class="member-vote-facts">
+    <div class="member-card">
+        <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>Voting closes</dt>
+        <dd>December 15th, 2026</dd>
+    </div>
+    <div class="member-card">
+        <dt><i class="fa-solid fa-trophy" aria-hidden="true"></i>Trophy presentation</dt>
+        <dd>February 28th, 2027</dd>
+    </div>
+    <div class="member-card">
+        <dt><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Where</dt>
+        <dd>Hunting &amp; Friendship Gala Lunch, Basking Ridge, NJ</dd>
+    </div>
+</dl>
+
+<form class="member-card member-ballot" action="#" method="post">
+    <div class="member-card-head">
+        <h2>Your vote</h2>
+        <!-- Link to the nominees page -->
+        <a class="member-text-link" href="#">Learn about our 2027 nominees <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+
+    <label class="member-select">
+        <span>Choose here:</span>
+        <span class="member-select-wrap">
+            <!-- Nominees: one <option> each -->
+            <select name="nominee" required data-vote-select>
+                <option value="" selected disabled>Choose here:</option>
+                <option>Nominee name</option>
+                <option>Nominee name</option>
+                <option>Nominee name</option>
+            </select>
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </label>
+
+    <p class="member-vote-note">The trophy presentation will take place at our 'Hunting &amp; Friendship Gala Lunch' scheduled for February 28th, 2027, in Basking Ridge, NJ.</p>
+
+    <div class="member-vote-summary" aria-live="polite">
+        <span class="member-chip"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+        <div>
+            <p class="member-label">You've selected for the 2027, USA &amp; Canada Academie Chair award:</p>
+            <p class="member-vote-choice" data-vote-choice>Choose here:</p>
+        </div>
+    </div>
+
+    <p class="member-vote-reminder"><i class="fa-solid fa-circle-info" aria-hidden="true"></i>Remember to click 'Submit' to cast your 2027 vote!</p>
+
+    <!-- reCAPTCHA goes here: <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div> plus its script tag -->
+    <div class="member-captcha">reCAPTCHA</div>
+
+    <button class="btn member-vote-submit" type="submit"><i class="fa-solid fa-check-to-slot" aria-hidden="true"></i>Submit</button>
+</form>

@@ -1,0 +1,89 @@
+<header class="member-header">
+    <div class="member-welcome">
+        <!-- Member photo: click to upload. The same photo shows in the sidebar and on Account details. -->
+        <label class="member-photo-upload">
+            <span class="member-avatar member-avatar-welcome" data-member-avatar><img alt="" hidden /><span>M</span></span>
+            <span class="member-photo-edit" aria-hidden="true"><i class="fa-solid fa-camera"></i></span>
+            <input class="visually-hidden" type="file" accept="image/*" data-member-photo-input />
+            <span class="visually-hidden">Upload a photo of yourself</span>
+        </label>
+        <div>
+            <h1 id="member-title">Welcome back, Member</h1>
+            <p class="member-sub">Here's what's happening with your account.</p>
+        </div>
+    </div>
+    <!-- <a class="btn" href="shop.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Visit the shop</a> -->
+</header>
+
+<!-- Membership: set data-start / data-end (YYYY-MM-DD). JS works out days left and shows Renew within 30 days or once expired. -->
+<article class="member-card member-membership" data-start="2026-01-01" data-end="2026-12-31" data-renew-window="30" aria-labelledby="membership-title">
+    <div class="member-card-head">
+        <div class="member-cell">
+            <span class="member-chip"><i class="fa-solid fa-id-card" aria-hidden="true"></i></span>
+            <div>
+                <h2 id="membership-title">Annual membership</h2>
+                <small data-membership-dates>Jan 1, 2026 to Dec 31, 2026</small>
+            </div>
+        </div>
+        <span class="status status-complete" data-membership-status><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Active</span>
+    </div>
+
+    <div class="member-membership-body">
+        <div>
+            <p class="member-membership-days"><span data-membership-days>&ndash;</span></p>
+            <p class="member-label" data-membership-note>Your membership is active.</p>
+        </div>
+        <a class="btn member-renew" href="shop.html" data-membership-renew hidden><i class="fa-solid fa-rotate-right" aria-hidden="true"></i>Renew membership</a>
+    </div>
+
+    <div class="member-progress" aria-hidden="true"><span data-membership-bar></span></div>
+</article>
+
+<article class="member-hero">
+    <div class="member-hero-text">
+        <p class="member-label">Your latest order</p>
+        <p class="member-hero-amount">$48.00</p>
+        <p class="member-hero-meta">Order #1042 &middot; 2 items &middot; Placed Dec 2, 2026</p>
+    </div>
+    <div class="member-hero-side">
+        <span class="status status-processing"><i class="fa-solid fa-clock" aria-hidden="true"></i>Processing</span>
+        <a class="btn" href="orders.html">View order</a>
+    </div>
+</article>
+
+<div class="member-stats">
+    <a class="member-card member-stat" href="orders.html">
+        <span class="member-chip"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+        <p class="member-stat-number">2</p>
+        <p class="member-label">Orders placed</p>
+    </a>
+    <a class="member-card member-stat" href="downloads.html">
+        <span class="member-chip"><i class="fa-solid fa-download" aria-hidden="true"></i></span>
+        <p class="member-stat-number">1</p>
+        <p class="member-label">Files to download</p>
+    </a>
+    <a class="member-card member-stat" href="addresses.html">
+        <span class="member-chip"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+        <p class="member-stat-number">1</p>
+        <p class="member-label">Saved address</p>
+    </a>
+</div>
+
+<section class="member-card" aria-labelledby="quick-links">
+    <h2 id="quick-links">Quick links</h2>
+    <ul class="member-quick">
+        <li><a href="shop.html"><span class="member-quick-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>Shop</a></li>
+        <li><a href="orders.html"><span class="member-quick-icon"><i class="fa-solid fa-box" aria-hidden="true"></i></span>Orders</a></li>
+        <li><a href="downloads.html"><span class="member-quick-icon"><i class="fa-solid fa-download" aria-hidden="true"></i></span>Downloads</a></li>
+        <li><a href="payment-methods.html"><span class="member-quick-icon"><i class="fa-regular fa-credit-card" aria-hidden="true"></i></span>Payments</a></li>
+        <li><a href="account-details.html"><span class="member-quick-icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span>Account</a></li>
+    </ul>
+</section>
+
+<section class="member-card member-card-flush" aria-labelledby="recent-orders">
+    <div class="member-card-head">
+        <h2 id="recent-orders">Recent orders</h2>
+        <a class="member-text-link" href="orders.html">See all</a>
+    </div>
+    <!-- @import "member-orders-table.kit" -->
+</section>

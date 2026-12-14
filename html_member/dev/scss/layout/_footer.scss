@@ -1,0 +1,247 @@
+/* =============
+    Footer
+============= */
+@use "../helpers";
+
+#site-footer {
+    // Light footer that matches the dashboard: white panel on the light gray page,
+    // dark ink headings, gray links. Green stays on the Donate button only.
+    --footer-bg: var(--white);
+    --footer-text: var(--ink);
+    --footer-heading: var(--ink);
+    --footer-muted: var(--gray);
+    --footer-hover: var(--ink);
+    --footer-line: var(--line);
+    // Logo in its original colors. Set to "brightness(0) invert(1)" for white on a dark footer.
+    --footer-logo-filter: none;
+
+    margin-top: 64px;
+    border-top: 1px solid var(--footer-line);
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+
+    a {
+        color: inherit;
+        text-decoration: none;
+
+        &:hover {
+            color: var(--footer-hover);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--footer-heading);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    #footer-inner {
+        max-width: helpers.$content-max;
+        margin: 0 auto;
+        padding: 48px 16px 24px;
+        box-sizing: border-box;
+
+        @include helpers.md {
+            padding: 64px 32px 28px;
+        }
+
+        @include helpers.xl {
+            padding: 72px 0 32px;
+        }
+    }
+}
+
+/* ---------------- Donate band ---------------- */
+.footer-cta {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-bottom: 1px solid var(--footer-line);
+    padding-bottom: 40px;
+
+    @include helpers.lg {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 48px;
+        padding-bottom: 56px;
+    }
+
+    h2 {
+        max-width: 720px;
+        color: var(--footer-heading);
+        font-size: helpers.rem-calc(26);
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        line-height: 1.25;
+
+        @include helpers.lg {
+            font-size: helpers.rem-calc(32);
+        }
+    }
+}
+
+.footer-eyebrow {
+    margin-bottom: 12px;
+    color: var(--footer-muted);
+    font-size: helpers.rem-calc(13);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+#site-footer .footer-cta-btn {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-self: flex-start;
+    align-items: center;
+    gap: 10px;
+    border-radius: 12px;
+    padding: 15px 26px;
+    background-color: var(--green);
+    color: var(--white);
+    font-size: helpers.rem-calc(15);
+    letter-spacing: 0;
+    text-transform: none;
+
+    @include helpers.lg {
+        align-self: center;
+    }
+
+    &:hover {
+        background-color: var(--green-dark);
+        color: var(--white);
+    }
+}
+
+/* ---------------- Columns ---------------- */
+.footer-main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 24px;
+    padding: 40px 0;
+
+    @include helpers.lg {
+        grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+        gap: 48px;
+        padding: 56px 0;
+    }
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    grid-column: 1 / -1;
+
+    @include helpers.lg {
+        grid-column: auto;
+    }
+
+    p {
+        max-width: 340px;
+        color: var(--footer-muted);
+        font-size: helpers.rem-calc(15);
+    }
+}
+
+#site-footer .footer-logo {
+    display: inline-block;
+    color: var(--footer-heading);
+    font-size: helpers.rem-calc(28);
+    font-weight: 700;
+
+    img {
+        width: auto;
+        height: 56px;
+        filter: var(--footer-logo-filter);
+    }
+}
+
+.footer-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: helpers.rem-calc(15);
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+
+    li {
+        list-style: none;
+    }
+
+    a {
+        display: grid;
+        place-items: center;
+        width: 40px;
+        height: 40px;
+        border: 1px solid var(--footer-line);
+        border-radius: 50%;
+        font-size: helpers.rem-calc(15);
+
+        &:hover {
+            border-color: var(--footer-hover);
+        }
+    }
+}
+
+.footer-col {
+    h3 {
+        margin-bottom: 16px;
+        color: var(--footer-heading);
+        font-size: helpers.rem-calc(14);
+        font-weight: 600;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    li {
+        list-style: none;
+    }
+
+    a {
+        color: var(--footer-muted);
+        font-size: helpers.rem-calc(15);
+
+        &:hover {
+            color: var(--footer-hover);
+        }
+    }
+}
+
+/* ---------------- Bottom bar ---------------- */
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 1px solid var(--footer-line);
+    padding-top: 24px;
+    color: var(--footer-muted);
+    font-size: helpers.rem-calc(13);
+
+    @include helpers.md {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.footer-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
