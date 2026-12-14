@@ -1,6 +1,6 @@
 // Animations are off for now. To bring GSAP back, re-import
 // initHome from "./modules/home.js" (it uses gsap-setup.js).
-import { initMember, initMembership, initMemberPhoto, initVote, initBylaws, initShop, initFooter } from "./modules/member.js";
+import { initMember, initMembership, initMemberPhoto, initVote, initBylaws, initShop, initProduct, initFooter } from "./modules/member.js";
 import { initSiteHeader } from "./modules/header.js";
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -11,5 +11,6 @@ document.addEventListener("DOMContentLoaded", () => {
     initVote();
     initBylaws();
     initShop();
+    initProduct();
     initFooter();
 });

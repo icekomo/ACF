@@ -300,6 +300,50 @@ export function initShop() {
 }
 
 /* ============================================
+           Product details: gallery and quantity
+============================================ */
+export function initProduct() {
+    const gallery = document.querySelector("[data-pdp-gallery]");
+    if (gallery) {
+        const main = gallery.querySelector("[data-pdp-main]");
+        const thumbs = Array.from(gallery.querySelectorAll("[data-pdp-src]"));
+        thumbs.forEach((thumb) => {
+            thumb.addEventListener("click", () => {
+                main.src = thumb.dataset.pdpSrc;
+                main.alt = thumb.dataset.pdpAlt;
+                thumbs.forEach((other) => other.setAttribute("aria-pressed", String(other === thumb)));
+            });
+        });
+    }
+
+    const form = document.querySelector("[data-qty]");
+    if (!form) return;
+
+    const input = form.querySelector("input[name='quantity']");
+    const total = form.querySelector("[data-qty-total]");
+    const price = parseFloat(form.dataset.qtyPrice);
+    const min = Number(input.min) || 1;
+    const max = Number(input.max) || 99;
+
+    const clamp = (value) => Math.min(max, Math.max(min, Math.round(value) || min));
+    const update = () => {
+        if (total) total.textContent = `$${(price * clamp(input.value)).toFixed(2)}`;
+    };
+
+    form.querySelectorAll("[data-qty-step]").forEach((button) => {
+        button.addEventListener("click", () => {
+            input.value = clamp(Number(input.value) + Number(button.dataset.qtyStep));
+            update();
+        });
+    });
+    input.addEventListener("input", update);
+    input.addEventListener("change", () => {
+        input.value = clamp(Number(input.value));
+        update();
+    });
+}
+
+/* ============================================
            Footer: keep the copyright year current
 ============================================ */
 export function initFooter() {

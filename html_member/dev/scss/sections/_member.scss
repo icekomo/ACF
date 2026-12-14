@@ -1195,6 +1195,334 @@ $radius: 20px;
     }
 }
 
+/* ---------------- Product details ---------------- */
+.member-crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    color: var(--gray);
+    font-size: helpers.rem-calc(14);
+
+    a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--ink);
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+    }
+}
+
+// Gallery beside the info from xl up
+.member-pdp {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 12px;
+
+    @include helpers.md {
+        padding: 16px;
+    }
+
+    @include helpers.xl {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 32px;
+    }
+}
+
+.member-pdp-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.member-pdp-main {
+    position: relative;
+    margin: 0;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: var(--surface);
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.member-pdp-thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.member-pdp-thumb {
+    width: 64px;
+    height: 64px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 0;
+    background-color: var(--surface);
+    cursor: pointer;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    &:hover {
+        border-color: var(--line);
+    }
+
+    &[aria-pressed="true"] {
+        border-color: var(--ink);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--ink);
+        outline-offset: 2px;
+    }
+}
+
+.member-pdp-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 8px 8px 12px;
+
+    @include helpers.xl {
+        padding: 16px 12px 12px 0;
+    }
+}
+
+.member-pdp-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+
+    .status-members {
+        margin-bottom: 0;
+    }
+}
+
+// Small uppercase labels
+.member-pdp-cat,
+.member-pdp-label,
+.member-pdp-details dt {
+    color: var(--gray);
+    font-size: helpers.rem-calc(12);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.member-pdp-title {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    h1 {
+        font-size: helpers.rem-calc(26);
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+
+        @include helpers.lg {
+            font-size: helpers.rem-calc(30);
+        }
+    }
+}
+
+.member-pdp-price {
+    font-size: helpers.rem-calc(28);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.member-pdp-short {
+    color: var(--gray);
+    font-size: helpers.rem-calc(15);
+    line-height: 1.6;
+}
+
+.member-pdp-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+
+    dd {
+        margin: 4px 0 0;
+        font-size: helpers.rem-calc(15);
+        font-weight: 500;
+    }
+}
+
+.member-pdp-buy {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: auto;
+}
+
+.member-pdp-buy-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+
+    .member-pdp-label {
+        display: block;
+        margin-bottom: 8px;
+    }
+}
+
+.member-pdp-total {
+    display: block;
+    font-size: helpers.rem-calc(22);
+    font-weight: 600;
+    line-height: 44px;
+    text-align: right;
+}
+
+// Pill quantity stepper
+.member-qty {
+    display: inline-flex;
+    align-items: center;
+    border: 1.5px solid var(--line);
+    border-radius: 999px;
+    background-color: var(--white);
+
+    button {
+        display: grid;
+        place-items: center;
+        width: 40px;
+        height: 40px;
+        border: none;
+        border-radius: 50%;
+        background: none;
+        color: var(--ink);
+        font-size: helpers.rem-calc(13);
+        cursor: pointer;
+
+        &:hover {
+            background-color: var(--surface);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--ink);
+            outline-offset: -2px;
+        }
+    }
+
+    input {
+        width: 36px;
+        border: none;
+        padding: 0;
+        background: none;
+        color: var(--ink);
+        font-family: inherit;
+        font-size: helpers.rem-calc(16);
+        font-weight: 600;
+        text-align: center;
+        appearance: textfield;
+        -moz-appearance: textfield;
+
+        &::-webkit-outer-spin-button,
+        &::-webkit-inner-spin-button {
+            margin: 0;
+            -webkit-appearance: none;
+        }
+    }
+}
+
+.member-page .member-pdp-add {
+    width: 100%;
+    border-radius: 999px;
+    padding: 15px 22px;
+    font-size: helpers.rem-calc(16);
+    font-weight: 600;
+}
+
+.member-pdp-about,
+.member-pdp-more {
+    h2 {
+        font-size: helpers.rem-calc(20);
+        font-weight: 600;
+    }
+}
+
+.member-pdp-about p {
+    max-width: 68ch;
+    color: var(--gray);
+    line-height: 1.7;
+}
+
+// Other products, as a short list
+.member-pdp-more {
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li + li {
+        border-top: 1px solid var(--line);
+    }
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 12px 0;
+        color: var(--ink);
+        text-decoration: none;
+
+        &:hover strong {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+    }
+
+    .fa-chevron-right {
+        color: var(--gray);
+        font-size: helpers.rem-calc(13);
+    }
+}
+
+.member-pdp-more-img {
+    flex: 0 0 auto;
+    width: 56px;
+    height: 56px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--surface);
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.member-pdp-more-price {
+    font-weight: 600;
+}
+
 /* ---------------- Log out ---------------- */
 .member-logout-card {
     align-items: center;
