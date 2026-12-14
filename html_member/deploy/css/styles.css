@@ -1232,12 +1232,13 @@ input[type=email]::placeholder {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 24px;
-  padding-top: 8px;
+  padding-top: 16px;
 }
 @media (min-width: 992px) {
   #member-area {
     grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
     gap: 32px;
+    padding-top: 40px;
     align-items: start;
   }
 }
