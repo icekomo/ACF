@@ -1458,18 +1458,11 @@ $radius: 20px;
     font-weight: 600;
 }
 
-.member-pdp-about,
 .member-pdp-more {
     h2 {
         font-size: helpers.rem-calc(20);
         font-weight: 600;
     }
-}
-
-.member-pdp-about p {
-    max-width: 68ch;
-    color: var(--gray);
-    line-height: 1.7;
 }
 
 // Other products, as a short list

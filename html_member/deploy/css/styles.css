@@ -2661,16 +2661,9 @@ input[type=email]::placeholder {
   font-weight: 600;
 }
 
-.member-pdp-about h2,
 .member-pdp-more h2 {
   font-size: 1.25rem;
   font-weight: 600;
-}
-
-.member-pdp-about p {
-  max-width: 68ch;
-  color: var(--gray);
-  line-height: 1.7;
 }
 
 .member-pdp-more ul {
