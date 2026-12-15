@@ -141,13 +141,29 @@
 
         <section class="member-content" aria-labelledby="member-title">
             <!-- Product details. Images load from the staging shop; Add to cart sends the quantity to the staging WooCommerce cart (product id 23020). -->
+<!-- Shared by the shop and every product page, so members always see they are in the member shop -->
+<header class="member-header">
+    <div>
+        <span class="status status-members"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members only</span>
+        <h1 id="member-title">Member shop</h1>
+        <p class="member-sub">Official Acad&eacute;mie medals, pins and diplomas, reserved for academicians.</p>
+    </div>
+    <a class="btn btn-outline btn-small" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>View cart</a>
+</header>
+
+<div class="member-card member-shop-note">
+    <span class="member-chip"><i class="fa-solid fa-id-card" aria-hidden="true"></i></span>
+    <p class="member-row-text"><strong>You&rsquo;re shopping in the member area.</strong><small>These replacement insignia are only available to academicians of ACF USA &amp; Canada.</small></p>
+</div>
+
+
 <nav class="member-crumbs" aria-label="Breadcrumb">
     <a href="shop.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Member shop</a>
     <span aria-hidden="true">/</span>
     <span aria-current="page">Medals</span>
 </nav>
 
-<article class="member-card member-pdp" aria-labelledby="member-title">
+<article class="member-card member-pdp" aria-labelledby="pdp-title">
     <div class="member-pdp-gallery" data-pdp-gallery>
         <figure class="member-pdp-main">
             <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/08/FINAL-MEDAL-FRONT-CRAVATE-e1724684671827.png" alt="Front of the medal" data-pdp-main />
@@ -163,10 +179,9 @@
     <div class="member-pdp-info">
         <div class="member-pdp-top">
             <span class="member-pdp-cat">Medal</span>
-            <span class="status status-members"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members only</span>
         </div>
         <div class="member-pdp-title">
-            <h1 id="member-title">Official Academician&rsquo;s Replacement Medal, Tie Clip</h1>
+            <h2 id="pdp-title">Official Academician&rsquo;s Replacement Medal, Tie Clip</h2>
             <p class="member-pdp-price">$30.00</p>
         </div>
         <p class="member-pdp-short">Honor your achievements with our Replacement Medal. Whether you&rsquo;ve lost your original accolades or need a replacement, this set is crafted to celebrate your hard-earned success.</p>
