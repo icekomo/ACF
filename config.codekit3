@@ -712,6 +712,102 @@
       "oAP" : "\/html_member\/deploy\/public-shop.html",
       "oF" : 2
     },
+    "\/html_member\/dev\/shop-apron.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-apron.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-bracelets.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-bracelets.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-chef-pin.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-chef-pin.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-french-chef-handbook.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-french-chef-handbook.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-kitchen-towel.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-kitchen-towel.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-mael-work-sneaker.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-mael-work-sneaker.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-panama-hat.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-panama-hat.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-pastry-chef-handbook.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-pastry-chef-handbook.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-towel-citron-zeste.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-towel-citron-zeste.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-towel-jaime-paris.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-towel-jaime-paris.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-towel-lavande.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-towel-lavande.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/shop-towel-paris-seine.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/shop-towel-paris-seine.html",
+      "oF" : 2
+    },
     "\/html_member\/dev\/shop.kit" : {
       "cB" : 0,
       "ft" : 2048,

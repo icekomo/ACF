@@ -319,6 +319,19 @@ export function initProduct() {
     const form = document.querySelector("[data-qty]");
     if (!form) return;
 
+    // Products with options (the sneaker): each color + logo pair is its own WooCommerce variation id
+    if (form.dataset.variations) {
+        const ids = JSON.parse(form.dataset.variations);
+        const field = form.querySelector("[data-variation-id]");
+        const pick = () => {
+            const chosen = Array.from(form.querySelectorAll(".shop-options input:checked")).map((input) => input.value);
+            const id = ids[chosen.join("-")];
+            if (id) field.value = id;
+        };
+        form.querySelectorAll(".shop-options input").forEach((input) => input.addEventListener("change", pick));
+        pick();
+    }
+
     const input = form.querySelector("input[name='quantity']");
     const total = form.querySelector("[data-qty-total]");
     const price = parseFloat(form.dataset.qtyPrice);
