@@ -141,7 +141,8 @@ $-radius: 20px;
             font-size: helpers.rem-calc(10);
         }
 
-        .shop-sale-tag {
+        .shop-sale-tag,
+        .shop-members-tag {
             left: auto;
             right: 8px;
         }
@@ -165,13 +166,15 @@ $-radius: 20px;
     color: var(--white);
 }
 
-// Pointer to the member shop, under the grid
-.shop-page .member-shop-note {
-    flex-wrap: wrap;
-
-    .member-row-text {
-        flex: 1 1 240px;
-    }
+// Members-only items: a dark lock tag at top right
+.shop-members-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    left: auto;
+    right: 12px;
+    background-color: var(--ink);
+    color: var(--white);
 }
 
 /* ---------------- Product details ---------------- */

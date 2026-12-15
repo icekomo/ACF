@@ -3335,7 +3335,8 @@ input[type=email]::placeholder {
     left: 8px;
     font-size: 0.625rem;
   }
-  .shop-products .shop-sale-tag {
+  .shop-products .shop-sale-tag,
+  .shop-products .shop-members-tag {
     left: auto;
     right: 8px;
   }
@@ -3356,11 +3357,14 @@ input[type=email]::placeholder {
   color: var(--white);
 }
 
-.shop-page .member-shop-note {
-  flex-wrap: wrap;
-}
-.shop-page .member-shop-note .member-row-text {
-  flex: 1 1 240px;
+.shop-members-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  left: auto;
+  right: 12px;
+  background-color: var(--ink);
+  color: var(--white);
 }
 
 /* ---------------- Product details ---------------- */
