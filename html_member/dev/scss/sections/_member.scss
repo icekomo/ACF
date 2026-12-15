@@ -43,7 +43,7 @@
 }
 
 // Pages in the sidebar, used to mark the current one
-$member-pages: dashboard, orders, downloads, submissions, voting, bylaws, addresses, payment-methods, account-details, shop, logout;
+$member-pages: dashboard, orders, downloads, submissions, voting, congress, bylaws, addresses, payment-methods, account-details, shop, logout;
 
 $radius: 20px;
 
@@ -2047,5 +2047,48 @@ $radius: 20px;
     .member-clause {
         color: var(--ink);
         font-weight: 600;
+    }
+}
+
+/* ---------------- Congress ---------------- */
+.member-congress {
+    gap: 20px;
+
+    @include helpers.md {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        align-items: start;
+        column-gap: 20px;
+        padding: 36px;
+    }
+
+    h2 {
+        font-size: helpers.rem-calc(22);
+    }
+
+    .member-sub {
+        max-width: 60ch;
+        line-height: 1.6;
+    }
+}
+
+.member-congress-icon {
+    width: 56px;
+    height: 56px;
+    font-size: helpers.rem-calc(22);
+}
+
+.member-congress-action {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 16px;
+
+    @include helpers.md {
+        grid-column: 2;
+    }
+
+    .btn {
+        align-self: center;
     }
 }

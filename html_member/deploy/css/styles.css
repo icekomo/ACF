@@ -1545,6 +1545,17 @@ input[type=email]::placeholder {
   color: var(--ink);
 }
 
+[data-page=congress] #member-sidebar .member-nav a[data-page=congress],
+[data-page=congress] #member-sidebar .member-logout[data-page=congress] {
+  background-color: var(--tint);
+  color: var(--ink);
+  font-weight: 600;
+}
+[data-page=congress] #member-sidebar .member-nav a[data-page=congress] i,
+[data-page=congress] #member-sidebar .member-logout[data-page=congress] i {
+  color: var(--ink);
+}
+
 [data-page=bylaws] #member-sidebar .member-nav a[data-page=bylaws],
 [data-page=bylaws] #member-sidebar .member-logout[data-page=bylaws] {
   background-color: var(--tint);
@@ -3203,6 +3214,48 @@ input[type=email]::placeholder {
 .member-article-body .member-clause {
   color: var(--ink);
   font-weight: 600;
+}
+
+/* ---------------- Congress ---------------- */
+.member-congress {
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .member-congress {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    column-gap: 20px;
+    padding: 36px;
+  }
+}
+.member-congress h2 {
+  font-size: 1.375rem;
+}
+.member-congress .member-sub {
+  max-width: 60ch;
+  line-height: 1.6;
+}
+
+.member-congress-icon {
+  width: 56px;
+  height: 56px;
+  font-size: 1.375rem;
+}
+
+.member-congress-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+@media (min-width: 768px) {
+  .member-congress-action {
+    grid-column: 2;
+  }
+}
+.member-congress-action .btn {
+  align-self: center;
 }
 
 /* =============
