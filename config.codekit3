@@ -233,6 +233,14 @@
       "oAP" : "\/html_member\/dev\/content\/home.html",
       "oF" : 1
     },
+    "\/html_member\/dev\/content\/shop\/public-shop.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/shop\/public-shop.html",
+      "oF" : 1
+    },
     "\/html_member\/dev\/content\/member\/account-details.kit" : {
       "cB" : 0,
       "ft" : 2048,
@@ -640,6 +648,18 @@
       "oS" : 0,
       "pg" : 0
     },
+    "\/html_member\/dev\/scss\/sections\/_shop.scss" : {
+      "aP" : 0,
+      "co" : 0,
+      "ec" : 1,
+      "ft" : 4,
+      "ma" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/scss\/sections\/_shop.css",
+      "oF" : 1,
+      "oS" : 0,
+      "pg" : 0
+    },
     "\/html_member\/dev\/scss\/styles.scss" : {
       "aP" : 0,
       "co" : 0,
@@ -682,6 +702,14 @@
       "hM" : 0,
       "oA" : 0,
       "oAP" : "\/html_member\/deploy\/product-pin.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/public-shop.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/public-shop.html",
       "oF" : 2
     },
     "\/html_member\/dev\/shop.kit" : {
