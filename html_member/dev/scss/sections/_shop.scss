@@ -38,6 +38,7 @@ $-radius: 20px;
         width: 100%;
         height: 100%;
         object-fit: cover;
+        object-position: center 44%; // keeps the chef's hands in the strip
     }
 
     // Darkens the bottom so the white text stays readable on any photo
