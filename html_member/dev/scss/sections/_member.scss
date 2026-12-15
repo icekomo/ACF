@@ -2072,6 +2072,12 @@ $radius: 20px;
     }
 }
 
+.member-congress-facts {
+    @include helpers.md {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 .member-congress-icon {
     width: 56px;
     height: 56px;

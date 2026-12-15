@@ -3237,6 +3237,12 @@ input[type=email]::placeholder {
   line-height: 1.6;
 }
 
+@media (min-width: 768px) {
+  .member-congress-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .member-congress-icon {
   width: 56px;
   height: 56px;
