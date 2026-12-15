@@ -1332,6 +1332,8 @@ $radius: 20px;
     flex-direction: column;
     gap: 8px;
 
+    // h2 on member product pages, h1 on the public product pages
+    h1,
     h2 {
         font-size: helpers.rem-calc(26);
         font-weight: 600;
