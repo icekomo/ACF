@@ -3452,3 +3452,11 @@ input[type=email]::placeholder {
   font-size: 1.25rem;
   font-weight: 600;
 }
+
+.shop-pdp-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 16px;
+}
