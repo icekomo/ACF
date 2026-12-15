@@ -2544,14 +2544,16 @@ input[type=email]::placeholder {
   flex-direction: column;
   gap: 8px;
 }
-.member-pdp-title h1 {
+.member-pdp-title h1,
+.member-pdp-title h2 {
   font-size: 1.625rem;
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.02em;
 }
 @media (min-width: 992px) {
-  .member-pdp-title h1 {
+  .member-pdp-title h1,
+  .member-pdp-title h2 {
     font-size: 1.875rem;
   }
 }
