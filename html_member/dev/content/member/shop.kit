@@ -2,7 +2,7 @@
 <!-- @import "shop-header.kit" -->
 
 <!-- Category filter: data-shop-filter matches each product's data-category -->
-<div class="member-shop-toolbar">
+<div class="member-shop-toolbar" data-shop-toolbar>
     <div class="member-shop-tabs" role="group" aria-label="Filter by category" data-shop-tabs>
         <button type="button" aria-pressed="true" data-shop-filter="all">All <span class="member-filter-num">4</span></button>
         <button type="button" aria-pressed="false" data-shop-filter="medals"><i class="fa-solid fa-medal" aria-hidden="true"></i>Medals <span class="member-filter-num">2</span></button>
@@ -10,7 +10,7 @@
         <button type="button" aria-pressed="false" data-shop-filter="diplomas"><i class="fa-solid fa-scroll" aria-hidden="true"></i>Diplomas <span class="member-filter-num">1</span></button>
         <span class="member-filter-count" aria-live="polite" data-shop-count>Showing 4 items</span>
     </div>
-    <a class="btn btn-outline btn-small" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>View cart</a>
+    <a class="btn btn-outline btn-small member-cart-btn" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>View cart</span></a>
 </div>
 
 <div class="member-products" data-shop-grid>
