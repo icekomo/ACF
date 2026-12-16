@@ -149,6 +149,7 @@ export function initMemberPhoto() {
     let saved = null;
     try {
         saved = localStorage.getItem(PHOTO_KEY);
+    // eslint-disable-next-line no-unused-vars
     } catch (e) {
         // Storage blocked: photos just won't persist
     }
@@ -163,6 +164,7 @@ export function initMemberPhoto() {
             showPhoto(src);
             try {
                 localStorage.setItem(PHOTO_KEY, src);
+            // eslint-disable-next-line no-unused-vars
             } catch (e) {
                 // Storage full or blocked: keep the photo for this page only
             }
