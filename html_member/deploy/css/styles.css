@@ -2341,7 +2341,7 @@ input[type=email]::placeholder {
     padding: 12px 0;
   }
 }
-.member-shop-toolbar::before {
+.member-shop-toolbar.is-stuck::before {
   content: "";
   position: absolute;
   right: 0;

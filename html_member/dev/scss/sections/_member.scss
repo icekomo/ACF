@@ -1115,8 +1115,8 @@ $radius: 20px;
         padding: 12px 0;
     }
 
-    // Covers the space under the header so cards don't show through
-    &::before {
+    // Once stuck, covers the space under the header so cards don't show through
+    &.is-stuck::before {
         content: "";
         position: absolute;
         right: 0;
