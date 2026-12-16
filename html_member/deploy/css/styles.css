@@ -2314,6 +2314,19 @@ input[type=email]::placeholder {
   margin-left: auto;
 }
 
+.member-shop-toolbar,
+.member-crumbs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 16px;
+}
+.member-shop-toolbar .member-shop-tabs,
+.member-crumbs-bar .member-shop-tabs {
+  flex: 1 1 auto;
+}
+
 .member-products {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
