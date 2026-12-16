@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Favicon: the ACF site icon from acf-usa.org. To self-host, save it to deploy/favicon/ and point these at it. -->
+    <link rel="icon" type="image/png" href="https://acf-usa.org/wp-content/uploads/2024/03/logo-acf.png" />
+    <link rel="apple-touch-icon" href="https://acf-usa.org/wp-content/uploads/2024/03/logo-acf.png" />
+
+    <!-- Fonts: Inter for the member area, Sarabun for the site header (matches acf-usa.org) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Sarabun:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Shop | ACF</title>
+    <meta name="description" content="" />
+</head>
+
+
+<body class="member-page shop-page" data-page="public-shop">
+
+    <!-- Site header, recreated from acf-usa.aplusl.io (2026-12-08). Links point to the live acf-usa.org paths. -->
+<div id="site-header-wrap">
+    <header id="site-header">
+        <div class="site-topbar">
+            <div class="site-topbar-left">
+                <ul class="site-social">
+                    <li><a href="https://www.facebook.com/acfchefsusa" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="http://www.linkedin.com/in/academie-culinaire-de-france-us-canada-delegation-25b938208" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                    <li><a href="https://twitter.com/ACF_US_Canada" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="https://www.instagram.com/acfchefsusa/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="mailto:info@acf-usa.org" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+                </ul>
+                <a class="site-topbar-mail" href="mailto:info@acf-usa.org">
+                    <i class="far fa-envelope" aria-hidden="true"></i>
+                    <span>info@acf-usa.org</span>
+                </a>
+            </div>
+            <div class="site-topbar-right">
+                <a class="site-topbar-donate" href="https://acf-usa.org/make-donation/">Donate here!</a>
+                <a class="site-topbar-member" href="dashboard.html">
+                    <svg width="11" height="17" viewBox="0 0 11 17" fill="none" aria-hidden="true"><path d="M0.75 10C0.75 8.75736 1.75736 7.75 3 7.75H8C9.24264 7.75 10.25 8.75736 10.25 10V16.25H0.75V10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="5.5" cy="2.5" r="2.5" fill="currentColor"/></svg>
+                    <span>My member area</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="site-navbar">
+            <nav class="site-nav" aria-label="Main">
+                <button class="site-nav-toggle" type="button" aria-controls="site-nav-menu" aria-expanded="false" aria-label="Open menu" data-site-nav-toggle>
+                    <span class="line"></span><span class="line"></span><span class="line"></span>
+                </button>
+
+                <a class="site-logo" href="https://acf-usa.org/" aria-label="ACF home">
+                    <img src="https://acf-usa.org/wp-content/uploads/2024/02/logo.png" alt="L'Académie Culinaire de France, USA &amp; Canada Delegation" width="341" height="131" />
+                </a>
+
+                <div class="site-nav-menu" id="site-nav-menu" data-site-nav-menu>
+                    <ul class="site-menu site-menu-left">
+                        <li><a href="https://acf-usa.org/">Home</a></li>
+                        <li class="has-children">
+                            <a href="https://acf-usa.org/about-acf-usa/">About</a>
+                            <ul class="site-submenu">
+                                <li><a href="https://acf-usa.org/about-acf-usa/origine/">Origine</a></li>
+                                <li><a href="https://acf-usa.org/about-acf-usa/historical/">Historical</a></li>
+                                <li><a href="https://acf-usa.org/vocation/">Vocation</a></li>
+                                <li><a href="https://acf-usa.org/5376-2/">Board Members</a></li>
+                                <li><a href="https://acf-usa.org/insigne/">Insigne</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="https://acf-usa.org/our-chefs/">Our Members</a></li>
+                        <li><a href="https://acf-usa.org/trophies/">Trophies</a></li>
+                        <li><a href="https://acf-usa.org/shop/">Shop</a></li>
+                    </ul>
+                    <ul class="site-menu site-menu-right">
+                        <li><a href="https://acf-usa.org/our-chefs-recipes/">Our Chefs Recipes</a></li>
+                        <li><a href="https://acf-usa.org/opportunity/">Opportunity</a></li>
+                        <li><a href="https://acf-usa.org/partner-sponsor/">Our Partners</a></li>
+                        <li><a href="https://acf-usa.org/news/">News</a></li>
+                    </ul>
+                </div>
+
+                <a class="site-nav-member" href="dashboard.html" aria-label="My member area">
+                    <svg width="19" height="29" viewBox="0 0 11 17" fill="none" aria-hidden="true"><path d="M0.75 10C0.75 8.75736 1.75736 7.75 3 7.75H8C9.24264 7.75 10.25 8.75736 10.25 10V16.25H0.75V10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="5.5" cy="2.5" r="2.5" fill="currentColor"/></svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+</div>
+
+
+    <main id="public-shop" class="content-padding">
+        <!-- Public shop for non-members: full width, no member sidebar. Products and images come from the staging shop (acf-usa.aplusl.io); each card opens its local detail page (shop-*.kit). -->
+<!-- Hero: chef shaping dough, from the staging media library. Swap for a local copy (img/shop/hero.jpg) when we self-host. -->
+<section class="shop-hero" aria-labelledby="shop-title">
+    <img src="https://acf-usa.aplusl.io/wp-content/uploads/2026/09/DSC06965-scaled.jpg" alt="" />
+    <div class="shop-hero-text">
+        <h1 id="shop-title">Shop</h1>
+        <p>Professional books, chef shoes and French kitchen linens, chosen by the Acad&eacute;mie Culinaire de France.</p>
+    </div>
+</section>
+
+<!-- Category filter: data-shop-filter matches each product's data-category -->
+<div class="shop-toolbar" data-shop-toolbar>
+    <!-- Phones: the filters fold into this menu button; from 768px it is hidden and the chips show -->
+    <button class="shop-filter-toggle" type="button" aria-expanded="false" aria-controls="shop-filters" data-shop-menu-toggle><i class="fa-solid fa-bars" aria-hidden="true"></i><span>Filter: <strong data-shop-menu-current>All</strong></span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+    <div class="member-shop-tabs" id="shop-filters" role="group" aria-label="Filter by category" data-shop-tabs>
+        <button type="button" aria-pressed="true" data-shop-filter="all">All <span class="member-filter-num">16</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="books"><i class="fa-solid fa-book" aria-hidden="true"></i>Books <span class="member-filter-num">2</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="shoes"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i>Shoes <span class="member-filter-num">1</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="chef-gear"><i class="fa-solid fa-utensils" aria-hidden="true"></i>Chef gear <span class="member-filter-num">4</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="towels"><i class="fa-solid fa-rug" aria-hidden="true"></i>Kitchen towels <span class="member-filter-num">5</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="members"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members <span class="member-filter-num">4</span></button>
+        <span class="member-filter-count" aria-live="polite" data-shop-count>Showing 16 items</span>
+    </div>
+    <a class="btn btn-outline btn-small shop-cart-btn" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>View cart</span></a>
+</div>
+
+<div class="member-products shop-products" data-shop-grid>
+    <article class="member-product" data-category="books">
+        <a class="member-product-media" href="shop-pastry-chef-handbook.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Book</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/02/01-Pastry-Chef-Handbook-Cover.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-pastry-chef-handbook.html">The Pastry Chef Handbook (La Cuisine de R&eacute;f&eacute;rence)</a></h3>
+                <p class="member-price">$67.00</p>
+            </div>
+            <a class="member-product-btn" href="shop-pastry-chef-handbook.html" aria-label="View The Pastry Chef Handbook (La Cuisine de R&eacute;f&eacute;rence)"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="books">
+        <a class="member-product-media" href="shop-french-chef-handbook.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Book</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/02/01-French-Chef-Handbook-cover-page-scaled.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-french-chef-handbook.html">The French Chef Handbook (La Cuisine de R&eacute;f&eacute;rence)</a></h3>
+                <p class="member-price">$90.49</p>
+            </div>
+            <a class="member-product-btn" href="shop-french-chef-handbook.html" aria-label="View The French Chef Handbook (La Cuisine de R&eacute;f&eacute;rence)"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="shoes">
+        <a class="member-product-media" href="shop-mael-work-sneaker.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Shoes</span>
+            <span class="member-product-tag shop-sale-tag">Sale</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/12/logotage_ACF_pointure42_Sebastien.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-mael-work-sneaker.html">Mael Work Sneaker</a></h3>
+                <p class="member-price"><span class="visually-hidden">Sale price </span>$104.50 <s><span class="visually-hidden">Was </span>$149.33</s></p>
+            </div>
+            <a class="member-product-btn" href="shop-mael-work-sneaker.html" aria-label="View Mael Work Sneaker"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="chef-gear">
+        <a class="member-product-media" href="shop-apron.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Chef gear</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/i-love-my-chef-cotton-jacquard-apron-1.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-apron.html">I Love My Chef Apron</a></h3>
+                <p class="member-price">$41.97</p>
+            </div>
+            <a class="member-product-btn" href="shop-apron.html" aria-label="View I Love My Chef Apron"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="chef-gear">
+        <a class="member-product-media" href="shop-panama-hat.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Chef gear</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/i-love-my-chef-hat-3.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-panama-hat.html">I Love My Chef Panama Hat</a></h3>
+                <p class="member-price">$17.50</p>
+            </div>
+            <a class="member-product-btn" href="shop-panama-hat.html" aria-label="View I Love My Chef Panama Hat"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="chef-gear">
+        <a class="member-product-media" href="shop-chef-pin.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Chef gear</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/i-love-my-chef-pin-1.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-chef-pin.html">I Love My Chef Pin</a></h3>
+                <p class="member-price">$10.50</p>
+            </div>
+            <a class="member-product-btn" href="shop-chef-pin.html" aria-label="View I Love My Chef Pin"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="chef-gear">
+        <a class="member-product-media" href="shop-bracelets.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Chef gear</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/i-love-my-chef-rubber-bracelet-1.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-bracelets.html">I Love My Chef Set of 3 Bracelets</a></h3>
+                <p class="member-price">$14.00</p>
+            </div>
+            <a class="member-product-btn" href="shop-bracelets.html" aria-label="View I Love My Chef Set of 3 Bracelets"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="towels">
+        <a class="member-product-media" href="shop-kitchen-towel.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Kitchen towel</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/i-love-my-chef-Towel-1.jpeg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-kitchen-towel.html">I Love My Chef Kitchen Towel</a></h3>
+                <p class="member-price">$9.80</p>
+            </div>
+            <a class="member-product-btn" href="shop-kitchen-towel.html" aria-label="View I Love My Chef Kitchen Towel"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="towels">
+        <a class="member-product-media" href="shop-towel-jaime-paris.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Kitchen towel</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/46336.jpeg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-towel-jaime-paris.html">J&rsquo;Aime Paris Tricolore Jacquard Kitchen Towel</a></h3>
+                <p class="member-price">$20.30</p>
+            </div>
+            <a class="member-product-btn" href="shop-towel-jaime-paris.html" aria-label="View J&rsquo;Aime Paris Tricolore Jacquard Kitchen Towel"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="towels">
+        <a class="member-product-media" href="shop-towel-paris-seine.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Kitchen towel</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/45479.jpeg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-towel-paris-seine.html">Paris Seine Turquoise Jacquard Kitchen Towel</a></h3>
+                <p class="member-price">$20.30</p>
+            </div>
+            <a class="member-product-btn" href="shop-towel-paris-seine.html" aria-label="View Paris Seine Turquoise Jacquard Kitchen Towel"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="towels">
+        <a class="member-product-media" href="shop-towel-lavande.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Kitchen towel</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/41667.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-towel-lavande.html">Lavande Mauve Jacquard Kitchen Towel</a></h3>
+                <p class="member-price">$20.30</p>
+            </div>
+            <a class="member-product-btn" href="shop-towel-lavande.html" aria-label="View Lavande Mauve Jacquard Kitchen Towel"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="towels">
+        <a class="member-product-media" href="shop-towel-citron-zeste.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Kitchen towel</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2025/04/24883.jpg" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="shop-towel-citron-zeste.html">Citron Zeste Jacquard Kitchen Towel</a></h3>
+                <p class="member-price">$20.30</p>
+            </div>
+            <a class="member-product-btn" href="shop-towel-citron-zeste.html" aria-label="View Citron Zeste Jacquard Kitchen Towel"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <!-- Members-only items: they open the member area detail pages -->
+    <article class="member-product" data-category="members">
+        <a class="member-product-media" href="product-medal.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Medal</span>
+            <span class="member-product-tag shop-members-tag"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/Final-MEDAL-PIN.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-medal.html">Official Academician&rsquo;s Replacement Medal</a></h3>
+                <p class="member-price">$30.00</p>
+            </div>
+            <a class="member-product-btn" href="product-medal.html" aria-label="View Official Academician&rsquo;s Replacement Medal"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="members">
+        <a class="member-product-media" href="product-medal-tie-clip.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Medal</span>
+            <span class="member-product-tag shop-members-tag"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/08/FINAL-MEDAL-FRONT-CRAVATE-e1724684671827.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-medal-tie-clip.html">Official Academician&rsquo;s Replacement Medal, Tie Clip</a></h3>
+                <p class="member-price">$30.00</p>
+            </div>
+            <a class="member-product-btn" href="product-medal-tie-clip.html" aria-label="View Official Academician&rsquo;s Replacement Medal, Tie Clip"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="members">
+        <a class="member-product-media" href="product-pin.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Pin</span>
+            <span class="member-product-tag shop-members-tag"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-PIN-.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-pin.html">Pins featuring the Medal of Academicians</a></h3>
+                <p class="member-price">$10.00</p>
+            </div>
+            <a class="member-product-btn" href="product-pin.html" aria-label="View Pins featuring the Medal of Academicians"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="members">
+        <a class="member-product-media" href="product-diploma.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Diploma</span>
+            <span class="member-product-tag shop-members-tag"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/LydiaLeePhoto-AC-105-1204-Large.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-diploma.html">Academicians Official Replacement Diploma (Original)</a></h3>
+                <p class="member-price">$30.00</p>
+            </div>
+            <a class="member-product-btn" href="product-diploma.html" aria-label="View Academicians Official Replacement Diploma (Original)"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+</div>
+
+
+    </main>
+
+    <footer id="site-footer">
+    <div id="footer-inner">
+        <!-- Donate call to action -->
+        <section class="footer-cta" aria-labelledby="footer-cta-title">
+            <div>
+                <p class="footer-eyebrow">Donate today</p>
+                <h2 id="footer-cta-title">Savoring success: donate to empower young chefs and fuel Team USA's culinary triumphs.</h2>
+            </div>
+            <a class="btn footer-cta-btn" href="https://acf-usa.org/make-donation/">Donate here<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </section>
+
+        <div class="footer-main">
+            <div class="footer-brand">
+                <!-- Logo from acf-usa.org, shown in white by CSS. To self-host, save it to deploy/img/ and change the src. -->
+                <a class="footer-logo" href="https://acf-usa.org/"><img src="https://acf-usa.org/wp-content/uploads/2024/02/logo.png" alt="ACF, L'Acad&eacute;mie Culinaire de France USA &amp; Canada" /></a>
+                <p>L'Acad&eacute;mie Culinaire de France, USA &amp; Canada Delegation. Elevate culinary excellence: support our passion.</p>
+                <a class="footer-email" href="mailto:info@acf-usa.org"><i class="fa-regular fa-envelope" aria-hidden="true"></i>info@acf-usa.org</a>
+                <ul class="footer-social" aria-label="Social media">
+                    <li><a href="https://www.facebook.com/acfchefsusa" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.instagram.com/acfchefsusa/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/academie-culinaire-de-france-us-canada-delegation-25b938208" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                    <li><a href="https://twitter.com/ACF_US_Canada" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+
+            <nav class="footer-col" aria-labelledby="footer-explore">
+                <h3 id="footer-explore">Explore</h3>
+                <ul>
+                    <li><a href="https://acf-usa.org/">Home</a></li>
+                    <li><a href="https://acf-usa.org/our-chefs/">Our Members</a></li>
+                    <li><a href="https://acf-usa.org/news/">News</a></li>
+                    <li><a href="https://acf-usa.org/opportunity/">Job Opportunity</a></li>
+                    <li><a href="https://acf-usa.org/trophies/">Trophies</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-col" aria-labelledby="footer-more">
+                <h3 id="footer-more">Community</h3>
+                <ul>
+                    <li><a href="https://acf-usa.org/our-chefs-recipes/">Our Chefs Recipes</a></li>
+                    <li><a href="https://acf-usa.org/partner-sponsor/">Our Partners</a></li>
+                    <li><a href="dashboard.html">Member Area</a></li>
+                    <li><a href="https://acf-usa.org/make-donation/">Donation</a></li>
+                    <li><a href="https://acf-usa.org/contact/">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-col" aria-labelledby="footer-learn">
+                <h3 id="footer-learn">Learn</h3>
+                <ul>
+                    <li><a href="https://acf-usa.org/about-acf-usa/">About</a></li>
+                    <li><a href="https://acf-usa.org/about-acf-usa/origine/">Origine</a></li>
+                    <li><a href="https://acf-usa.org/about-acf-usa/historical/">Historical</a></li>
+                    <li><a href="https://acf-usa.org/vocation/">Vocation</a></li>
+                    <li><a href="https://acf-usa.org/5376-2/">Board Members</a></li>
+                    <li><a href="https://acf-usa.org/insigne/">Insigne</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright &copy; <span data-year>2026</span> L'Acad&eacute;mie Culinaire de France USA &amp; Canada. All rights reserved.</p>
+            <a class="footer-top" href="#">Back to top<i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="js/scripts-min.js"></script>
+</body>
+
+</html>
