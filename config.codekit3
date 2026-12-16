@@ -305,6 +305,46 @@
       "oAP" : "\/html_member\/dev\/content\/member\/payment-methods.html",
       "oF" : 1
     },
+    "\/html_member\/dev\/content\/member\/product-diploma.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/product-diploma.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/content\/member\/product-medal.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/product-medal.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/content\/member\/product-medal-tie-clip.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/product-medal-tie-clip.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/content\/member\/product-pin.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/product-pin.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/content\/member\/shop-header.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/shop-header.html",
+      "oF" : 1
+    },
     "\/html_member\/dev\/content\/member\/shop.kit" : {
       "cB" : 0,
       "ft" : 2048,
@@ -619,6 +659,38 @@
       "oF" : 2,
       "oS" : 0,
       "pg" : 0
+    },
+    "\/html_member\/dev\/product-diploma.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/product-diploma.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/product-medal.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/product-medal.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/product-medal-tie-clip.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/product-medal-tie-clip.html",
+      "oF" : 2
+    },
+    "\/html_member\/dev\/product-pin.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/product-pin.html",
+      "oF" : 2
     },
     "\/html_member\/dev\/shop.kit" : {
       "cB" : 0,

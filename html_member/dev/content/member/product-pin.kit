@@ -1,0 +1,63 @@
+<!-- Product details. Images load from the staging shop; Add to cart sends the quantity to the staging WooCommerce cart (product id 20942). -->
+<!-- @import "shop-header.kit" -->
+
+<div class="member-crumbs-bar">
+    <nav class="member-crumbs" aria-label="Breadcrumb">
+        <a href="shop.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Member shop</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Pins</span>
+    </nav>
+    <a class="btn btn-outline btn-small" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>View cart</a>
+</div>
+
+<article class="member-card member-pdp" aria-labelledby="pdp-title">
+    <div class="member-pdp-gallery" data-pdp-gallery>
+        <figure class="member-pdp-main">
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-PIN-.png" alt="Front of the pin" data-pdp-main />
+        </figure>
+        <div class="member-pdp-thumbs" role="group" aria-label="Product images">
+            <button class="member-pdp-thumb" type="button" aria-pressed="true" data-pdp-src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-PIN-.png" data-pdp-alt="Front of the pin"><img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-PIN-.png" alt="" loading="lazy" /><span class="visually-hidden">Show image 1: Front of the pin</span></button>
+            <button class="member-pdp-thumb" type="button" aria-pressed="false" data-pdp-src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-BACK-PIN-2.png" data-pdp-alt="Back of the pin"><img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-BACK-PIN-2.png" alt="" loading="lazy" /><span class="visually-hidden">Show image 2: Back of the pin</span></button>
+            <button class="member-pdp-thumb" type="button" aria-pressed="false" data-pdp-src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-BACK-PIN3.png" data-pdp-alt="Pin clasp"><img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-BACK-PIN3.png" alt="" loading="lazy" /><span class="visually-hidden">Show image 3: Pin clasp</span></button>
+        </div>
+    </div>
+
+    <div class="member-pdp-info">
+        <div class="member-pdp-top">
+            <span class="member-pdp-cat">Pin</span>
+        </div>
+        <div class="member-pdp-title">
+            <h2 id="pdp-title">Pins featuring the Medal of Academicians</h2>
+            <p class="member-pdp-price">$10.00</p>
+        </div>
+        <p class="member-pdp-short">Ideal for adding a touch of distinction to any suit or shirt, these replacement pins feature the prestigious Medal of Academicians.</p>
+
+        <form class="member-pdp-buy" action="https://acf-usa.aplusl.io/cart/" method="get" data-qty data-qty-price="10.00">
+            <input type="hidden" name="add-to-cart" value="20942" />
+            <div class="member-pdp-buy-row">
+                <div>
+                    <label class="member-pdp-label" for="qty-pin">Quantity</label>
+                    <div class="member-qty">
+                        <button type="button" data-qty-step="-1" aria-label="Decrease quantity"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+                        <input id="qty-pin" type="number" name="quantity" value="1" min="1" max="99" inputmode="numeric" />
+                        <button type="button" data-qty-step="1" aria-label="Increase quantity"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <span class="member-pdp-label">Total</span>
+                    <output class="member-pdp-total" for="qty-pin" aria-live="polite" data-qty-total>$10.00</output>
+                </div>
+            </div>
+            <button class="btn member-pdp-add" type="submit"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>Add to cart</button>
+        </form>
+    </div>
+</article>
+
+<section class="member-card member-pdp-more" aria-labelledby="pdp-more-title">
+    <h2 id="pdp-more-title">More in the member shop</h2>
+    <ul>
+        <li><a href="product-medal.html"><span class="member-pdp-more-img"><img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/Final-MEDAL-PIN.png" alt="" loading="lazy" /></span><span class="member-row-text"><strong>Official Academician&rsquo;s Replacement Medal</strong><small>Medal</small></span><span class="member-pdp-more-price">$30.00</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+        <li><a href="product-medal-tie-clip.html"><span class="member-pdp-more-img"><img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/08/FINAL-MEDAL-FRONT-CRAVATE-e1724684671827.png" alt="" loading="lazy" /></span><span class="member-row-text"><strong>Official Academician&rsquo;s Replacement Medal, Tie Clip</strong><small>Medal</small></span><span class="member-pdp-more-price">$30.00</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+        <li><a href="product-diploma.html"><span class="member-pdp-more-img"><img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/LydiaLeePhoto-AC-105-1204-Large.png" alt="" loading="lazy" /></span><span class="member-row-text"><strong>Academicians Official Replacement Diploma (Original)</strong><small>Diploma</small></span><span class="member-pdp-more-price">$30.00</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+    </ul>
+</section>

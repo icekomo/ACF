@@ -1,27 +1,74 @@
-<header class="member-header">
-    <div>
-        <h1 id="member-title">Shop</h1>
-        <p class="member-sub">Products for members.</p>
-    </div>
-</header>
+<!-- Product images load from the staging shop (acf-usa.aplusl.io). Swap for local copies in img/shop/ when we self-host. -->
+<!-- @import "shop-header.kit" -->
 
-<div class="member-products">
-    <article class="member-card member-product">
-        <div class="image-placeholder">Product image</div>
-        <h2>Product name</h2>
-        <p class="member-price">$25.00</p>
-        <a class="btn btn-small" href="#">Add to cart</a>
+<!-- Category filter: data-shop-filter matches each product's data-category -->
+<div class="member-shop-toolbar" data-shop-toolbar>
+    <!-- Phones: the filters fold into this menu button; from 768px it is hidden and the chips show -->
+    <button class="member-filter-toggle" type="button" aria-expanded="false" aria-controls="shop-filters" data-shop-menu-toggle><i class="fa-solid fa-bars" aria-hidden="true"></i><span>Filter: <strong data-shop-menu-current>All</strong></span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+    <div class="member-shop-tabs" id="shop-filters" role="group" aria-label="Filter by category" data-shop-tabs>
+        <button type="button" aria-pressed="true" data-shop-filter="all">All <span class="member-filter-num">4</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="medals"><i class="fa-solid fa-medal" aria-hidden="true"></i>Medals <span class="member-filter-num">2</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="pins"><i class="fa-solid fa-thumbtack" aria-hidden="true"></i>Pins <span class="member-filter-num">1</span></button>
+        <button type="button" aria-pressed="false" data-shop-filter="diplomas"><i class="fa-solid fa-scroll" aria-hidden="true"></i>Diplomas <span class="member-filter-num">1</span></button>
+        <span class="member-filter-count" aria-live="polite" data-shop-count>Showing 4 items</span>
+    </div>
+    <a class="btn btn-outline btn-small member-cart-btn" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>View cart</span></a>
+</div>
+
+<div class="member-products" data-shop-grid>
+    <article class="member-product" data-category="medals">
+        <a class="member-product-media" href="product-medal.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Medal</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/Final-MEDAL-PIN.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-medal.html">Official Academician&rsquo;s Replacement Medal</a></h3>
+                <p class="member-price">$30.00</p>
+            </div>
+            <a class="member-product-btn" href="product-medal.html" aria-label="View Official Academician&rsquo;s Replacement Medal"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
     </article>
-    <article class="member-card member-product">
-        <div class="image-placeholder">Product image</div>
-        <h2>Product name</h2>
-        <p class="member-price">$40.00</p>
-        <a class="btn btn-small" href="#">Add to cart</a>
+
+    <article class="member-product" data-category="medals">
+        <a class="member-product-media" href="product-medal-tie-clip.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Medal</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/08/FINAL-MEDAL-FRONT-CRAVATE-e1724684671827.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-medal-tie-clip.html">Official Academician&rsquo;s Replacement Medal, Tie Clip</a></h3>
+                <p class="member-price">$30.00</p>
+            </div>
+            <a class="member-product-btn" href="product-medal-tie-clip.html" aria-label="View Official Academician&rsquo;s Replacement Medal, Tie Clip"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
     </article>
-    <article class="member-card member-product">
-        <div class="image-placeholder">Product image</div>
-        <h2>Product name</h2>
-        <p class="member-price">$15.00</p>
-        <a class="btn btn-small" href="#">Add to cart</a>
+
+    <article class="member-product" data-category="pins">
+        <a class="member-product-media" href="product-pin.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Pin</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/FINAL-PIN-.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-pin.html">Pins featuring the Medal of Academicians</a></h3>
+                <p class="member-price">$10.00</p>
+            </div>
+            <a class="member-product-btn" href="product-pin.html" aria-label="View Pins featuring the Medal of Academicians"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </article>
+
+    <article class="member-product" data-category="diplomas">
+        <a class="member-product-media" href="product-diploma.html" tabindex="-1" aria-hidden="true">
+            <span class="member-product-tag">Diploma</span>
+            <img src="https://acf-usa.aplusl.io/wp-content/uploads/2024/07/LydiaLeePhoto-AC-105-1204-Large.png" alt="" loading="lazy" />
+        </a>
+        <div class="member-product-body">
+            <div class="member-product-info">
+                <h3><a href="product-diploma.html">Academicians Official Replacement Diploma (Original)</a></h3>
+                <p class="member-price">$30.00</p>
+            </div>
+            <a class="member-product-btn" href="product-diploma.html" aria-label="View Academicians Official Replacement Diploma (Original)"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
     </article>
 </div>

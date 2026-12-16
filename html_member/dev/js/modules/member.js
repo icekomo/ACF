@@ -149,6 +149,7 @@ export function initMemberPhoto() {
     let saved = null;
     try {
         saved = localStorage.getItem(PHOTO_KEY);
+    // eslint-disable-next-line no-unused-vars
     } catch (e) {
         // Storage blocked: photos just won't persist
     }
@@ -163,6 +164,7 @@ export function initMemberPhoto() {
             showPhoto(src);
             try {
                 localStorage.setItem(PHOTO_KEY, src);
+            // eslint-disable-next-line no-unused-vars
             } catch (e) {
                 // Storage full or blocked: keep the photo for this page only
             }
@@ -267,6 +269,144 @@ export function initBylaws() {
     });
     filter.addEventListener("submit", (event) => event.preventDefault());
     apply();
+}
+
+/* ============================================
+           Shop: filter products by category
+============================================ */
+export function initShop() {
+    const tabs = document.querySelector("[data-shop-tabs]");
+    const grid = document.querySelector("[data-shop-grid]");
+    if (!tabs || !grid) return;
+
+    const buttons = Array.from(tabs.querySelectorAll("[data-shop-filter]"));
+    const products = Array.from(grid.querySelectorAll("[data-category]"));
+    const count = tabs.querySelector("[data-shop-count]");
+
+    const show = (category) => {
+        let shown = 0;
+        products.forEach((product) => {
+            const match = category === "all" || product.dataset.category === category;
+            product.hidden = !match;
+            if (match) shown += 1;
+        });
+        buttons.forEach((button) => {
+            button.setAttribute("aria-pressed", String(button.dataset.shopFilter === category));
+        });
+        if (count) count.textContent = `Showing ${shown} ${shown === 1 ? "item" : "items"}`;
+    };
+
+    // Phones: the filters sit in a menu opened by [data-shop-menu-toggle]; [data-shop-menu-current] shows the pick
+    const toggle = document.querySelector("[data-shop-menu-toggle]");
+    const toolbar = document.querySelector("[data-shop-toolbar]");
+    const current = toggle && toggle.querySelector("[data-shop-menu-current]");
+    const setMenu = (open) => {
+        if (!toggle || !toolbar) return;
+        toolbar.classList.toggle("is-menu-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+    };
+
+    buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+            show(button.dataset.shopFilter);
+            if (current) {
+                // The button's own words, without its icon or count
+                current.textContent = Array.from(button.childNodes)
+                    .filter((node) => node.nodeType === 3)
+                    .map((node) => node.textContent)
+                    .join("")
+                    .trim();
+            }
+            setMenu(false);
+        });
+    });
+
+    if (!toggle || !toolbar) return;
+    toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
+    document.addEventListener("click", (event) => {
+        if (!toolbar.classList.contains("is-menu-open") || toolbar.contains(event.target)) return;
+        setMenu(false);
+    });
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && toolbar.classList.contains("is-menu-open")) {
+            setMenu(false);
+            toggle.focus();
+        }
+    });
+}
+
+/* ============================================
+           Public shop: filter bar sticks under the site header
+============================================ */
+export function initShopSticky() {
+    const bar = document.querySelector("[data-shop-toolbar]");
+    if (!bar) return;
+
+    // Keep the bar's top offset equal to the sticky site header's height
+    const header = document.querySelector("#site-header-wrap");
+    // From 1281px the header keeps a bottom margin for the hanging logo: the bar sits below it and fills that gap
+    const headerBottom = () => (header ? header.offsetHeight + (parseFloat(getComputedStyle(header).marginBottom) || 0) : 0);
+    const setTop = () => {
+        if (!header) return;
+        const root = document.documentElement.style;
+        root.setProperty("--site-header-h", `${headerBottom()}px`);
+        root.setProperty("--site-header-gap", `${parseFloat(getComputedStyle(header).marginBottom) || 0}px`);
+    };
+    setTop();
+    window.addEventListener("resize", setTop);
+    window.addEventListener("load", setTop);
+
+    // Add a soft shadow once the bar is stuck
+    const check = () => {
+        const top = headerBottom();
+        bar.classList.toggle("is-stuck", bar.getBoundingClientRect().top <= top + 1 && window.scrollY > 0);
+    };
+    window.addEventListener("scroll", check, { passive: true });
+    check();
+}
+
+/* ============================================
+           Product details: gallery and quantity
+============================================ */
+export function initProduct() {
+    const gallery = document.querySelector("[data-pdp-gallery]");
+    if (gallery) {
+        const main = gallery.querySelector("[data-pdp-main]");
+        const thumbs = Array.from(gallery.querySelectorAll("[data-pdp-src]"));
+        thumbs.forEach((thumb) => {
+            thumb.addEventListener("click", () => {
+                main.src = thumb.dataset.pdpSrc;
+                main.alt = thumb.dataset.pdpAlt;
+                thumbs.forEach((other) => other.setAttribute("aria-pressed", String(other === thumb)));
+            });
+        });
+    }
+
+    const form = document.querySelector("[data-qty]");
+    if (!form) return;
+
+    const input = form.querySelector("input[name='quantity']");
+    const total = form.querySelector("[data-qty-total]");
+    const price = parseFloat(form.dataset.qtyPrice);
+    const min = Number(input.min) || 1;
+    const max = Number(input.max) || 99;
+
+    const clamp = (value) => Math.min(max, Math.max(min, Math.round(value) || min));
+    const update = () => {
+        if (total) total.textContent = `$${(price * clamp(input.value)).toFixed(2)}`;
+    };
+
+    form.querySelectorAll("[data-qty-step]").forEach((button) => {
+        button.addEventListener("click", () => {
+            input.value = clamp(Number(input.value) + Number(button.dataset.qtyStep));
+            update();
+        });
+    });
+    input.addEventListener("input", update);
+    input.addEventListener("change", () => {
+        input.value = clamp(Number(input.value));
+        update();
+    });
 }
 
 /* ============================================
