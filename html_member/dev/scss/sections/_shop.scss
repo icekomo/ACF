@@ -104,8 +104,9 @@ $-radius: 20px;
         padding: 12px 0;
     }
 
-    // Covers the space under the header (the hanging logo's room) so cards don't show through
-    &::before {
+    // Once stuck, covers the space under the header (the hanging logo's room) so cards don't show through.
+    // Only when stuck: before that it would cover the bottom of the hero.
+    &.is-stuck::before {
         content: "";
         position: absolute;
         right: 0;
