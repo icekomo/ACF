@@ -300,6 +300,36 @@ export function initShop() {
 }
 
 /* ============================================
+           Public shop: filter bar sticks under the site header
+============================================ */
+export function initShopSticky() {
+    const bar = document.querySelector("[data-shop-toolbar]");
+    if (!bar) return;
+
+    // Keep the bar's top offset equal to the sticky site header's height
+    const header = document.querySelector("#site-header-wrap");
+    // From 1281px the header keeps a bottom margin for the hanging logo: the bar sits below it and fills that gap
+    const headerBottom = () => (header ? header.offsetHeight + (parseFloat(getComputedStyle(header).marginBottom) || 0) : 0);
+    const setTop = () => {
+        if (!header) return;
+        const root = document.documentElement.style;
+        root.setProperty("--site-header-h", `${headerBottom()}px`);
+        root.setProperty("--site-header-gap", `${parseFloat(getComputedStyle(header).marginBottom) || 0}px`);
+    };
+    setTop();
+    window.addEventListener("resize", setTop);
+    window.addEventListener("load", setTop);
+
+    // Add a soft shadow once the bar is stuck
+    const check = () => {
+        const top = headerBottom();
+        bar.classList.toggle("is-stuck", bar.getBoundingClientRect().top <= top + 1 && window.scrollY > 0);
+    };
+    window.addEventListener("scroll", check, { passive: true });
+    check();
+}
+
+/* ============================================
            Product details: gallery and quantity
 ============================================ */
 export function initProduct() {

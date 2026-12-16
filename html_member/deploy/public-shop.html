@@ -108,7 +108,7 @@
 </section>
 
 <!-- Category filter: data-shop-filter matches each product's data-category -->
-<div class="shop-toolbar">
+<div class="shop-toolbar" data-shop-toolbar>
     <div class="member-shop-tabs" role="group" aria-label="Filter by category" data-shop-tabs>
         <button type="button" aria-pressed="true" data-shop-filter="all">All <span class="member-filter-num">16</span></button>
         <button type="button" aria-pressed="false" data-shop-filter="books"><i class="fa-solid fa-book" aria-hidden="true"></i>Books <span class="member-filter-num">2</span></button>
@@ -118,7 +118,7 @@
         <button type="button" aria-pressed="false" data-shop-filter="members"><i class="fa-solid fa-lock" aria-hidden="true"></i>Members <span class="member-filter-num">4</span></button>
         <span class="member-filter-count" aria-live="polite" data-shop-count>Showing 16 items</span>
     </div>
-    <a class="btn btn-outline btn-small" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>View cart</a>
+    <a class="btn btn-outline btn-small shop-cart-btn" href="https://acf-usa.aplusl.io/cart/"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>View cart</span></a>
 </div>
 
 <div class="member-products shop-products" data-shop-grid>
