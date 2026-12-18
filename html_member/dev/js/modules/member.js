@@ -296,8 +296,42 @@ export function initShop() {
         if (count) count.textContent = `Showing ${shown} ${shown === 1 ? "item" : "items"}`;
     };
 
+    // Phones: the filters sit in a menu opened by [data-shop-menu-toggle]; [data-shop-menu-current] shows the pick
+    const toggle = document.querySelector("[data-shop-menu-toggle]");
+    const toolbar = document.querySelector("[data-shop-toolbar]");
+    const current = toggle && toggle.querySelector("[data-shop-menu-current]");
+    const setMenu = (open) => {
+        if (!toggle || !toolbar) return;
+        toolbar.classList.toggle("is-menu-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+    };
+
     buttons.forEach((button) => {
-        button.addEventListener("click", () => show(button.dataset.shopFilter));
+        button.addEventListener("click", () => {
+            show(button.dataset.shopFilter);
+            if (current) {
+                // The button's own words, without its icon or count
+                current.textContent = Array.from(button.childNodes)
+                    .filter((node) => node.nodeType === 3)
+                    .map((node) => node.textContent)
+                    .join("")
+                    .trim();
+            }
+            setMenu(false);
+        });
+    });
+
+    if (!toggle || !toolbar) return;
+    toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
+    document.addEventListener("click", (event) => {
+        if (!toolbar.classList.contains("is-menu-open") || toolbar.contains(event.target)) return;
+        setMenu(false);
+    });
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && toolbar.classList.contains("is-menu-open")) {
+            setMenu(false);
+            toggle.focus();
+        }
     });
 }
 
