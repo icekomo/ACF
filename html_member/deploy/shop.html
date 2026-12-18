@@ -157,7 +157,9 @@
 
 <!-- Category filter: data-shop-filter matches each product's data-category -->
 <div class="member-shop-toolbar" data-shop-toolbar>
-    <div class="member-shop-tabs" role="group" aria-label="Filter by category" data-shop-tabs>
+    <!-- Phones: the filters fold into this menu button; from 768px it is hidden and the chips show -->
+    <button class="member-filter-toggle" type="button" aria-expanded="false" aria-controls="shop-filters" data-shop-menu-toggle><i class="fa-solid fa-bars" aria-hidden="true"></i><span>Filter: <strong data-shop-menu-current>All</strong></span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+    <div class="member-shop-tabs" id="shop-filters" role="group" aria-label="Filter by category" data-shop-tabs>
         <button type="button" aria-pressed="true" data-shop-filter="all">All <span class="member-filter-num">4</span></button>
         <button type="button" aria-pressed="false" data-shop-filter="medals"><i class="fa-solid fa-medal" aria-hidden="true"></i>Medals <span class="member-filter-num">2</span></button>
         <button type="button" aria-pressed="false" data-shop-filter="pins"><i class="fa-solid fa-thumbtack" aria-hidden="true"></i>Pins <span class="member-filter-num">1</span></button>
