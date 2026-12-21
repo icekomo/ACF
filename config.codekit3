@@ -41,6 +41,14 @@
       "oAP" : "\/html_member\/deploy\/addresses.html",
       "oF" : 0
     },
+    "\/html_member\/deploy\/congress.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/congress.html",
+      "oF" : 0
+    },
     "\/html_member\/deploy\/bylaws.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -217,6 +225,14 @@
       "oAP" : "\/html_member\/deploy\/addresses.html",
       "oF" : 2
     },
+    "\/html_member\/dev\/congress.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/html_member\/deploy\/congress.html",
+      "oF" : 2
+    },
     "\/html_member\/dev\/bylaws.kit" : {
       "cB" : 0,
       "ft" : 2048,
@@ -255,6 +271,14 @@
       "hM" : 0,
       "oA" : 1,
       "oAP" : "\/html_member\/dev\/content\/member\/addresses.html",
+      "oF" : 1
+    },
+    "\/html_member\/dev\/content\/member\/congress.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 1,
+      "oAP" : "\/html_member\/dev\/content\/member\/congress.html",
       "oF" : 1
     },
     "\/html_member\/dev\/content\/member\/bylaws.kit" : {
